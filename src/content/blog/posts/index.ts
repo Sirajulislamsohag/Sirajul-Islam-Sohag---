@@ -18,6 +18,7 @@ import googleCampaignManagerExplained from './google-campaign-manager-explained'
 import googleAdsExpertSigns from './google-ads-expert-signs';
 import houseCleaningGoogleAds from './house-cleaning-google-ads';
 import googleAdsManagerInHouse from './google-ads-manager-vs-employee';
+import googleAdsAdvertisingBudget from './google-ads-advertising-budget';
 // Each new post: create ./<slug>.ts exporting a StaticBlogPost as default, then add it below.
 
 export const POSTS: StaticBlogPost[] = [
@@ -40,4 +41,5 @@ export const POSTS: StaticBlogPost[] = [
   googleAdsExpertSigns,
   houseCleaningGoogleAds,
   googleAdsManagerInHouse,
+  googleAdsAdvertisingBudget,
 ];

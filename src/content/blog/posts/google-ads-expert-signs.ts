@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-26T15:53:18.000Z',
+  updatedAt: '2026-11-29T15:56:03.000Z',
   thumbnailAlt:
     'Google Ads expert or more budget decision chart comparing lost impression share due to budget and due to rank for a local service business',
   seo: {
@@ -86,6 +87,7 @@ const post: StaticBlogPost = {
         'Check that the budget-limited campaign has a steady cost per lead and real booked jobs. If both look healthy and lost IS (budget) is high, extra money has room to reach more of the same searches.',
         '### 7. Your team can handle more leads',
         'Extra leads only pay off if someone answers them. Check missed calls, slow form replies and your crew schedule before you scale. If you already miss calls in busy weeks, more budget may raise cost without raising booked jobs.',
+        'To work out how much to add, follow these steps to [calculate a Google Ads budget for leads](/blog/google-ads-advertising-budget) from your close rate and cost per lead.',
       ],
     },
     {
