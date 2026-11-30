@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-29T15:56:03.000Z',
+  updatedAt: '2026-11-30T15:53:40.000Z',
   thumbnailAlt:
     'Google Ads advertising budget worksheet working backward from booked jobs to leads, cost per lead, monthly budget and an average daily budget divided by 30.4',
   seo: {
@@ -118,6 +119,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'The costliest budget mistakes are spreading money too thin and paying for searches that never become jobs. Both make a healthy budget look too small.',
         '- **Too many services or cities on a small budget.** Each campaign gets too few clicks to learn anything.\n- **No conversion tracking.** You cannot know your cost per lead, so every budget decision is a guess.\n- **Ignoring search terms.** Clicks from job seekers, DIY searchers and supply shoppers drain the budget.\n- **Raising the budget to fix a bad month.** Weak results usually come from targeting or tracking, not spend.\n- **Forgetting seasonality.** Demand for heating, cooling and roofing work shifts through the year, so review the budget each season.',
+        'Run an HVAC company? My [seasonal HVAC lead generation calendar](/blog/google-lead-generation-hvac) shows when to move budget between cooling, heating and maintenance.',
         'A [Google Ads management](/services/google-ads-management) service handles these checks every week. If you manage the account yourself, put them on your calendar.',
       ],
     },
