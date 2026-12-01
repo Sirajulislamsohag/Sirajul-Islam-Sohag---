@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-21T15:50:41.000Z',
-  updatedAt: '2026-11-27T16:00:49.000Z',
+  updatedAt: '2026-12-01T16:05:00.000Z',
   thumbnailAlt:
     'Comparison of six Google PPC campaign types: Search, Performance Max, Shopping, Display, Demand Gen and Video',
   seo: {
@@ -124,7 +124,7 @@ const post: StaticBlogPost = {
         'Split budget across Google PPC campaigns by giving the proven, high-intent campaign most of the money. Newer or broader campaign types get a smaller share until they prove they bring real leads.',
         'Here is an **illustrative example** for a home service business with a $3,000 monthly budget. It is not a client result or a Google rule. Google uses an average of 30.4 days per month, so daily budget equals monthly budget divided by 30.4.',
         '| Campaign | Share | Monthly | Daily (÷ 30.4) | Why |\n|---|---|---|---|---|\n| Search (core services) | 70% | $2,100 | $69.08 | Highest intent, proven leads |\n| Performance Max | 20% | $600 | $19.74 | Extra reach once tracking is solid |\n| Demand Gen remarketing | 10% | $300 | $9.87 | Bring back visitors who did not call |\n| Total | 100% | $3,000 | $98.68 | |',
-        'Review the split monthly. If Performance Max brings leads at a lower cost than Search, move more budget there. If it brings cheap but unqualified calls, cut it back and fix the conversion signals first.',
+        'Review the split monthly. If Performance Max brings leads at a lower cost than Search, move more budget there. If it brings cheap but unqualified calls, cut it back and fix the conversion signals first. To decide how many campaigns your budget can feed, read my [Google PPC campaign structure guide](/blog/google-ppc-campaign-structure).',
       ],
     },
     {
