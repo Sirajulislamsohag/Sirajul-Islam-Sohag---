@@ -12,7 +12,7 @@ const post: StaticBlogPost = {
   ],
   "author": "Sirajul Islam Sohag",
   "publishedAt": "2026-11-14T16:30:00.000Z",
-  "updatedAt": "2026-11-26T13:30:00.000Z",
+  "updatedAt": "2026-12-02T15:52:47.000Z",
   "thumbnailAlt": "What does a Google Ads specialist do - guide by Sirajul Islam Sohag",
   "seo": {
     "metaTitle": "What Does a Google Ads Specialist Do? (2026 Guide)",
@@ -67,7 +67,7 @@ const post: StaticBlogPost = {
       "paragraphs": [
         "Google PPC campaigns are not set and forget. A typical rhythm looks like this:",
         "- **Daily:** check spend, budget pacing, disapproved ads and tracking health\n- **Weekly:** review search terms, add negative keywords, adjust bids and budgets, check call quality\n- **Every two to four weeks:** test new ad copy, review locations, devices and ad schedule, compare cost per lead by service\n- **Monthly:** report results, review lead quality with the business owner, plan the next month",
-        "The weekly search term review and the monthly lead quality conversation are where most real improvements come from."
+        "The weekly search term review and the monthly lead quality conversation are where most real improvements come from. To see which abilities make that work pay off, read my guide to the [Google Ads specialist skills that matter most](/blog/google-ads-specialist-skills)."
       ]
     },
     {

@@ -12,7 +12,7 @@ const post: StaticBlogPost = {
   ],
   "author": "Sirajul Islam Sohag",
   "publishedAt": "2026-11-20T15:48:39.000Z",
-  "updatedAt": "2026-11-26T13:30:00.000Z",
+  "updatedAt": "2026-12-02T15:52:47.000Z",
   "sourcesChecked": "2026-11-26",
   "thumbnailAlt": "Google AdWords specialist vs Google Ads specialist explained - guide by Sirajul Islam Sohag",
   "seo": {
@@ -113,7 +113,7 @@ const post: StaticBlogPost = {
       "title": "What This Means If You Are Hiring",
       "paragraphs": [
         "Search for both names to see more profiles. Then judge every candidate the same way: current skills, clear tracking, honest reporting and real examples.",
-        "Home service businesses should add one more filter. Ask how the specialist handles calls, service areas and lead quality. Those three things decide whether ads produce booked jobs or just traffic.",
+        "Home service businesses should add one more filter. Ask how the specialist handles calls, service areas and lead quality. Those three things decide whether ads produce booked jobs or just traffic. My breakdown of [Google Ads specialist skills ranked by impact](/blog/google-ads-specialist-skills) includes a scorecard you can use.",
         "Already working with someone? A [Google Ads audit](/services/google-ads-audit) is the fastest way to check the setup. It reviews tracking, structure, match types, search terms and settings against how the platform works today."
       ]
     },
