@@ -22,6 +22,7 @@ import googleAdsAdvertisingBudget from './google-ads-advertising-budget';
 import googleLeadGenerationHvac from './google-lead-generation-hvac';
 import googlePpcCampaignStructure from './google-ppc-campaign-structure';
 import googleAdsSpecialistSkills from './google-ads-specialist-skills';
+import googleAdsConsultantAudit from './google-ads-consultant-audit';
 // Each new post: create ./<slug>.ts exporting a StaticBlogPost as default, then add it below.
 
 export const POSTS: StaticBlogPost[] = [
@@ -48,4 +49,5 @@ export const POSTS: StaticBlogPost[] = [
   googleLeadGenerationHvac,
   googlePpcCampaignStructure,
   googleAdsSpecialistSkills,
+  googleAdsConsultantAudit,
 ];
