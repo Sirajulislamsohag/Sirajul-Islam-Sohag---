@@ -102,13 +102,14 @@ export interface Client {
 }
 
 // Review
+/** A real LinkedIn recommendation shown on the site. */
 export interface Review {
   id: string;
   name: string;
   company: string;
   role: string;
-  photo: string;
-  rating: number;
+  /** How LinkedIn labels the relationship, e.g. "Client" or "Managed Sirajul directly". */
+  relationship: string;
   date?: string;
   text: string;
 }
