@@ -12,7 +12,6 @@ import { pageMetadata } from '@/lib/seo';
 import { CTASection } from '@/components/sections/cta-section';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
-import { SERVICE_PAGES, serviceHref } from '@/content/services';
 import { INDUSTRY_PAGES, industryHref } from '@/content/industries';
 
 export const metadata: Metadata = pageMetadata({
@@ -58,36 +57,6 @@ export default function ServicesPage() {
       <div className="pt-20">
         <Services headingAs="h1" />
       </div>
-
-      {/* Service pages */}
-      <section className="py-20 md:py-24 border-y border-[var(--border)] bg-[var(--bg-card)]/40">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="max-w-3xl mb-12">
-            <p className="text-primary font-medium text-sm uppercase tracking-wider mb-3">Services in detail</p>
-            <h2 className="section-heading mb-4">Google Ads services, one page each</h2>
-            <p className="section-subheading">
-              Each service has its own page explaining what is included, how it works, what you receive and the questions clients ask most.
-            </p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
-            {SERVICE_PAGES.map((service) => (
-              <Link
-                key={service.slug}
-                href={serviceHref(service.slug)}
-                className="group flex flex-col justify-between rounded-2xl p-6 md:p-7 bg-[var(--bg-card)] border border-[var(--border)] hover:border-primary/50 transition-colors"
-              >
-                <div>
-                  <h3 className="text-lg font-heading font-bold mb-2 group-hover:text-primary transition-colors">{service.name}</h3>
-                  <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-5">{service.heroHeadline}</p>
-                </div>
-                <span className="inline-flex items-center gap-1.5 text-sm font-heading font-semibold text-primary">
-                  Learn more <ArrowRight className="w-4 h-4" />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Industries */}
       <section className="py-20 md:py-24">
