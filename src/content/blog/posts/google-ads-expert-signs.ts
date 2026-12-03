@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-26T15:53:18.000Z',
-  updatedAt: '2026-11-29T15:56:03.000Z',
+  updatedAt: '2026-12-03T15:54:31.000Z',
   thumbnailAlt:
     'Google Ads expert or more budget decision chart comparing lost impression share due to budget and due to rank for a local service business',
   seo: {
@@ -113,7 +113,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'You can run this check yourself before you hire anyone or raise a budget. Use the last 30 days of data and answer each step with yes or no.',
         '1. **Tracking:** Are calls and forms tracked as separate conversions, and do the counts match what your office received?\n2. **Search terms:** Are your top 20 search terms by cost all relevant to services you sell?\n3. **Locations:** Do your location settings match the area you actually serve?\n4. **Impression share:** Is Search lost IS (budget) higher than Search lost IS (rank) on your best campaign?\n5. **Cost per lead:** Is cost per lead on that campaign at or under your target?\n6. **Capacity:** Can your team answer and book more leads next month?',
-        'If you answered yes to all six, test a budget increase on your best campaign. If any of steps 1 to 3 is no, fix that first or bring in help. A [Google Ads audit](/services/google-ads-audit) covers these checks in detail and ranks the fixes by impact.',
+        'If you answered yes to all six, test a budget increase on your best campaign. If any of steps 1 to 3 is no, fix that first or bring in help. A [Google Ads audit](/services/google-ads-audit) covers these checks in detail and ranks the fixes by impact. To see each step, read [the 9 checks a consultant runs in a Google Ads audit](/blog/google-ads-consultant-audit).',
       ],
     },
     {
