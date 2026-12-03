@@ -224,11 +224,6 @@ export function Hero() {
                 ))}
               </div>
               <div>
-                <div className="flex items-center gap-1">
-                  {[1, 2, 3, 4, 5].map((i) => (
-                    <span key={i} className="text-warning text-xs sm:text-sm">★</span>
-                  ))}
-                </div>
                 <p className="text-[11px] sm:text-xs text-[var(--text-secondary)]">
                   <Counter value={100} suffix="+" className="font-bold text-[var(--text)]" /> Happy Clients
                 </p>
