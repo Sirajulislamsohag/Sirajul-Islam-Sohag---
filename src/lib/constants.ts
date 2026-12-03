@@ -138,6 +138,7 @@ export const LINKEDIN_RECOMMENDATIONS_URL =
 export const REVIEWS: Review[] = [
   {
     id: 'rec-jubaer-hasan',
+    photo: '/reviews/jubaer-hasan.webp',
     name: 'Jubaer Hasan',
     role: 'Founder & CEO',
     company: 'JuvioX',
@@ -147,6 +148,7 @@ export const REVIEWS: Review[] = [
   },
   {
     id: 'rec-mohammad-koohi',
+    photo: '/reviews/mohammad-koohi.webp',
     name: 'Mohammad Koohi',
     role: 'Technical (IT) Project Manager',
     company: 'Climax Cybra',
@@ -156,6 +158,7 @@ export const REVIEWS: Review[] = [
   },
   {
     id: 'rec-leonardo-frendel',
+    photo: '/reviews/leonardo-frendel.webp',
     name: 'Leonardo Frendel',
     role: 'Founder & CEO',
     company: 'Collectible mugs reseller',
@@ -165,6 +168,7 @@ export const REVIEWS: Review[] = [
   },
   {
     id: 'rec-tanmoy-dutta',
+    photo: '/reviews/tanmoy-dutta.webp',
     name: 'Tanmoy Dutta',
     role: 'Co-Founder',
     company: 'Next Leaders',

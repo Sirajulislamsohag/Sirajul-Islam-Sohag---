@@ -110,6 +110,8 @@ export interface Review {
   role: string;
   /** How LinkedIn labels the relationship, e.g. "Client" or "Managed Sirajul directly". */
   relationship: string;
+  /** Profile photo path under /public (cropped from the LinkedIn recommendation). */
+  photo?: string;
   date?: string;
   text: string;
 }
