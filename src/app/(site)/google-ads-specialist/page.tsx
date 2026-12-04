@@ -1,11 +1,12 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { AlertTriangle, ArrowRight, BadgeCheck, Check, Minus, UserRound } from 'lucide-react';
+import { AlertTriangle, ArrowRight, BadgeCheck, Check, Minus } from 'lucide-react';
 import { Contact } from '@/components/sections/contact';
 import { Footer } from '@/components/sections/footer';
 import { ClientReviews } from '@/components/sections/client-reviews';
 import { CtaButtons } from '@/components/landing/cta-buttons';
-import { PageImageBlock } from '@/components/landing/page-image';
+import { HeroPortrait } from '@/components/sections/hero-portrait';
+import { TrustedBrands } from '@/components/sections/trusted-brands';
 import { CaseStudiesSection } from '@/components/case-studies/case-studies-section';
 import {
   Breadcrumbs,
@@ -254,16 +255,15 @@ export default function GoogleAdsSpecialistPage() {
               />
               <CtaButtons context="Google Ads specialist" primaryLabel="Book a Free Google Ads Audit" className="mt-8" size="lg" />
             </div>
-            <PageImageBlock
-              image={{ src: '/siraj-hero.webp', alt: 'Sirajul Islam Sohag, certified Google Ads specialist' }}
-              fallbackIcon={UserRound}
-              fallbackLabel="Google Ads specialist"
-              priority
-              className="aspect-square max-w-md w-full mx-auto lg:ml-auto"
-            />
+            <div className="order-last lg:order-none">
+              <HeroPortrait alt="Sirajul Islam Sohag, certified Google Ads specialist" />
+            </div>
           </div>
         </div>
       </section>
+
+      {/* Client logos, same as the homepage */}
+      <TrustedBrands />
 
       {/* Proof */}
       <section className="py-12 md:py-16 border-b border-[var(--border)]">
