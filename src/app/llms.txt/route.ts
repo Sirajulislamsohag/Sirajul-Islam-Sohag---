@@ -22,6 +22,7 @@ export function GET() {
     '## Main pages',
     line('Home', '/', 'Overview of Google Ads management, industries served, case studies and how to book a call.'),
     line('About', '/about', 'Background, certifications and approach to Google Ads and analytics.'),
+    line('Google Ads Specialist', '/google-ads-specialist', 'Hire a certified Google Ads specialist: what the role covers, process, comparison with agencies and in-house, real results and FAQs.'),
     line('Services', '/services', 'All Google Ads, tracking and reporting services.'),
     line('Industries', '/industries', 'Google Ads management by industry.'),
     line('Case studies', '/portfolio', 'Real Google Ads case studies with verified before and after results.'),
