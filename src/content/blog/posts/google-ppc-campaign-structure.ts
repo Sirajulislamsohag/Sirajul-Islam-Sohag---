@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-12-01T15:53:26.000Z',
+  updatedAt: '2026-12-04T18:45:00.000Z',
   thumbnailAlt:
     'Google PPC campaign structure for a local service business: an account split into brand, emergency, planned service and city campaigns, each with themed ad groups and landing pages',
   seo: {
@@ -74,7 +75,7 @@ const post: StaticBlogPost = {
     {
       title: 'Should Emergency Calls Get Their Own Campaign?',
       paragraphs: [
-        'Yes, if you answer emergency calls outside normal hours. Emergency searches need a different ad schedule, often a bigger budget per click and a page built for calling now.',
+        'Yes, if you answer emergency calls outside normal hours. Emergency searches need a different ad schedule, often a bigger budget per click and a page built for calling now. My guide to [PPC ad scheduling](/blog/google-ppc-campaigns-ad-scheduling) shows how to set those hours from real data.',
         'A homeowner with a flooded basement behaves very differently from one planning a new bathroom. The first calls within minutes. The second compares quotes for days.',
         '| Setting | Emergency campaign | Planned work campaign |\n|---|---|---|\n| Example searches | "burst pipe plumber near me" | "tankless water heater installation" |\n| Ad schedule | Hours someone really answers, up to 24/7 | Business hours |\n| Main conversion | Phone call | Quote form and call |\n| Landing page | Big call button, arrival time, service area | Options, financing, reviews, quote form |\n| Budget priority | Protect it during peak weather | Shift with season and capacity |',
         'If nobody answers at night, do not run emergency ads at night. Put those keywords in the main campaign with normal hours instead.',

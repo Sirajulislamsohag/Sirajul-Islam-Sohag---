@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-23T15:55:18.000Z',
+  updatedAt: '2026-12-04T18:45:00.000Z',
   thumbnailAlt:
     'Google lead generation for roofers: Search ads, Local Services Ads and Google Business Profile leading to signed roofing jobs',
   seo: {
@@ -47,7 +48,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'Roofers get leads from Google through four channels: Search ads, Local Services Ads, Google Business Profile and Performance Max. Each one shows in a different spot on the results page and charges in a different way.',
         '| Channel | Where it shows | How you pay | Best roofing job | Your control |\n|---|---|---|---|---|\n| Local Services Ads | Top of results, with a screened badge | Per lead (calls, messages, bookings) | Urgent repairs and leaks | Low: job types, area, budget |\n| Search ads | Top and bottom of results | Per click | Replacement, repair, storm work | High: keywords, ads, pages |\n| Google Business Profile | Map pack and Google Maps | Free, paid in time | Local trust and repeat searches | Medium: profile, reviews, photos |\n| Performance Max | Search, Maps, YouTube, Display | Mostly per click, bid toward conversions | Extra reach once tracking is solid | Low to medium |',
-        'Most roofing companies should start with Search ads and a complete Google Business Profile. Local Services Ads work well alongside them when your phones are answered live. Performance Max comes last, because it needs clean conversion data to find the right homeowners.',
+        'Most roofing companies should start with Search ads and a complete Google Business Profile. Local Services Ads work well alongside them when your phones are answered live. Performance Max comes last, because it needs clean conversion data to find the right homeowners. For how every Google campaign type compares, see [the 6 types of Google PPC campaigns](/blog/google-ppc-campaign-types), and for real numbers read this [roofing PPC case study](/blog/roofing-google-ads-case-study-cost-per-lead).',
         'Organic search also brings roofing leads, but it takes months to build. Treat it as a long-term asset, and use paid channels to fill the calendar now.',
       ],
     },

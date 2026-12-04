@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 9,
   publishedAt: '2026-11-24T15:52:16.000Z',
+  updatedAt: '2026-12-04T18:45:00.000Z',
   thumbnailAlt:
     'Google Campaign Manager 360 ad server compared side by side with a Google Ads search campaign for a local service business',
   seo: {
@@ -117,6 +118,7 @@ const post: StaticBlogPost = {
         '**What is the difference between Google Ad Manager and Campaign Manager 360?** Google Ad Manager is built for publishers and app owners who sell ad space on their own properties. Campaign Manager 360 is built for advertisers and agencies who buy ad space and need to serve and track their ads. They sit on opposite sides of the same ad market.',
         '**What did DoubleClick Campaign Manager become?** DoubleClick Campaign Manager is the older name of the product now called Campaign Manager 360. Google moved its DoubleClick advertiser products into the Google Marketing Platform brand in 2018. In October 2020, Google added Campaign Manager to that platform as Campaign Manager 360.',
         '**Can a small business use Campaign Manager 360?** In theory, yes, if it signs a contract with Google or a certified partner. In practice, most small and local businesses get better value from Google Ads alone. It already includes ad buying, conversion tracking and reporting, with no license fee on top of your ad spend.',
+        '**What is a Google Ads campaign manager?** The phrase means two different things. Campaign Manager 360 is Google\'s ad server for large advertisers and agencies, and it came from DoubleClick, not AdWords. A Google Ads campaign manager is a person who builds and runs your campaigns, which is what most small businesses actually need. If that is what you are looking for, see how I work as a [Google Ads specialist](/google-ads-specialist).'
       ],
     },
     {

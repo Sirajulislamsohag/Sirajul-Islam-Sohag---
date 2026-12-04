@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-29T15:56:03.000Z',
-  updatedAt: '2026-11-30T15:53:40.000Z',
+  updatedAt: '2026-12-04T18:45:00.000Z',
   thumbnailAlt:
     'Google Ads advertising budget worksheet working backward from booked jobs to leads, cost per lead, monthly budget and an average daily budget divided by 30.4',
   seo: {
@@ -132,6 +132,7 @@ const post: StaticBlogPost = {
         '**Is $500 a month enough for Google Ads?** It can be enough for a narrow test in a small area with low click costs. At $6 a click, $500 buys roughly 80 clicks a month. That may bring only a handful of leads, so focus the budget on one service and your best neighborhoods.',
         '**When should I increase my Google Ads budget?** Increase it when a campaign is limited by budget, cost per lead is on target and leads turn into booked jobs. Make sure your team can handle more calls. Raise it in modest steps, such as 10% to 20%, so you can see the effect of each change.',
         '**What is a good cost per lead for Google Ads?** A good cost per lead is one that still leaves a profit after you close the job. Multiply what you can afford to spend to win one job by your close rate. If you can spend $150 per job and close 40% of leads, a $60 lead works.',
+        '**How do I set a budget for Google Ads?** Start from the number of leads you want and your expected cost per lead, then multiply them for a monthly budget. Divide that by 30.4 to get the daily budget. Run it for a few weeks, then raise spend only where your cost per lead stays profitable.'
       ],
     },
     {
