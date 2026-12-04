@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { AlertTriangle, ArrowRight, BadgeCheck, Check, Minus } from 'lucide-react';
+import { ArrowRight, BadgeCheck, Check, Minus } from 'lucide-react';
 import { Contact } from '@/components/sections/contact';
 import { Footer } from '@/components/sections/footer';
 import { ClientReviews } from '@/components/sections/client-reviews';
@@ -56,22 +56,22 @@ const PROOF = [
   { value: '-29%', label: 'Cost per lead on 20% less spend', detail: 'Roofing company', slug: 'roofing-google-ads' },
 ];
 
-const LEAKS = [
+const WHAT_I_DO = [
   {
-    title: 'Clicks from people who will never buy',
-    text: 'Loose match types and no negative keywords let your ads show for job seekers, DIY searches and the wrong services. Every one of those clicks is budget you never get back.',
+    title: 'Campaign strategy & setup',
+    text: 'I research keywords, audiences and offers, then structure Search, Shopping, Demand Gen or Performance Max campaigns around how your customers actually buy.',
   },
   {
-    title: 'Tracking that counts the wrong things',
-    text: 'If page views, button taps or duplicate events count as conversions, smart bidding learns to buy more of them. More budget then makes the problem bigger, not smaller.',
+    title: 'Tracking & analytics',
+    text: 'I set up conversion tracking, Google Tag Manager and GA4 so spend is tied to real leads, revenue or ROAS rather than vanity clicks.',
   },
   {
-    title: 'One campaign doing every job',
-    text: 'When repair, replacement, emergency and brand searches share one budget, Google cannot spend more where leads are cheapest. Structure decides what the algorithm can learn.',
+    title: 'Optimization & testing',
+    text: 'I refine bidding, ad copy, landing page alignment and negative keywords to cut wasted spend and lower your cost per lead.',
   },
   {
-    title: 'Reports full of clicks, not customers',
-    text: 'Impressions and click-through rate look busy. You need cost per lead, calls versus forms and lead quality to know whether ads are making money.',
+    title: 'Adapting to AI & automation',
+    text: 'I guide smart bidding and AI-driven campaign types while keeping the focus on business strategy, data quality and strong creative inputs.',
   },
 ];
 
@@ -317,13 +317,10 @@ export default function GoogleAdsSpecialistPage() {
         </div>
       </Section>
 
-      {/* Problems */}
+      {/* What I do */}
       <Section tone="card">
-        <SectionHeading
-          title="Where Google Ads budgets usually leak"
-          subtitle="These are the problems I find most often when I audit an account. Each one is fixable."
-        />
-        <TitledGrid items={LEAKS} icon={<AlertTriangle className="w-6 h-6 text-amber-400" />} />
+        <SectionHeading title="What I Do" subtitle="Four parts of the job that turn Google Ads spend into qualified leads and sales." />
+        <TitledGrid items={WHAT_I_DO} columns={2} icon={<BadgeCheck className="w-6 h-6 text-primary" />} />
         <div className="mt-10 text-center">
           <CtaButtons context="Google Ads specialist" primaryLabel="Get a Second Opinion on Your Account" className="justify-center" />
         </div>
@@ -332,7 +329,7 @@ export default function GoogleAdsSpecialistPage() {
       {/* Services */}
       <Section>
         <SectionHeading
-          title="What I do as your Google Ads specialist"
+          title="My Google Ads services"
           subtitle="Everything your account needs, from the first audit to weekly optimization and monthly reporting."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
