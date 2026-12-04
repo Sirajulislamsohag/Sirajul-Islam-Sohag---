@@ -241,9 +241,8 @@ export default function GoogleAdsSpecialistPage() {
                 More qualified leads, a lower cost per lead and tracking you can trust.
               </p>
               <p className="text-[var(--text-secondary)] text-base md:text-lg leading-relaxed mb-6">
-                I am Sirajul Islam Sohag, a certified Google Ads specialist with 3+ years of hands-on experience. I manage
-                Search, Performance Max and Shopping campaigns for home service, local service and eCommerce businesses,
-                and I set up the conversion tracking that tells Google which clicks become customers.
+                I plan, launch, track and optimize paid advertising campaigns across Google&apos;s network, including Search,
+                Display, YouTube, Shopping and Performance Max, to drive leads, sales or visibility.
               </p>
               <CheckList
                 items={[
