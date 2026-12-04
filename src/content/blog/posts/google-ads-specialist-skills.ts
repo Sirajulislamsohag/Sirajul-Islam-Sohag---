@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 9,
   publishedAt: '2026-12-02T15:52:47.000Z',
+  updatedAt: '2026-12-04T18:30:00.000Z',
   thumbnailAlt:
     'Google Ads specialist skills ranked by impact on lead cost: conversion tracking, search term control, bidding, account structure, ad copy and reporting, with a skills scorecard',
   seo: {
@@ -130,7 +131,7 @@ const post: StaticBlogPost = {
       title: 'Hire for Skills That Show Up in Leads',
       paragraphs: [
         'The Google Ads specialist skills that matter most are clean conversion tracking, tight search term control and budget decisions based on booked jobs. Certifications and tool lists help, but results in a real account prove skill.',
-        'Want to see how your account scores? Start with a [Google Ads audit](/services/google-ads-audit), or [contact me](/contact) to talk through your goals.',
+        'Want to see how your account scores? Start with a [Google Ads audit](/services/google-ads-audit), or [contact me](/contact) to talk through your goals. You can also see how I work as a [Google Ads specialist](/google-ads-specialist).',
       ],
     },
   ],

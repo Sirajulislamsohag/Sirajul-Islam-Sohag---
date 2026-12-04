@@ -9,7 +9,7 @@ import { INDUSTRY_PAGES, industryHref } from '../src/content/industries';
 import { SERVICE_PAGES, serviceHref } from '../src/content/services';
 import { CASE_STUDIES, caseStudyHref } from '../src/content/case-studies';
 
-const fixed = ['/', '/about', '/services', '/industries', '/portfolio', '/contact', '/blog'];
+const fixed = ['/', '/about', '/services', '/industries', '/portfolio', '/contact', '/blog', '/google-ads-specialist'];
 const valid = new Set<string>([
   ...fixed,
   ...INDUSTRY_PAGES.map((p) => industryHref(p.slug)),

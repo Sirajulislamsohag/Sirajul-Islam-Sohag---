@@ -7,6 +7,7 @@ import { Heart } from 'lucide-react';
 import { SOCIAL_ICON_MAP } from '@/components/ui/social-icons';
 import { useCalendly } from '@/providers/calendly-provider';
 const services = [
+  { label: 'Google Ads Specialist', href: '/google-ads-specialist' },
   { label: 'Google Ads Management', href: '/services/google-ads-management' },
   { label: 'Google Ads Audit', href: '/services/google-ads-audit' },
   { label: 'Google Search Ads', href: '/services/google-search-ads' },

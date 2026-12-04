@@ -9,7 +9,7 @@ const post: StaticBlogPost = {
   author: "Sirajul Islam Sohag",
   readTime: 11,
   publishedAt: "2026-11-18T15:48:35.000Z",
-  updatedAt: "2026-12-03T15:54:31.000Z",
+  updatedAt: "2026-12-04T18:30:00.000Z",
   thumbnailAlt: "How to hire a Google Ads expert: interview questions and a candidate scorecard for business owners",
   seo: {
     metaTitle: "How to Hire a Google Ads Expert: 12 Questions",
@@ -129,7 +129,7 @@ const post: StaticBlogPost = {
     {
       title: "Want to See How I Would Answer These for Your Account?",
       paragraphs: [
-        "The best way to judge a Google Ads expert is to hear them talk about your own campaigns. If you want specific answers to these 12 questions for your business, [book a consultation](/contact) or start with a [Google Ads audit](/services/google-ads-audit) to get a prioritized list of what to fix first.",
+        "The best way to judge a Google Ads expert is to hear them talk about your own campaigns. If you want specific answers to these 12 questions for your business, [book a consultation](/contact), see how I work as a [Google Ads specialist](/google-ads-specialist), or start with a [Google Ads audit](/services/google-ads-audit) to get a prioritized list of what to fix first.",
       ],
     },
   ],

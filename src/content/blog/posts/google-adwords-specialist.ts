@@ -12,7 +12,7 @@ const post: StaticBlogPost = {
   ],
   "author": "Sirajul Islam Sohag",
   "publishedAt": "2026-11-20T15:48:39.000Z",
-  "updatedAt": "2026-12-02T15:52:47.000Z",
+  "updatedAt": "2026-12-04T18:30:00.000Z",
   "sourcesChecked": "2026-11-26",
   "thumbnailAlt": "Google AdWords specialist vs Google Ads specialist explained - guide by Sirajul Islam Sohag",
   "seo": {
@@ -132,7 +132,7 @@ const post: StaticBlogPost = {
       "title": "The Bottom Line on AdWords vs Google Ads",
       "paragraphs": [
         "A Google AdWords specialist and a Google Ads specialist are the same role under two names. Judge any candidate on current skills, accurate tracking and honest reporting, not on the title.",
-        "I am a [certified Google Ads specialist](/) with 3+ years of experience managing Google PPC campaigns for US home service businesses. Want a clear view of where your account stands? [Book a free consultation](/contact) or start with a [Google Ads audit](/services/google-ads-audit)."
+        "I am a [certified Google Ads specialist](/google-ads-specialist) with 3+ years of experience managing Google PPC campaigns for US home service businesses. Want a clear view of where your account stands? [Book a free consultation](/contact) or start with a [Google Ads audit](/services/google-ads-audit)."
       ]
     }
   ],
