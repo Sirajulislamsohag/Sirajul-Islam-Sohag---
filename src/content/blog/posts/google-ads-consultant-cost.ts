@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: "Sirajul Islam Sohag",
   readTime: 10,
   publishedAt: "2026-11-22T15:47:40.000Z",
-  updatedAt: "2026-11-28T15:55:46.000Z",
+  updatedAt: "2026-12-04T18:45:00.000Z",
   thumbnailAlt:
     "Google Ads consultant cost breakdown showing management fee, ad spend and extras for a US service business",
   seo: {
@@ -48,7 +48,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         "Google Ads consultant cost is made of three parts: the management fee, your ad spend and any extras. Most confusion comes from mixing these up when comparing quotes.",
         "- **Management fee:** what you pay the consultant to plan, build, optimize and report.\n- **Ad spend:** what you pay Google for clicks. A good consultant never touches this money.\n- **Extras:** one-time setup, conversion tracking work, call tracking software, landing pages or reporting dashboards.",
-        "Ad spend follows Google's own budget rules. Google Ads Help explains that you are [never charged more than 30.4 times your average daily budget](https://support.google.com/google-ads/answer/2375454?hl=en) in a month. A campaign can spend up to 2 times its daily budget on a single day, but the monthly limit still holds.",
+        "Ad spend follows Google's own budget rules. Google Ads Help explains that you are [never charged more than 30.4 times your average daily budget](https://support.google.com/google-ads/answer/2375454?hl=en) in a month. A campaign can spend up to 2 times its daily budget on a single day, but the monthly limit still holds. For a step-by-step method, see how to [set your Google Ads advertising budget](/blog/google-ads-advertising-budget).",
         "So when a consultant quotes $1,000 a month, ask one question. Is that the fee only, or the fee plus the ads? The answer changes the whole comparison.",
       ],
     },

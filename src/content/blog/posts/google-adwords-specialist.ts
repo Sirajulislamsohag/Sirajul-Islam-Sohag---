@@ -12,7 +12,7 @@ const post: StaticBlogPost = {
   ],
   "author": "Sirajul Islam Sohag",
   "publishedAt": "2026-11-20T15:48:39.000Z",
-  "updatedAt": "2026-12-04T18:30:00.000Z",
+  "updatedAt": "2026-12-04T18:45:00.000Z",
   "sourcesChecked": "2026-11-26",
   "thumbnailAlt": "Google AdWords specialist vs Google Ads specialist explained - guide by Sirajul Islam Sohag",
   "seo": {
@@ -46,7 +46,7 @@ const post: StaticBlogPost = {
       "paragraphs": [
         "Yes. A Google AdWords specialist is the same role as a Google Ads specialist, because the platform itself was renamed in 2018. Your account, billing and campaign history carried over unchanged.",
         "Google still keeps a help page titled [Google AdWords is now Google Ads](https://support.google.com/google-ads/answer/9028765) for people who search the old name. The 2018 rebrand also renamed a few related tools:",
-        "- **Google AdWords became Google Ads.** This is the platform you log into today.\n- **AdWords Express became Smart campaigns.** It is the simplified option for very small advertisers.\n- **AdWords Editor became Google Ads Editor.** Specialists use it for bulk changes.\n- **DoubleClick products moved into Google Marketing Platform.** These serve large advertisers, not most local businesses.",
+        "- **Google AdWords became Google Ads.** This is the platform you log into today.\n- **AdWords Express became Smart campaigns.** It is the simplified option for very small advertisers.\n- **AdWords Editor became Google Ads Editor.** Specialists use it for bulk changes.\n- **DoubleClick products moved into Google Marketing Platform.** These serve large advertisers, not most local businesses. One of them, [Google Campaign Manager](/blog/google-campaign-manager-explained), is often confused with Google Ads.",
         "So two profiles with different titles are not offering different services. Both plan, build and optimize Google PPC campaigns. For the full job description, read [what a Google Ads specialist does](/blog/what-does-a-google-ads-specialist-do)."
       ]
     },

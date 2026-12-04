@@ -13,7 +13,7 @@ const post: StaticBlogPost = {
   "author": "Sirajul Islam Sohag",
   "readTime": 8,
   "publishedAt": "2026-11-20T16:30:00.000Z",
-  "updatedAt": "2026-11-23T15:55:18.000Z",
+  "updatedAt": "2026-12-04T18:45:00.000Z",
   "thumbnailAlt": "Roofing Google Ads case study showing cost per conversion falling from $54.76 to $38.99",
   "seo": {
     "metaTitle": "Roofing Google Ads Case Study: 29% Lower Cost per Lead",
@@ -113,7 +113,8 @@ const post: StaticBlogPost = {
         "**Do I need a bigger budget to get more roofing leads?** Not always. In this case study, monthly ad spend fell by 20% and form leads still rose by 28%, because the budget moved away from wasted searches and toward the ones that converted.",
         "**How long does it take to lower cost per lead in Google Ads?** In this account, the improvement showed in the first full month after the changes. A full quarter of data gives a more reliable picture, because roofing demand shifts with weather and season.",
         "**Which roofing keywords converted best in this account?** \"Roof repair near me\" converted at 22.73%, \"roof repair services\" at 22.22%, and roof replacement searches in the search terms report at 44.44%.",
-        "**Can you audit my roofing Google Ads account?** Yes. A [Google Ads audit](/services/google-ads-audit) shows where your budget is leaking and which searches are worth more of it. You can also [contact me](/contact) directly to talk about your account."
+        "**Can you audit my roofing Google Ads account?** Yes. A [Google Ads audit](/services/google-ads-audit) shows where your budget is leaking and which searches are worth more of it. You can also [contact me](/contact) directly to talk about your account.",
+        "**Where can I see a real roofing PPC case study?** This post is a roofing PPC case study from a real US roofing account. Cost per conversion fell from $54.76 to $38.99 while monthly ad spend dropped by 20%. The before and after screenshots are on the [roofing Google Ads case study page](/portfolio/roofing-google-ads)."
       ]
     }
   ]

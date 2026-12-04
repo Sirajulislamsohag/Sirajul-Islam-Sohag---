@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-21T15:50:41.000Z',
-  updatedAt: '2026-12-01T16:05:00.000Z',
+  updatedAt: '2026-12-04T18:45:00.000Z',
   thumbnailAlt:
     'Comparison of six Google PPC campaign types: Search, Performance Max, Shopping, Display, Demand Gen and Video',
   seo: {
@@ -144,6 +144,7 @@ const post: StaticBlogPost = {
         '**What replaced Video action campaigns in Google Ads?** Demand Gen replaced Video action campaigns. Google stopped new Video action campaigns in April 2025 and upgraded the remaining ones by April 2026. Demand Gen uses both video and image ads across YouTube, Discover, Gmail and the Display network, with conversion-focused bidding.',
         '**Are Local Services Ads a Google Ads campaign type?** They are becoming one. Google is moving Local Services Ads into Performance Max campaigns with pay-per-lead goals. Select US home service advertisers start in August 2026, more businesses follow in late 2026, and other countries and categories follow in 2027.',
         '**How many campaign types should a small business run?** Start with one. A small budget split across several campaign types gives each one too little data to work well. Launch Search, track calls and forms, and add a second type only when the first produces leads at a cost per lead you are happy with.',
+        '**How many types of PPC campaigns are there in Google Ads?** Google Ads offers seven campaign types: Search, Performance Max, Shopping, Display, Demand Gen, Video and App. Local Services Ads are a separate product with a pay-per-lead model. Most businesses only need two or three of them, usually Search plus Performance Max or Shopping.'
       ],
     },
     {

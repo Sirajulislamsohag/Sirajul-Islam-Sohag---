@@ -153,6 +153,10 @@ const RELATED_READING = [
   { href: '/blog/google-adwords-specialist', label: 'Google AdWords specialist vs Google Ads specialist' },
   { href: '/blog/how-to-hire-a-google-ads-expert', label: 'How to hire a Google Ads expert' },
   { href: '/blog/google-ads-consultant-cost', label: 'Google Ads consultant cost' },
+  { href: '/blog/google-ppc-campaign-types', label: 'The 6 types of Google PPC campaigns' },
+  { href: '/blog/google-ads-advertising-budget', label: 'How to set a Google Ads budget' },
+  { href: '/blog/google-ppc-campaigns-ad-scheduling', label: 'PPC ad scheduling for local services' },
+  { href: '/blog/roofing-google-ads-case-study-cost-per-lead', label: 'Roofing Google Ads case study' },
 ];
 
 const SERVICE_SLUGS = [
