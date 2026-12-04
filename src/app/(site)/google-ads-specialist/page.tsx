@@ -238,7 +238,13 @@ export default function GoogleAdsSpecialistPage() {
               </p>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold tracking-tight mb-4">{H1}</h1>
               <p className="text-xl md:text-2xl font-heading font-semibold text-[var(--text)] mb-4">
-                More qualified leads, a lower cost per lead and tracking you can trust.
+                More qualified leads, a lower cost per lead and higher ROAS with accurate tracking.
+              </p>
+              <p className="text-[var(--text-secondary)] text-base md:text-lg leading-relaxed mb-4">
+                A Google Ads specialist plans, launches, tracks and optimizes advertising campaigns across Google Search,
+                Performance Max, Shopping, Display and YouTube to generate leads or sales at a profitable cost. Unlike a
+                general PPC marketer who splits time across many ad platforms, I focus on Google&apos;s ecosystem, including
+                Google Analytics 4, Google Tag Manager and Merchant Center.
               </p>
               <p className="text-[var(--text-secondary)] text-base md:text-lg leading-relaxed mb-6">
                 I plan, launch, track and optimize paid advertising campaigns across Google&apos;s network, including Search,
@@ -296,12 +302,6 @@ export default function GoogleAdsSpecialistPage() {
             Work directly with a certified Google Ads specialist on campaign builds, conversion tracking, testing and
             daily optimization. You get one accountable expert focused on qualified leads and sales, backed by 3+ years
             of hands-on experience and real results from the accounts I manage.
-          </p>
-          <p className="text-[var(--text-secondary)] leading-relaxed mb-4">
-            A Google Ads specialist plans, launches, tracks and optimizes advertising campaigns across Google Search,
-            Performance Max, Shopping, Display and YouTube to generate leads or sales at a profitable cost. Unlike a
-            general PPC marketer who splits time across many ad platforms, I focus on Google&apos;s ecosystem, including
-            Google Analytics 4, Google Tag Manager and Merchant Center.
           </p>
           <p className="text-[var(--text-secondary)] leading-relaxed">
             Want the full picture of the role? Read{' '}
