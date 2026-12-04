@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-30T15:53:40.000Z',
+  updatedAt: '2026-12-04T15:49:07.000Z',
   thumbnailAlt:
     'Google lead generation for HVAC: a year-round calendar shifting Google Ads budget between cooling, heating and maintenance leads, with calls tracked to booked jobs',
   seo: {
@@ -97,7 +98,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'Track HVAC leads to booked jobs by tagging every call and form with its source, then matching it to the job sheet. Without that link, Google optimizes toward calls, not revenue.',
         '1. **Track calls and forms as separate conversions.** Use Google Ads conversion tracking, Google Tag Manager and Google Analytics 4.\n2. **Set a minimum call length.** Short wrong-number calls should not count as leads.\n3. **Record the source on every job.** Your CSR asks or the call tracking system tags it automatically.\n4. **Mark the outcome.** Note whether each lead became a booked call, a sold repair or a sold system.\n5. **Feed results back to Google Ads.** Importing booked or sold jobs as conversions helps bidding learn which leads matter.\n6. **Review cost per booked job monthly.** Compare it by lead type, not just by campaign.',
-        'My [Google Ads conversion tracking service](/services/google-ads-conversion-tracking) sets up these steps, so every dollar of spend links to a lead you can see.',
+        'My [Google Ads conversion tracking service](/services/google-ads-conversion-tracking) sets up these steps, so every dollar of spend links to a lead you can see. For the call side in detail, see my guide to [Google Ads call tracking for better leads](/blog/google-ads-call-tracking-leads).',
       ],
     },
     {
