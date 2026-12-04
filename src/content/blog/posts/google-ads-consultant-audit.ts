@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-03T15:49:05.000Z',
+  updatedAt: '2026-12-04T15:49:07.000Z',
   thumbnailAlt:
     'Google Ads audit process: a consultant checks conversion tracking, search terms, settings, structure, bidding, ads and landing pages in order, then ranks fixes in a priority table',
   seo: {
@@ -73,7 +74,7 @@ const post: StaticBlogPost = {
         'Conversion tracking comes first because Smart Bidding learns only from the conversions you report. If tracking counts the wrong actions, Google spends more to get more of them.',
         '### What a consultant looks for',
         '- The same call or form counted twice by two different tags.\n- Page views or button clicks set as primary conversions.\n- Calls from ads and calls from the website not tracked at all.\n- Conversion counts in Google Ads that do not match GA4 or the CRM.',
-        'The fastest test is a real one. Submit a test form and make a test call, then check that each records once. If you want this done for you, my [conversion tracking service](/services/google-ads-conversion-tracking) covers calls, forms and GA4.',
+        'The fastest test is a real one. Submit a test form and make a test call, then check that each records once. If you want this done for you, my [conversion tracking service](/services/google-ads-conversion-tracking) covers calls, forms and GA4. For a closer look at phone leads, read how [Google Ads call tracking counts real calls](/blog/google-ads-call-tracking-leads).',
       ],
     },
     {
