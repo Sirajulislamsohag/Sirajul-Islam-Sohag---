@@ -290,22 +290,22 @@ export default function GoogleAdsSpecialistPage() {
         </div>
       </section>
 
-      {/* Definition (answer-engine friendly) */}
+      {/* Direct intro (no question heading), keeps the definition sentence for answer engines */}
       <Section>
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-heading font-bold tracking-tight mb-5">What is a Google Ads specialist?</h2>
-          <p className="text-lg md:text-xl leading-relaxed text-[var(--text)] mb-5">
-            A Google Ads specialist is a paid search professional who plans, launches, tracks and optimizes advertising
-            campaigns across Google Search, Performance Max, Shopping, Display and YouTube to generate leads or sales at a
-            profitable cost.
+          <p className="text-xl md:text-2xl font-heading font-semibold leading-relaxed text-[var(--text)] mb-6">
+            Work directly with a certified Google Ads specialist on campaign builds, conversion tracking, testing and
+            daily optimization. You get one accountable expert focused on qualified leads and sales, backed by 3+ years
+            of hands-on experience and real results from the accounts I manage.
           </p>
           <p className="text-[var(--text-secondary)] leading-relaxed mb-4">
-            Unlike a general PPC marketer who splits time across Meta, Microsoft and Amazon ads, a Google Ads specialist
-            focuses on Google&apos;s ecosystem. That includes the tools that decide whether campaigns succeed: Google
-            Analytics 4, Google Tag Manager, Merchant Center and offline conversion imports.
+            A Google Ads specialist plans, launches, tracks and optimizes advertising campaigns across Google Search,
+            Performance Max, Shopping, Display and YouTube to generate leads or sales at a profitable cost. Unlike a
+            general PPC marketer who splits time across many ad platforms, I focus on Google&apos;s ecosystem, including
+            Google Analytics 4, Google Tag Manager and Merchant Center.
           </p>
           <p className="text-[var(--text-secondary)] leading-relaxed">
-            For a deeper look at the role, read{' '}
+            Want the full picture of the role? Read{' '}
             <Link href="/blog/what-does-a-google-ads-specialist-do" className="text-primary font-medium hover:underline">
               what a Google Ads specialist does day to day
             </Link>{' '}
@@ -406,7 +406,7 @@ export default function GoogleAdsSpecialistPage() {
       <section className="border-y border-[var(--border)] bg-[var(--bg-card)]/40">
         <CaseStudiesSection
           id="specialist-case-studies"
-          title="Proof from real Google Ads accounts"
+          title="View My Case Studies"
           subtitle="Before and after results from campaigns I manage. Client names are kept private."
         />
       </section>
