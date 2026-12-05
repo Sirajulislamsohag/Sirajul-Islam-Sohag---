@@ -1,7 +1,7 @@
 import { SITE_URL, PERSON_NAME, BRAND_NAME, LINKEDIN_URL, absoluteUrl, jsonLdScript } from '@/lib/seo';
 
 /**
- * Site-wide structured data: WebSite, Person and ProfessionalService.
+ * Site-wide structured data: WebSite, Person and Organization (ProfessionalService).
  * Rendered once in the root layout so every page carries it.
  */
 export function SiteSchema() {
@@ -16,7 +16,7 @@ export function SiteSchema() {
         '@id': `${SITE_URL}/#website`,
         url: SITE_URL,
         name: BRAND_NAME,
-        publisher: { '@id': personId },
+        publisher: { '@id': businessId },
         inLanguage: 'en-US',
       },
       {
@@ -41,10 +41,12 @@ export function SiteSchema() {
         alumniOf: { '@type': 'CollegeOrUniversity', name: 'Jahangirnagar University' },
       },
       {
-        '@type': 'ProfessionalService',
+        '@type': ['Organization', 'ProfessionalService'],
         '@id': businessId,
         name: BRAND_NAME,
+        alternateName: PERSON_NAME,
         url: SITE_URL,
+        logo: absoluteUrl('/favicon.png'),
         image: absoluteUrl('/siraj.webp'),
         description:
           'Google Ads management, conversion tracking and PPC consulting for home service, local service and e-commerce businesses.',
