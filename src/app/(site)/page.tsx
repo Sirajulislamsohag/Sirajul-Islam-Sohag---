@@ -37,9 +37,9 @@ export default function HomePage() {
       <CaseStudiesSection id="portfolio" />
       <IndustryExpertise />
       <ToolsPlatformsIcons/>
+      <ClientReviews />
       <HowIBringSuccess />
       <Certificates />
-      <ClientReviews />
       <CTASection />
       <Contact />
       <Footer />
