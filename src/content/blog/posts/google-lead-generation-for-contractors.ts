@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-16T15:52:15.000Z',
-  updatedAt: '2026-11-30T15:53:40.000Z',
+  updatedAt: '2026-12-05T15:47:48.000Z',
   thumbnailAlt: 'Google lead generation for contractors: Business Profile, Local Services Ads, Search ads and lead forms feeding a project pipeline',
   seo: {
     metaTitle: 'Google Lead Generation for Contractors',
@@ -57,7 +57,7 @@ const post: StaticBlogPost = {
         'A common contractor setup is one campaign with keywords like "contractor near me" and "home renovation". It produces leads, but mostly small jobs and handyman requests, and the report cannot show which projects the money produced.',
         'A better structure gives each project type that deserves its own budget its own campaign. For a remodeling contractor, that might look like this:',
         '1. **Kitchen remodeling:** keywords such as kitchen remodeling contractor, kitchen renovation company and kitchen remodel cost, sending clicks to a kitchen page.\n2. **Bathroom remodeling:** bathroom remodel, walk-in shower installation and tub to shower conversion, sending clicks to a bathroom page.\n3. **Additions and basements:** home addition contractor and basement finishing, with a higher cost per lead allowed because the projects are larger.\n4. **General contractor terms:** broad searches like general contractor near me, run with a capped budget and tight negative keywords so they cannot crowd out the project campaigns.',
-        'Each campaign then gets its own ads that name the project, the service area and the reasons to choose you: licensing, insurance, warranties, financing, reviews and free in-home estimates. You can see a full example of this project-based structure, with sample ad groups and negative keywords, on my [Google Ads for contractors](/google-ads-for-contractors) page.',
+        'Each campaign then gets its own ads that name the project, the service area and the reasons to choose you: licensing, insurance, warranties, financing, reviews and free in-home estimates. You can see a full example of this project-based structure, with sample ad groups and negative keywords, on my [Google Ads for contractors](/google-ads-for-contractors) page. Remodelers can go deeper with my guide to [Google PPC for remodeling companies](/blog/google-ppc-remodeling-companies), which adds keyword buckets, a cost per lead calculator and signed contract tracking.',
         '### The negative keywords contractors almost always need',
         'Contractor keywords attract a lot of searches that will never become a project. A starting negative list usually covers job seekers (jobs, hiring, salary), training and licensing (license, exam, school), DIY research (how to, diy, youtube), supplies and big-box stores, and any services you do not offer. After launch, review the search terms report every week and keep adding to it. If you want the full picture of how keywords, match types and the auction fit together, my guide on [how Google PPC campaigns work](/blog/how-google-ppc-campaigns-work) walks through it step by step.'
       ],
