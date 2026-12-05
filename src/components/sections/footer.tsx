@@ -147,15 +147,8 @@ export function Footer() {
           </div>
         </motion.div>
 
-        {/* Brand Reveal */}
-        <div className="flex items-center justify-center overflow-hidden py-8">
-          <h2 className="text-[15vw] font-heading font-black leading-[0.8] uppercase tracking-tighter text-white/5">
-            Sirajul
-          </h2>
-        </div>
-
         {/* Bottom Bar */}
-        <div className="border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div className="mt-12 border-t border-white/10 pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/40">
             © {new Date().getFullYear()} {SITE_CONFIG.fullName}. All rights reserved.
           </p>
