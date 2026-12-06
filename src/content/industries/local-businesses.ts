@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const localBusinesses: IndustryPage = {
   slug: 'google-ads-for-local-businesses',
+  cardText: "Connect with people searching for products and services in your service area.",
   sectionId: 'local-business',
   name: 'Local Businesses',
   noun: 'local businesses',
@@ -20,16 +21,17 @@ export const localBusinesses: IndustryPage = {
   suggestedKeywords: ['local ppc management', 'google ads for small business', 'local lead generation google ads', 'google ads near me campaigns'],
   searchIntent: 'Commercial: local business owners looking for Google Ads management to get more calls, bookings and visits.',
 
-  h1: 'Google Ads for Local Businesses',
-  heroHeadline: 'Local PPC that reaches nearby customers at the moment they need you',
-  heroText:
-    'Local businesses win on Google when they show up for people nearby who are ready to call, book or visit. I build local campaigns with tight service-area targeting, call and direction tracking, and ad copy that makes your business the obvious choice in your area, without the wasted clicks that come from default settings.',
-  overview:
-    'Google Ads for local businesses works best when campaigns are built around a real service area and real customer intent. Local business PPC is different from national campaigns: tighter targeting, more phone calls and less room for wasted clicks. Whether you run a shop, a clinic or a service company, I set up local service Google Ads that focus on booked customers.',
+  h1: "Google Ads for Local Businesses",
+  heroHeadline: "Reach More Local Customers and Grow Your Business",
+  heroText: "When people need a nearby service or product, Google is often the first place they search. They may search for a dentist, repair shop, cleaning company, restaurant, or another local business. The question is simple: will they find your business or your competitor? Google Ads can help your business appear in front of people searching for what you offer. I help local businesses create and manage Google Ads campaigns that focus on relevant traffic, genuine inquiries, and measurable results.",
+  overview: "Local advertising is about reaching the right people in the right locations.",
   valueProps: [
-    'Presence-only targeting so you pay for people in your area, not people reading about it',
-    'Call, form, booking and direction-request tracking',
-    'Google Business Profile connected for location and call assets',
+    "Reach customers searching in your service area",
+    "Generate more phone calls and website inquiries",
+    "Promote specific products and services",
+    "Increase appointment and booking requests",
+    "Control where and when your ads appear",
+    "Understand how much you spend to generate leads"
   ],
   heroImage: {
     src: '/industries/google-ads-for-local-service-business.webp',
@@ -44,64 +46,44 @@ export const localBusinesses: IndustryPage = {
 
   challenges: [
     {
-      title: 'Ads showing outside your area',
-      text: 'Google\'s default "Presence or interest" setting shows your ads to people who are merely interested in your city. For a local business, that is budget spent on people who will never walk in or call.',
+      "title": "Reaching People Outside Your Area",
+      "text": "Your business may only serve certain cities or neighborhoods. Showing ads to people who cannot become customers wastes money. I review location settings to help keep your campaigns focused on the areas you serve."
     },
     {
-      title: 'Competing with national brands and lead aggregators',
-      text: 'Big brands and lead-selling directories bid on the same local searches. A small account needs sharper keywords and better ads to win clicks at a fair price.',
+      "title": "Competing With Other Local Businesses",
+      "text": "Several businesses may target the same keywords. A clear campaign structure, relevant ads, and useful landing pages can help your business compete more effectively."
     },
     {
-      title: 'Google Business Profile not connected',
-      text: 'Without location assets, your ads miss calls and direction requests from Maps and lose the local trust signals that reviews provide.',
+      "title": "Getting Clicks Without Customer Inquiries",
+      "text": "More website traffic does not always mean more customers. Your ads and landing pages need to match what people are searching for and make it easy to contact your business."
     },
     {
-      title: 'Generic ads',
-      text: 'Ads that do not mention your neighborhood, city or what makes you local lose to competitors whose ads do.',
-    },
-    {
-      title: 'Conversions that are not tracked',
-      text: 'Calls, bookings and store visits are the real outcomes for a local business. Most small accounts track none of them properly, so the platform cannot optimize.',
-    },
+      "title": "Not Knowing Which Ads Work",
+      "text": "Without proper conversion tracking, you may know how many clicks you received but not how many genuine inquiries came from those clicks. I help measure the actions that matter to your business."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research with local intent',
-      text: 'I focus on the searches that signal someone nearby is ready to act: "near me", city and neighborhood names, "open now", "same day" and the specific service or product you offer.',
+      "title": "Target the Right Locations",
+      "text": "I organize location targeting around your actual business area. Depending on your business, this may include specific cities, ZIP codes, or a reasonable radius around your location."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Local Search campaigns capture people actively looking. Performance Max with store goals is added for businesses that want foot traffic, and Local Services Ads for eligible service categories.',
+      "title": "Focus on High-Intent Keywords",
+      "text": "I research keywords that show customers are looking for a product or service. Examples include: \"Service near me\", \"Best [service] in [city]\", \"[Service] company in [location]\", and \"Book [service] near me\"."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'Campaigns are split by service or product line and, for multi-location businesses, by location. Ad groups stay tight so the ad matches the search.',
+      "title": "Create Relevant Ads",
+      "text": "Your ad should tell potential customers what you offer, where you operate, and how they can contact you."
     },
     {
-      title: 'Local ad copy',
-      text: 'Headlines mention the city or neighborhood, years in the community, reviews, hours and what makes you different from the chain down the road. Call, location and review assets add trust.',
+      "title": "Manage Search Terms",
+      "text": "I review search terms regularly and add negative keywords to reduce irrelevant clicks."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting is set to the exact area your customers come from, using "Presence" so only people physically there trigger ads. Bid adjustments favor the neighborhoods that convert.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'Jobs, DIY, wholesale, "free" and unrelated brand searches are blocked before launch, with weekly additions from real search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Local budgets are often small, so every click matters. I start with controlled bidding, then move to conversion-based bidding once calls and bookings are tracked reliably.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly search term reviews keep the account focused on the exact searches that bring customers through the door.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Local landing pages show the address, hours, phone number, reviews, service area and a simple way to book or call. For store visits, directions and a map are front and center.',
-    },
+      "title": "Improve Landing Pages",
+      "text": "A good landing page should clearly explain your service, show important business information, and make contacting you simple."
+    }
   ],
 
   campaignExamples: [
@@ -176,8 +158,7 @@ export const localBusinesses: IndustryPage = {
     'Purchase or booked service',
     'Repeat customer and reviews',
   ],
-  trackingText:
-    'I track calls from ads and from your website, form submissions, online bookings and direction requests as separate conversion actions through Google Tag Manager and GA4. With Google Business Profile linked, store visit and local action data appear in Google Ads too. For businesses with a booking system or POS, offline conversion tracking connects completed appointments and sales back to the search that started them.',
+  trackingText: "For local businesses, phone calls and contact forms can be important sources of new customers. I help measure: calls from Google Ads, website phone calls, contact form submissions, booking requests, and other relevant conversion actions. This information helps us understand which campaigns are generating useful inquiries.",
 
   subcategories: [
     { title: 'Local service businesses', text: 'Trades, cleaners, movers, pest control, locksmiths and other services booked by phone or form.' },
@@ -190,50 +171,26 @@ export const localBusinesses: IndustryPage = {
 
   faqs: [
     {
-      question: 'Can Google Ads get more people to visit my store?',
-      answer:
-        'Yes. With your Google Business Profile linked, campaigns can optimize for direction requests and store visits rather than just website clicks, and ads show your address, hours and reviews.',
+      "question": "Are Google Ads suitable for small local businesses?",
+      "answer": "Yes. Google Ads can help small businesses reach people searching for their services. The campaign structure and budget should match the business's location, competition, and goals."
     },
     {
-      question: 'How small a budget can a local business start with?',
-      answer:
-        'Smaller than most people expect, as long as the budget buys enough clicks each day to learn. I review the cost per click in your market and recommend a starting budget in the free audit.',
+      "question": "Can I target only my city or ZIP codes?",
+      "answer": "Yes. Google Ads offers location-targeting options that can help you focus on selected areas."
     },
     {
-      question: 'Why am I getting calls from outside my area?',
-      answer:
-        'Usually because location targeting is set to "Presence or interest". Switching to "Presence" and tightening the target list fixes most of it.',
+      "question": "Should I use Search Ads or Performance Max?",
+      "answer": "It depends on your business and goals. Search campaigns can reach people with specific search intent. Performance Max can help reach customers across Google's advertising channels. The right choice depends on your available data, budget, and campaign objectives."
     },
     {
-      question: 'Do you manage Local Services Ads?',
-      answer:
-        'Yes, for eligible categories. They charge per lead, appear above Search ads and work well alongside a Search campaign.',
-    },
-    {
-      question: 'Should I bid on my own business name?',
-      answer:
-        'Usually yes, at a low cost. It protects your name from competitors and lead aggregators and gives you control over what people see when they search for you.',
-    },
-    {
-      question: 'How do you track phone calls?',
-      answer:
-        'Calls from ads and from your website are tracked with call tracking and a minimum duration, so misdials and spam are not counted as conversions.',
-    },
-    {
-      question: 'How quickly will I see results?',
-      answer:
-        'Local Search campaigns often produce calls and bookings in the first week. The first month is about cutting waste and tuning targeting so cost per customer comes down.',
-    },
-    {
-      question: 'Do I need a new website?',
-      answer:
-        'Not necessarily. A focused landing page with your phone number, hours, reviews and a simple booking option usually does the job. I review your current site and recommend the smallest changes that will help.',
-    },
+      "question": "Can you track phone calls and website leads?",
+      "answer": "Yes. I can help set up conversion tracking for calls, forms, and other important actions, depending on your website and tracking setup."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free local Google Ads audit',
-    text: 'I will check your targeting, search terms, tracking and Google Business Profile connection and show you where local budget is being wasted.',
+    "heading": "Let's Help More Local Customers Find Your Business",
+    "text": "Your next customer could already be searching on Google. Let's build a campaign that helps them find you."
   },
 
   relatedServices: ['google-ads-management', 'google-search-ads', 'google-ads-conversion-tracking', 'google-ads-audit'],

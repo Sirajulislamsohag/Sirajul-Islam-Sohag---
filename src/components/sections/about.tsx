@@ -56,13 +56,13 @@ export function About() {
         {/* Section Header (Imageless) */}
         <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20">
           <TextReveal variant="fade-up" as="p" className="text-primary font-medium text-sm uppercase tracking-wider mb-3">
-            About My Work & Philosophy
+            About Me
           </TextReveal>
           <TextReveal variant="fade-up" delay={0.1} as="h1" className="section-heading mb-6">
-            Driving Scalable Growth Through <span className="text-gradient">Data-Driven Strategy</span>
+            I Help Businesses <span className="text-gradient">Grow With Google Ads.</span>
           </TextReveal>
           <TextReveal variant="fade-up" delay={0.2} as="p" className="section-subheading text-lg leading-relaxed">
-            I'm Sirajul Islam Sohag (Sirajul Sohag), a Google Ads and analytics specialist. With 3+ years of hands-on experience in performance marketing, I combine deep data analytics with creative strategy to build marketing engines that generate consistent, high-ROI revenue for 100+ brands worldwide.
+            I&apos;m Sirajul Islam Sohag, a Certified Google Ads Expert, PPC Consultant, and Web Analyst. I help businesses turn their advertising budgets into meaningful results through Google Ads, conversion tracking, and data-driven marketing strategies.
           </TextReveal>
           <p className="text-[var(--text-secondary)] leading-relaxed mt-4">
             Still seeing the old title?{' '}
@@ -75,6 +75,32 @@ export function About() {
             </Link>{' '}
             page shows what I can do for you.
           </p>
+        </div>
+
+        {/* Philosophy and story */}
+        <div className="max-w-3xl mx-auto mb-16 md:mb-20 space-y-5 text-[var(--text-secondary)] text-base md:text-lg leading-relaxed">
+          <p>But let me tell you something.</p>
+          <p>I don&apos;t believe successful advertising is just about getting more clicks.</p>
+          <p>
+            You can have thousands of clicks and still struggle to get customers. You can spend more money and still fail to grow your business.
+          </p>
+          <p>
+            That&apos;s why I focus on the things that really matter: qualified leads, phone calls, booked jobs, sales, and revenue.
+          </p>
+          <h2 className="text-2xl md:text-3xl font-heading font-bold text-[var(--text)] pt-6">How I Got Here</h2>
+          <p>My journey into digital marketing started with a simple interest in understanding how online businesses attract customers.</p>
+          <p>
+            I started learning Google Ads in late 2022. The more I explored it, the more interested I became in understanding how advertising, data, and customer behavior work together.
+          </p>
+          <p>I spent time learning campaign structures, keyword research, bidding strategies, conversion tracking, and analytics.</p>
+          <p>Then came the real learning experience: working with actual businesses.</p>
+          <p>
+            Every account brought a different challenge. Some needed more leads. Some were spending too much without getting enough results. Others had tracking problems and didn&apos;t even know which campaigns were generating customers.
+          </p>
+          <p>
+            Those experiences helped me understand that good Google Ads management requires more than technical knowledge. It requires patience, problem-solving, business understanding, and continuous learning.
+          </p>
+          <p>Today, I work with businesses across different industries and help them improve their advertising performance.</p>
         </div>
 
         {/* Stats Banner Grid (Imageless Visual Hero Component) */}

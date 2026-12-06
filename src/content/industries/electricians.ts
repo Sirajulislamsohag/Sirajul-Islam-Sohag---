@@ -6,6 +6,7 @@ import type { IndustryPage } from '../types';
  */
 export const electricians: IndustryPage = {
   slug: 'google-ads-for-electricians',
+  cardText: "Generate inquiries for residential and commercial electrical services.",
   sectionId: 'electrical',
   name: 'Electricians',
   noun: 'electrical contractors',
@@ -20,14 +21,17 @@ export const electricians: IndustryPage = {
   suggestedKeywords: ['electrical contractor advertising', 'electrician lead generation', 'ev charger installation leads', 'panel upgrade google ads'],
   searchIntent: 'Commercial: electrical contractors looking for Google Ads management or lead generation help.',
 
-  h1: 'Google Ads for Electricians',
-  heroHeadline: 'Electrical PPC that favors panel upgrades and EV chargers over $99 call-outs',
-  heroText:
-    'Electrical work ranges from a tripped breaker to a full service upgrade. If your Google Ads account treats every search the same, the budget drifts toward the smallest jobs. I structure electrician campaigns around the work you want more of, in the areas you serve, with tracking that shows which searches become real jobs.',
+  h1: "Google Ads for Electricians",
+  heroHeadline: "Generate More Electrical Service Leads With Google Ads",
+  heroText: "When homeowners need electrical repairs, lighting installation, panel upgrades, or emergency electrical services, they often search Google for a qualified electrician. If your business does not appear in those searches, potential customers may contact your competitors instead. Google Ads can help your electrical business reach people who are actively looking for your services. I help electricians build and manage Google Ads campaigns that focus on local visibility, qualified inquiries, and measurable results.",
+  overview: "With a well-managed campaign, your business can: generate more electrical service calls, promote electrical repairs and installations, reach customers looking for emergency electricians, get more inspection and estimate requests, target your local service areas, and measure calls and website inquiries.",
   valueProps: [
-    'Separate campaigns for emergency, panel and service upgrades, EV chargers and rewiring',
-    'Residential and commercial searches kept apart with their own ads and pages',
-    'Negative keywords that block apprenticeships, courses, parts and DIY traffic',
+    "Generate more electrical service calls",
+    "Promote electrical repairs and installations",
+    "Reach customers looking for emergency electricians",
+    "Get more inspection and estimate requests",
+    "Target your local service areas",
+    "Measure calls and website inquiries"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1758101755915-462eddc23f57',
@@ -42,64 +46,48 @@ export const electricians: IndustryPage = {
 
   challenges: [
     {
-      title: 'Small jobs eating the budget',
-      text: 'Generic "electrician near me" traffic brings a lot of outlet and switch repairs. Without a service split, higher-value work like panel upgrades and rewiring never gets enough budget.',
+      "title": "Competing for Local Searches",
+      "text": "Several electrical companies may advertise for the same services in your area. Your campaigns need relevant keywords, useful ad copy, and clear landing pages to compete effectively."
     },
     {
-      title: 'Training, licensing and job searches',
-      text: '"Electrician apprenticeship", "electrician license" and "electrician salary" look like your keywords. They are never your customers.',
+      "title": "Irrelevant DIY Searches",
+      "text": "Searches for electrical diagrams, wiring instructions, tools, and DIY repairs may use similar words to your service keywords. Negative keywords can help reduce these unwanted clicks."
     },
     {
-      title: 'Landing pages that do not match the search',
-      text: 'Someone searching "EV charger installation" who lands on a general electrical home page usually leaves. Each major service needs its own page.',
+      "title": "Mixing Different Electrical Services",
+      "text": "Electrical repairs, panel upgrades, lighting installation, and commercial electrical work attract different customers. Organizing campaigns around services can make your advertising more relevant."
     },
     {
-      title: 'Product and DIY intent',
-      text: 'Searches for breakers, wire gauges and "how to install a ceiling fan" are DIY or shopping searches, not service requests.',
+      "title": "Poor Conversion Tracking",
+      "text": "Without proper tracking, you may not know which campaigns generate calls and estimate requests. I help measure the actions that matter to your business."
     },
     {
-      title: 'No lead quality feedback',
-      text: 'If a $99 outlet call and a $4,000 panel upgrade both count as one conversion, Smart Bidding will chase the cheap one.',
-    },
+      "title": "Advertising Outside Your Service Area",
+      "text": "Location targeting should match the areas your electricians can serve. This helps reduce inquiries from locations you cannot cover."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by job value',
-      text: 'Electrical searches are grouped into emergency and repair, panel and service upgrades, EV charger installation, rewiring and remodel electrical, lighting and ceiling fans, generators, and commercial. Each gets its own budget based on job value.',
+      "title": "Organize Campaigns by Electrical Services",
+      "text": "Depending on your business, campaigns may target: residential electrical repairs, commercial electrical services, electrical panel upgrades, lighting installation, wiring and rewiring, electrical inspections, and emergency electrician services."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Search is where homeowners and businesses look for a licensed electrician. Campaigns start with the highest-value, highest-intent searches and expand from there.',
+      "title": "Target High-Intent Searches",
+      "text": "Examples include: electrician near me, emergency electrician in [city], electrical panel upgrade, electrical repair service, and licensed electrician in [location]."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'High-value services get their own campaigns so you can give them priority budget. Smaller repair work is grouped with a capped budget rather than removed entirely.',
+      "title": "Improve Local Targeting",
+      "text": "I focus on your actual service areas and review location performance regularly."
     },
     {
-      title: 'Electrician-specific ad copy',
-      text: 'Ads lead with licensed and insured, code-compliant work, permits handled, upfront pricing and, for EV chargers and panels, rebates and financing where available.',
+      "title": "Write Relevant Ad Copy",
+      "text": "Your ads should clearly communicate your services, locations, and contact options."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting matches your service area at ZIP code level with presence-only settings. EV charger campaigns can be weighted toward neighborhoods with higher EV adoption.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A pre-built electrician negative list removes apprenticeship, school, salary, parts, DIY and unrelated terms from day one and grows weekly.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'High-value campaigns get higher target CPAs because the jobs justify it. Repair campaigns are held to a tighter cost per lead. Bidding moves to conversion-based strategies once tracking is clean.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly search term reviews catch new opportunities such as "whole house surge protector installation" and cut the DIY and product searches that slip through.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Each high-value service gets a dedicated page: EV charger installation with rebate info, panel upgrades with pricing guidance, generators with brand options, all with a short form and tap-to-call.',
-    },
+      "title": "Optimize Search Terms",
+      "text": "I review search terms to identify irrelevant clicks and find new opportunities."
+    }
   ],
 
   campaignExamples: [
@@ -180,8 +168,7 @@ export const electricians: IndustryPage = {
     'Job approved and completed',
     'Revenue by service type',
   ],
-  trackingText:
-    'I set up call tracking, form tracking and GA4 events so every lead action is recorded with the service and keyword that produced it. Because job values vary so much in electrical work, offline conversion tracking matters here: approved estimates and completed job values are imported back into Google Ads so bidding can favor panel upgrades, EV chargers and rewiring over small repairs.',
+  trackingText: "I help track important customer actions, including: calls from Google Ads, calls from your website, contact form submissions, inspection requests, and estimate inquiries. These insights help you understand which campaigns are generating potential customers.",
 
   subcategories: [
     { title: 'Residential electrical repair', text: 'Outlets, switches, breakers and troubleshooting. High volume, lower job value.' },
@@ -194,50 +181,26 @@ export const electricians: IndustryPage = {
 
   faqs: [
     {
-      question: 'Can Google Ads bring EV charger installation leads?',
-      answer:
-        'Yes. EV charger installation is one of the fastest-growing electrical searches. A dedicated campaign and landing page with rebate and charger brand details performs much better than folding it into a general electrician campaign.',
+      "question": "Can Google Ads generate emergency electrician calls?",
+      "answer": "Yes. You can target searches related to emergency electrical services. Your campaign schedule should match your actual availability."
     },
     {
-      question: 'How do you avoid low-value electrical jobs?',
-      answer:
-        'By giving high-value services their own campaigns and budgets, capping budget on general repair, blocking DIY and price-only searches, and importing job values so bidding favors bigger work.',
+      "question": "Should residential and commercial electrical services be separate?",
+      "answer": "In many cases, yes. They often have different customers, search terms, and project values."
     },
     {
-      question: 'What budget does an electrician need for Google Ads?',
-      answer:
-        'It depends on your market and which services you advertise. A campaign focused on panel upgrades and EV chargers in one metro needs a different budget than a general repair campaign across a region. I recommend a starting budget after reviewing your area in the free audit.',
+      "question": "Can I target specific cities and ZIP codes?",
+      "answer": "Yes. Google Ads allows location targeting to help you focus on the areas your business serves."
     },
     {
-      question: 'Do you work with commercial electrical contractors?',
-      answer:
-        'Yes. Commercial campaigns use different keywords, longer sales cycles and landing pages written for property managers, builders and facility teams.',
-    },
-    {
-      question: 'How fast will I see leads?',
-      answer:
-        'Repair and emergency campaigns can produce calls within days. Panel, EV and rewiring leads take a little longer because people compare quotes, but they are worth far more.',
-    },
-    {
-      question: 'Do you handle Local Services Ads for electricians?',
-      answer:
-        'Yes, where available. Local Services Ads work well for urgent electrical searches and run alongside Search campaigns.',
-    },
-    {
-      question: 'Can you track which keyword produced a signed job?',
-      answer:
-        'Yes, with call tracking, form tracking and offline conversion imports from your CRM or job management software.',
-    },
-    {
-      question: 'Will you need to change my website?',
-      answer:
-        'Usually I recommend dedicated landing pages for your top services. You or your developer can build them, or I can provide the structure and copy.',
-    },
+      "question": "How do you measure electrical leads?",
+      "answer": "You can measure phone calls, contact forms, inspection requests, and other relevant conversion actions."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your electrical business',
-    text: 'I will review your campaigns, search terms and tracking and show you where high-value jobs are being missed.',
+    "heading": "Let's Get More Customers for Your Electrical Business",
+    "text": "Let's review your current advertising and build a strategy around the services you want to grow."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-search-ads', 'google-ads-audit'],

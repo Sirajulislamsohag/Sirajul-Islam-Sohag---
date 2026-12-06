@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const roofing: IndustryPage = {
   slug: 'google-ads-for-roofing',
+  cardText: "Reach homeowners searching for roof repairs, replacements, inspections, and other roofing services.",
   sectionId: 'roofing',
   name: 'Roofers',
   noun: 'roofing companies',
@@ -26,16 +27,17 @@ export const roofing: IndustryPage = {
   ],
   searchIntent: 'Commercial: roofing business owners looking for someone to run or fix their Google Ads.',
 
-  h1: 'Google Ads for Roofers',
-  heroHeadline: 'Roofing PPC that books inspections, not just clicks',
-  heroText:
-    'I run Google Ads for roofing contractors in the US. Campaigns are built around roof repair, roof replacement and storm damage searches in the ZIP codes you serve, with call tracking and lead filtering so you know exactly which jobs your ad spend paid for.',
-  overview:
-    'Google Ads for roofers only pays off when ads reach homeowners who need a roof repaired or replaced now. I manage roofing Google Ads accounts with service-split campaigns, tight ZIP code targeting and call tracking. Good PPC for roofing companies is less about spending more and more about blocking the clicks that never become inspections.',
+  h1: "Google Ads for Roofing Companies",
+  heroHeadline: "Generate More Roofing Leads and Book More Inspections",
+  heroText: "When homeowners notice a roof leak, damaged shingles, or storm damage, they often search Google for a roofing contractor. This is where Google Ads can help your roofing business. You can reach homeowners who are actively looking for roof repair, roof replacement, inspections, and other roofing services. But roofing keywords can be expensive. Without the right campaign structure, your budget can disappear on irrelevant searches. I help roofing companies manage Google Ads with a focus on qualified inquiries, booked inspections, and better advertising efficiency.",
+  overview: "Roofing is a competitive local service industry. Customers often compare several contractors before choosing one.",
   valueProps: [
-    'Repair, replacement and storm campaigns kept separate so budget follows job value',
-    'Call and form tracking that counts booked inspections, not every click',
-    'Weekly search term reviews to block DIY, supplier and job-seeker traffic',
+    "Reach homeowners searching for roofing services",
+    "Generate roof repair and replacement inquiries",
+    "Promote storm damage and emergency services",
+    "Target specific cities and ZIP codes",
+    "Increase inspection and estimate requests",
+    "Track calls and form submissions"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1635424709961-f3a150459ad4',
@@ -50,64 +52,48 @@ export const roofing: IndustryPage = {
 
   challenges: [
     {
-      title: 'Roofing keywords are expensive',
-      text: 'Roof replacement searches are some of the most competitive in home services. A campaign that is not tightly structured pays premium prices for clicks that never turn into an estimate.',
+      "title": "Expensive Roofing Keywords",
+      "text": "Searches related to roof replacement, roof repair, and storm damage can be highly competitive. A poorly organized campaign can spend too much money without generating enough qualified inquiries."
     },
     {
-      title: 'DIY, supplier and job-seeker traffic',
-      text: 'Searches like "roofing shingles", "how to patch a roof" and "roofing jobs" look like roofing keywords but bring people who will never hire you. Without constant negative keyword work they quietly drain the budget.',
+      "title": "Irrelevant DIY and Job Searches",
+      "text": "Not everyone searching for roofing information wants to hire a contractor. Searches for roofing jobs, roofing materials, DIY repairs, and installation guides can waste your budget. I review search terms and use negative keywords to reduce this traffic."
     },
     {
-      title: 'Lead quality is invisible',
-      text: 'Most roofing accounts count every call or form as a conversion. Google then optimizes toward whatever is easiest to get, including tire kickers and out-of-area callers, instead of homeowners who book an inspection.',
+      "title": "Mixing Different Roofing Services",
+      "text": "Roof repair, full roof replacement, inspections, and storm damage restoration are different services. They should have relevant keywords, ads, and landing pages."
     },
     {
-      title: 'Storm season changes everything',
-      text: 'After hail or wind events, search demand spikes and so do competitor bids. Accounts that are not set up to react miss the busiest weeks of the year or overspend on the wrong areas.',
+      "title": "Poor Lead Tracking",
+      "text": "A phone call does not always mean a potential roofing project. Tracking should help separate genuine customer inquiries from short calls, wrong numbers, and irrelevant leads."
     },
     {
-      title: 'Generic landing pages',
-      text: 'Sending a "roof leak repair" searcher to a home page about full re-roofs and gutters lowers conversion rate and raises the cost of every lead.',
-    },
+      "title": "Seasonal Demand",
+      "text": "Weather events, storms, and seasonal conditions can change roofing demand. Campaign budgets and targeting should be reviewed as market conditions change."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by job type',
-      text: 'I group roofing searches by intent: emergency leak repair, scheduled repair, full replacement, storm and insurance claims, and commercial roofing. Each group has different urgency and job value, so each gets its own budget and bidding.',
+      "title": "Separate Campaigns by Roofing Service",
+      "text": "I organize campaigns around the services you want to grow. For example: roof repair, roof replacement, storm damage roofing, roof inspections, commercial roofing, and emergency roof repair."
     },
     {
-      title: 'Search campaigns first',
-      text: 'High-intent Search campaigns are the core of every roofing account. They capture homeowners who are actively looking for a roofer right now. Other campaign types are added only once Search is profitable and tracking is reliable.',
+      "title": "Target the Right Service Areas",
+      "text": "I focus on the locations where your roofing team can provide services. ZIP code and city targeting can help you avoid paying for clicks from areas you do not serve."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'Campaigns are split by service and, for larger service areas, by region. Ad groups are tight, usually 5 to 15 closely related keywords, so each ad can speak directly to the search.',
+      "title": "Use High-Intent Keywords",
+      "text": "Examples of relevant keyword themes include: roofing contractor near me, roof repair in [city], roof replacement company, storm damage roof repair, and emergency roofing service."
     },
     {
-      title: 'Roofing-specific ad copy',
-      text: 'Ads mention the service, the area, licensing and insurance, free inspections or estimates, financing if you offer it, and the response time homeowners care about after a leak.',
+      "title": "Improve Ad Copy and Landing Pages",
+      "text": "Your ads should clearly explain your roofing services and encourage homeowners to request an inspection or estimate. Landing pages should include service information, trust signals, project photos where available, and clear contact options."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting is set to the cities, counties and ZIP codes your crews actually cover, using "presence" targeting so people merely searching about your area from elsewhere do not trigger ads.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A roofing negative keyword list is built before launch and expanded every week from real search terms. This is where most of the early savings come from.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'New accounts usually start with manual or Maximize Clicks bidding to gather clean data, then move to Maximize Conversions or Target CPA once there are enough tracked inspections for Smart Bidding to learn from.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Search terms are reviewed weekly. Converting terms are added as keywords, wasted terms become negatives, and bids shift toward the searches that produce booked inspections.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Each service gets a matching landing page: a clear headline, a phone number that is easy to tap, a short form, proof such as reviews and licensing, and service-area details.',
-    },
+      "title": "Review Search Terms and Optimize",
+      "text": "I regularly review search terms, adjust bids and budgets, test ad copy, and identify opportunities to improve campaign performance."
+    }
   ],
 
   campaignExamples: [
@@ -187,8 +173,7 @@ export const roofing: IndustryPage = {
     'Estimate given',
     'Signed job and revenue',
   ],
-  trackingText:
-    'For roofing, the real conversion is a booked inspection or a signed job, not a click. I set up call tracking with a minimum call duration, form tracking through Google Tag Manager, and GA4 events for every lead action. Where you use a CRM such as JobNimbus, AccuLynx or HubSpot, I connect offline conversion tracking so Google Ads learns which clicks became inspections and signed jobs, and bids toward more of those.',
+  trackingText: "I help track the actions that matter to your roofing business. These may include: calls from Google Ads, calls from your website, roof inspection requests, estimate request forms, and qualified roofing inquiries. If your CRM records lead status and completed jobs, that information can provide additional insight into campaign quality.",
 
   subcategories: [
     { title: 'Residential roof repair', text: 'Leaks, missing shingles, flashing and small repairs. Urgent intent and fast calls, usually lower job value.' },
@@ -201,55 +186,26 @@ export const roofing: IndustryPage = {
 
   faqs: [
     {
-      question: 'How much should a roofing company budget for Google Ads?',
-      answer:
-        'It depends on your market, how many services you advertise and how far you are willing to travel. Roofing clicks in competitive US metros are expensive, so the budget needs to buy enough clicks each month to produce a steady flow of inspection requests and give the account data to optimize. I review your market and recommend a starting budget in the free audit rather than quoting a number that may not fit your area.',
+      "question": "How much do Google Ads cost for roofing companies?",
+      "answer": "Costs depend on your target locations, competition, services, and keyword demand. Roofing campaigns in competitive markets may require a larger budget than campaigns in smaller markets."
     },
     {
-      question: 'How quickly can Google Ads bring roofing leads?',
-      answer:
-        'Search campaigns can produce calls within the first few days of launch because they reach people already looking for a roofer. The first one to two months are about filtering search terms, improving landing pages and collecting conversion data so cost per inspection comes down.',
+      "question": "Can Google Ads generate roof replacement leads?",
+      "answer": "Yes. You can target people searching for roof replacement services. Relevant ads and dedicated landing pages can help turn those searches into inspection or estimate requests."
     },
     {
-      question: 'Should roofers use Local Services Ads or Google Search Ads?',
-      answer:
-        'Both, where you qualify. Local Services Ads with the Google Guaranteed badge sit above Search ads and charge per lead. Search ads give more control over keywords, ad copy, landing pages and service types. Running both covers more of the results page.',
+      "question": "Should roof repair and roof replacement have separate campaigns?",
+      "answer": "In many cases, yes. They have different search intent and business value. Separating them can make budget management and performance analysis easier."
     },
     {
-      question: 'Can you track which ads produced signed roofing jobs?',
-      answer:
-        'Yes. With call tracking, form tracking and offline conversion imports from your CRM, Google Ads can see which clicks turned into inspections and signed jobs. That lets bidding optimize for revenue instead of raw lead count.',
-    },
-    {
-      question: 'What about storm damage campaigns?',
-      answer:
-        'I set up storm campaigns in advance so they can be switched on and funded within hours of a weather event. They target the affected ZIP codes with ads about inspections and insurance claim help.',
-    },
-    {
-      question: 'Do I need a separate landing page for roofing ads?',
-      answer:
-        'It helps a lot. A page built for the search, such as roof replacement with pricing guidance, financing and a short form, converts better than a general home page. I review your current pages and recommend changes or new pages in the audit.',
-    },
-    {
-      question: 'Do you work with commercial roofing contractors?',
-      answer:
-        'Yes. Commercial campaigns use different keywords, longer sales cycles and a landing page written for property managers and facility teams rather than homeowners.',
-    },
-    {
-      question: 'Who owns the Google Ads account?',
-      answer:
-        'You do. I work inside your own Google Ads account with manager access, so you keep all data and history if we ever stop working together.',
-    },
-    {
-      question: 'Can you fix an existing roofing account instead of starting over?',
-      answer:
-        'Usually yes. I start with an audit of structure, search terms, tracking and landing pages, then fix the biggest sources of waste first. A rebuild only happens when the existing structure cannot be optimized.',
-    },
+      "question": "Can you track roofing calls and inspection requests?",
+      "answer": "Yes. I can help set up tracking for phone calls and forms so you can better understand which campaigns generate inquiries."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your roofing business',
-    text: 'Send me your account or tell me about your service area. I will review your keywords, search terms, tracking and landing pages and show you where leads are being lost.',
+    "heading": "Ready to Generate More Roofing Leads?",
+    "text": "Let's review your current advertising and find opportunities to improve your roofing campaigns."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-ads-audit', 'google-search-ads'],

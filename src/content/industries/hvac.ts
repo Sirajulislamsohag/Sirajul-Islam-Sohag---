@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const hvac: IndustryPage = {
   slug: 'google-ads-for-hvac',
+  cardText: "Generate leads for heating, cooling, installation, repair, and maintenance services.",
   sectionId: 'hvac-plumbing',
   name: 'HVAC Companies',
   noun: 'HVAC companies',
@@ -20,16 +21,17 @@ export const hvac: IndustryPage = {
   suggestedKeywords: ['hvac lead generation google ads', 'hvac ppc management', 'ac repair google ads', 'hvac advertising', 'google ads for heating and cooling'],
   searchIntent: 'Commercial: HVAC owners and managers looking for Google Ads management or help fixing an underperforming account.',
 
-  h1: 'Google Ads for HVAC Companies',
-  heroHeadline: 'HVAC PPC built for the days your phones need to ring',
-  heroText:
-    'When an air conditioner dies in July or a furnace fails in January, homeowners call the first HVAC company they trust on Google. I build HVAC campaigns around those emergency searches, schedule ads around your dispatch hours, and track every call so you see the real cost of each booked service call and installation.',
-  overview:
-    'Google Ads for HVAC companies has to handle two very different kinds of demand: emergency repairs and planned installations. Effective PPC for HVAC companies keeps them separate, with schedules and budgets that follow the weather and your dispatch capacity.',
+  h1: "Google Ads for HVAC Companies",
+  heroHeadline: "Get More HVAC Service Calls With Google Ads",
+  heroText: "When an air conditioner stops working during summer or a heating system fails in winter, homeowners need help quickly. Many of them turn to Google to find an HVAC company. Google Ads can help your business appear when customers search for AC repair, heating repair, HVAC installation, and maintenance services. But HVAC advertising requires more than targeting a few keywords. You need to reach the right customers, manage seasonal demand, and track which calls turn into service appointments. I help HVAC companies manage Google Ads with a focus on qualified calls, booked appointments, and measurable business growth.",
+  overview: "With the right strategy, Google Ads can help you: generate more AC repair calls, promote heating and cooling installation, reach customers looking for emergency HVAC services, generate maintenance and tune-up inquiries, target specific service areas, and measure calls and appointment requests.",
   valueProps: [
-    'Emergency repair, installation and maintenance campaigns run with separate budgets',
-    'Ad schedules and bids matched to when your office can actually answer',
-    'Seasonal budget shifts between cooling and heating instead of a flat budget all year',
+    "Generate more AC repair calls",
+    "Promote heating and cooling installation",
+    "Reach customers looking for emergency HVAC services",
+    "Generate maintenance and tune-up inquiries",
+    "Target specific service areas",
+    "Measure calls and appointment requests"
   ],
   heroImage: {
     src: '/industries/google-ads-for-hvac-companies.webp',
@@ -44,64 +46,48 @@ export const hvac: IndustryPage = {
 
   challenges: [
     {
-      title: 'Emergency and installation searches mixed together',
-      text: '"AC not cooling" and "new HVAC system cost" are worth very different amounts and need different ads. When they share one campaign, the budget goes wherever clicks are cheapest, not where profit is.',
+      "title": "Mixing Emergency Repairs With Installations",
+      "text": "Someone searching for emergency AC repair has a different need from someone researching a new HVAC system. These services should have relevant campaigns, ads, and landing pages."
     },
     {
-      title: 'Peak season bidding wars',
-      text: 'During heat waves and cold snaps every HVAC company in the market raises bids at the same time. Without clean conversion data, Smart Bidding overpays or stops showing ads exactly when demand is highest.',
+      "title": "Seasonal Changes in Demand",
+      "text": "HVAC demand often changes with the weather. Cooling services may become more popular during hot weather, while heating services may see higher demand during colder months. Campaign budgets should be reviewed as demand changes."
     },
     {
-      title: 'Missed calls after hours',
-      text: 'An ad that runs at 11pm when nobody answers the phone is a paid click handed to the next company. Many HVAC accounts never match ad schedules to dispatch coverage.',
+      "title": "Paying for DIY and Parts Searches",
+      "text": "Searches for AC filters, thermostat wiring, replacement parts, and DIY repair instructions may not bring customers who want to hire an HVAC technician. Negative keywords can help reduce irrelevant traffic."
     },
     {
-      title: 'Parts, DIY and warranty searches',
-      text: 'Searches for capacitors, filters, thermostat wiring and manufacturer warranty claims look like HVAC keywords but bring people who are not hiring a technician.',
+      "title": "Missed Calls",
+      "text": "Running ads when nobody is available to answer the phone can waste advertising money. Ad schedules should reflect your office hours and emergency service availability."
     },
     {
-      title: 'Tracking that counts the wrong things',
-      text: 'If a 10-second wrong-number call counts the same as a booked installation estimate, Google optimizes toward noise. Most HVAC accounts I audit have this problem.',
-    },
+      "title": "Inaccurate Conversion Tracking",
+      "text": "Counting every call equally can make it difficult to understand lead quality. Call duration, service relevance, and booking information can help provide better insight."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by service and season',
-      text: 'HVAC searches split into cooling repair, heating repair, system replacement and installation, maintenance and tune-ups, indoor air quality, and commercial HVAC. Each has its own season and job value, and each gets its own keyword set.',
+      "title": "Campaigns by Service Type",
+      "text": "I organize campaigns around important HVAC services, such as: AC repair, air conditioning installation, heating repair, furnace installation, HVAC maintenance, and emergency HVAC services."
     },
     {
-      title: 'Search campaigns as the foundation',
-      text: 'Search is where urgent HVAC demand lives. Campaigns are built first around repair and replacement searches, then expanded into maintenance, IAQ and brand once the core is profitable.',
+      "title": "Local and Service-Area Targeting",
+      "text": "I focus on the cities and ZIP codes your technicians can serve."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'Campaigns are split by service line so each has its own budget and bid strategy. Ad groups are tight, usually a single theme such as "AC repair" or "furnace replacement", so ads match the search closely.',
+      "title": "Seasonal Campaign Planning",
+      "text": "I review campaign performance and adjust budgets based on weather, customer demand, and business capacity."
     },
     {
-      title: 'HVAC-specific ad copy',
-      text: 'Ads highlight same-day service, licensed and NATE-certified technicians where applicable, financing on new systems, brands you install, and 24/7 availability only if you really offer it.',
+      "title": "Keyword and Search Term Optimization",
+      "text": "I target relevant service searches and regularly review search terms to reduce wasted spending."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting follows your dispatch zones. Dense suburban ZIP codes with older housing stock often deserve higher bids than new-build areas where systems are still under warranty.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A pre-built HVAC negative list blocks parts, DIY, training, jobs and manufacturer searches from day one, and the list grows every week from your actual search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Budgets move with the weather: more into cooling in late spring and summer, more into heating in fall and winter. Bidding moves from manual to Target CPA once there are enough tracked booked calls.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews surface new converting searches such as "mini split installation" or "heat pump replacement" and cut the rest. Over time the account gets more specific and cheaper per lead.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Repair searchers land on a page built for a fast call, with a tap-to-call button, service area and response time. Installation searchers land on a page with system options, financing and a quote form.',
-    },
+      "title": "Ad Copy and Landing Pages",
+      "text": "Your ads should explain the service clearly and give customers an easy way to call or request an appointment."
+    }
   ],
 
   campaignExamples: [
@@ -185,8 +171,7 @@ export const hvac: IndustryPage = {
     'Job completed or system installed',
     'Revenue and maintenance plan sign-up',
   ],
-  trackingText:
-    'HVAC accounts need call tracking above everything else, because most leads are calls. I set up call tracking with duration thresholds, form tracking through Google Tag Manager, and GA4 events for each lead action. If you use ServiceTitan, Housecall Pro, Jobber or a similar platform, I connect offline conversion tracking so booked jobs and installation revenue flow back into Google Ads and Smart Bidding optimizes for them.',
+  trackingText: "I help measure: calls from Google Ads, calls from your website, service request forms, installation inquiries, and appointment requests. Where CRM data is available, lead outcomes can help you understand which campaigns generate better business opportunities.",
 
   subcategories: [
     { title: 'Residential AC and heating repair', text: 'Urgent, weather-driven searches with fast call conversions. The core of most HVAC accounts.' },
@@ -199,55 +184,26 @@ export const hvac: IndustryPage = {
 
   faqs: [
     {
-      question: 'What is a realistic Google Ads budget for an HVAC company?',
-      answer:
-        'Budgets vary a lot by market and by season. A single-truck company in a smaller city needs far less than a multi-branch operation in a large metro. The right starting point is a budget that buys enough clicks to generate consistent calls and gives the account data to optimize. I recommend a figure after reviewing your area and competition in the free audit.',
+      "question": "Can Google Ads help HVAC companies get emergency service calls?",
+      "answer": "Yes. Search campaigns can target people looking for urgent AC or heating repairs. Your ads should match your actual emergency service availability."
     },
     {
-      question: 'Should HVAC and plumbing run in the same account?',
-      answer:
-        'Same account, separate campaigns. Each trade has different keywords, seasonality and job values, so they need their own budgets and reporting.',
+      "question": "Should AC repair and HVAC installation have separate campaigns?",
+      "answer": "Usually, separating them makes budget management and performance analysis easier because the searches and customer needs are different."
     },
     {
-      question: 'How do you handle seasonality?',
-      answer:
-        'Cooling and heating campaigns are built separately so budget can shift between them as the weather changes. Replacement and maintenance campaigns run year-round with lower, steadier budgets.',
+      "question": "When should HVAC companies increase their Google Ads budget?",
+      "answer": "Budget decisions should depend on seasonal demand, lead quality, available technicians, and profitability, not just increased search volume."
     },
     {
-      question: 'How do you stop ads from running when nobody can answer the phone?',
-      answer:
-        'Ad schedules follow your dispatch and office hours, with bid adjustments by hour based on when calls convert. If you offer true 24/7 service, after-hours ads run with their own budget and tracking.',
-    },
-    {
-      question: 'Do you track phone calls from Google Ads?',
-      answer:
-        'Yes. Calls from ads and from the landing page are tracked as conversions with a minimum call length so misdials and spam do not count.',
-    },
-    {
-      question: 'Are Local Services Ads worth it for HVAC?',
-      answer:
-        'Usually yes, in markets where they are available. They appear above Search ads and charge per lead. I run them alongside Search campaigns rather than instead of them.',
-    },
-    {
-      question: 'Can Google Ads help sell maintenance plans?',
-      answer:
-        'Yes. Tune-up campaigns in spring and fall bring lower-cost leads that can be converted into maintenance agreements and future replacement jobs.',
-    },
-    {
-      question: 'How long until an HVAC account is profitable?',
-      answer:
-        'Calls usually start within days. Cost per booked call typically improves over the first 4 to 8 weeks as search terms are cleaned up, tracking matures and bidding moves to conversion-based strategies.',
-    },
-    {
-      question: 'Will you work in my existing Google Ads account?',
-      answer:
-        'Yes. You keep ownership of the account and all its history. I work through manager access and start with an audit before changing anything.',
-    },
+      "question": "Can you track HVAC phone calls?",
+      "answer": "Yes. Call tracking and website conversion tracking can help measure which campaigns generate customer inquiries."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free HVAC Google Ads audit',
-    text: 'I will review your campaigns, search terms, ad schedule and call tracking and show you where budget is going to the wrong searches.',
+    "heading": "Let's Grow Your HVAC Business",
+    "text": "Reach more homeowners who need heating and cooling services. Let's build a Google Ads strategy around your services, schedule, and business goals."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-search-ads', 'google-ads-audit'],

@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const dentists: IndustryPage = {
   slug: 'google-ads-for-dentists',
+  cardText: "Help dental practices attract patients searching for dental services and treatments.",
   name: 'Dentists',
   noun: 'dental practices',
 
@@ -19,16 +20,17 @@ export const dentists: IndustryPage = {
   suggestedKeywords: ['dental implant google ads', 'dentist advertising google', 'dental practice lead generation', 'invisalign ppc', 'emergency dentist ads'],
   searchIntent: 'Commercial: dentists, practice owners and office managers looking for Google Ads management to book more patients.',
 
-  h1: 'Google Ads for Dentists',
-  heroHeadline: 'Dental PPC built around high-value treatments and booked appointments',
-  heroText:
-    'A new patient searching "dentist near me" and a patient searching "dental implants cost" are worth very different amounts to your practice. I build dental campaigns that separate general, emergency and high-value treatment searches, target the neighborhoods around your office, and track calls and appointment requests so you know what each new patient costs.',
-  overview:
-    'Google Ads for dentists should fill the chair with the treatments that matter most to your practice. Dental Google Ads campaigns for implants, Invisalign, emergency visits and new patients each need their own budget. PPC for dentists works when appointment requests are tracked from the click to the booked visit.',
+  h1: "Google Ads for Dentists",
+  heroHeadline: "Reach More Patients With a Smarter Google Ads Strategy",
+  heroText: "When people need dental care, they often search Google for a nearby dentist or a specific treatment. Some may need a regular checkup. Others may be looking for dental implants, braces, teeth whitening, or emergency dental care. Google Ads can help your dental practice reach people searching for these services. But dental advertising needs a thoughtful approach. Different treatments attract different patients, and your campaigns should reflect those needs. I help dental practices manage Google Ads with a focus on relevant inquiries, appointment requests, and measurable campaign performance.",
+  overview: "Google Ads can help your practice: reach people searching for dentists nearby, promote specific dental treatments, generate new patient inquiries, increase appointment requests, target nearby locations, and measure calls and booking forms.",
   valueProps: [
-    'Separate campaigns for implants, Invisalign, cosmetic, emergency and new patient searches',
-    'Call tracking with duration filters and online booking tracking',
-    'Ad copy that stays within healthcare advertising policies',
+    "Reach people searching for dentists nearby",
+    "Promote specific dental treatments",
+    "Generate new patient inquiries",
+    "Increase appointment requests",
+    "Target nearby locations",
+    "Measure calls and booking forms"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1777331903190-341a3dd0441b',
@@ -43,64 +45,48 @@ export const dentists: IndustryPage = {
 
   challenges: [
     {
-      title: 'Insurance and Medicaid searches',
-      text: '"Dentist that accepts Medicaid" or "free dental clinic" searches bring patients your practice may not serve. Without filtering, they consume a large share of budget.',
+      "title": "Mixing Different Dental Treatments",
+      "text": "Someone searching for a general dentist may have different needs from someone looking for dental implants or cosmetic dentistry. Campaigns should reflect these differences."
     },
     {
-      title: 'High-value treatments lost in general campaigns',
-      text: 'Implants, veneers and clear aligners have high case values and expensive clicks. Mixed into a general dentist campaign, they never get the budget or landing pages they need.',
+      "title": "Expensive Treatment Keywords",
+      "text": "Some dental treatment searches are highly competitive. Without clear targeting and relevant landing pages, your advertising budget may not generate enough useful inquiries."
     },
     {
-      title: 'Phone calls that go unanswered',
-      text: 'Dental leads are mostly calls, often during lunch or after hours. Ads running when the front desk cannot answer waste money.',
+      "title": "Unqualified Calls",
+      "text": "Not every call is a new patient opportunity. You may receive calls about services you do not provide, insurance questions, or locations you do not cover. Tracking and reviewing lead quality can help you understand campaign performance."
     },
     {
-      title: 'Healthcare advertising policies',
-      text: 'Google restricts certain health claims and personalized targeting. Campaigns need to be built within those rules to avoid disapprovals.',
+      "title": "Missed Appointment Opportunities",
+      "text": "If potential patients cannot easily call or request an appointment, they may contact another practice. Your landing pages should make the next step simple."
     },
     {
-      title: 'Corporate dental chains',
-      text: 'DSOs and chains bid heavily on local dental searches. Independent practices need sharper targeting and stronger trust signals to compete.',
-    },
+      "title": "Healthcare Advertising Policies",
+      "text": "Dental advertising must follow applicable advertising rules and Google's healthcare-related policies. Campaigns should use accurate service information and avoid misleading medical claims or inappropriate targeting."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by treatment value',
-      text: 'Dental searches are grouped into new patient and general dentistry, emergency dentistry, implants and restorative, clear aligners and orthodontics, cosmetic dentistry, and pediatric. Each has a different case value and gets its own budget.',
+      "title": "Campaigns by Dental Service",
+      "text": "Depending on your practice, campaigns may focus on: general dentistry, dental implants, Invisalign and clear aligners, cosmetic dentistry, teeth whitening, emergency dental care, and children's dentistry."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Patients choose a dentist on Search and Maps. Campaigns begin with local new-patient and emergency searches plus the high-value treatments you want more of.',
+      "title": "Local Keyword Research",
+      "text": "Examples include: dentist near me, dental clinic in [city], dental implants in [location], emergency dentist near me, and teeth whitening service."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'One campaign per treatment category with tight ad groups, so an implant searcher sees an implant ad and lands on an implant page with pricing guidance and financing.',
+      "title": "Location Targeting",
+      "text": "I focus on locations around your dental practice where patients can realistically visit."
     },
     {
-      title: 'Dental ad copy',
-      text: 'Ads highlight new patient specials where permitted, same-day emergency appointments, insurance accepted, financing, technology and reviews, all within Google\'s healthcare policies.',
+      "title": "Relevant Ads and Landing Pages",
+      "text": "Your ads should clearly explain the services you provide. Each important treatment should have a relevant page with useful information and a clear appointment option."
     },
     {
-      title: 'Location targeting',
-      text: 'Most patients come from a short drive. Targeting focuses on ZIP codes around the office with presence-only settings, expanded slightly for high-value treatments people travel for.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A dental negative list blocks free, Medicaid where not accepted, dental school, jobs, DIY and symptom-only searches, and grows weekly from search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'High-value treatment campaigns get higher cost-per-lead targets because the cases justify it. New-patient campaigns are optimized for cost per booked appointment.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews move converting searches into keywords and cut the rest, especially the symptom and insurance searches that waste budget.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Treatment pages with before-and-after where allowed, financing, doctor bios, reviews, a tap-to-call button and online scheduling. The general new-patient page highlights convenience and trust.',
-    },
+      "title": "Conversion Tracking",
+      "text": "I help track phone calls, appointment requests, and contact forms to understand which campaigns generate patient inquiries."
+    }
   ],
 
   campaignExamples: [
@@ -182,8 +168,7 @@ export const dentists: IndustryPage = {
     'Patient seen and treatment accepted',
     'Case value and lifetime patient value',
   ],
-  trackingText:
-    'Dental leads are mostly phone calls, so call tracking with duration thresholds comes first. Online scheduling tools and web forms are tracked through Google Tag Manager, and GA4 records every action. Where your practice management software or a tool like Weave, NexHealth or a call-tracking platform can export booked appointments, I add offline conversion tracking so Google Ads optimizes for booked patients and treatment value instead of all calls.',
+  trackingText: "Depending on your website and systems, tracking can include: calls from Google Ads, calls from your website, appointment request forms, consultation inquiries, and other relevant actions. Patient information must be handled carefully and in line with applicable privacy requirements.",
 
   subcategories: [
     { title: 'General and family dentistry', text: 'New patient acquisition, cleanings and checkups. High volume, local intent.' },
@@ -196,50 +181,26 @@ export const dentists: IndustryPage = {
 
   faqs: [
     {
-      question: 'How much should a dental practice spend on Google Ads?',
-      answer:
-        'It depends on your market and which treatments you promote. Implant and cosmetic campaigns in a major metro need more budget than a new-patient campaign in a smaller town. I recommend a starting budget after reviewing your competition in the free audit.',
+      "question": "Can Google Ads help dentists attract new patients?",
+      "answer": "Yes. Google Ads can help dental practices reach people searching for dental services in their area."
     },
     {
-      question: 'Can Google Ads bring dental implant patients?',
-      answer:
-        'Yes. Implant searches are high intent and high value. A dedicated campaign with a landing page covering cost, financing and the procedure usually performs much better than a general dental campaign.',
+      "question": "Should dental implants and general dentistry have separate campaigns?",
+      "answer": "Often, yes. These services have different search intent, costs, and customer needs."
     },
     {
-      question: 'How do you avoid Medicaid or insurance-only searches we cannot serve?',
-      answer:
-        'With negative keywords for insurance types you do not accept, ad copy that states which plans you take, and landing pages that make the fit clear before the call.',
+      "question": "Can Google Ads promote cosmetic dental treatments?",
+      "answer": "Yes, provided your ads and landing pages comply with applicable Google advertising policies and relevant healthcare regulations."
     },
     {
-      question: 'Do you track phone calls?',
-      answer:
-        'Yes. Calls from ads and from your website are tracked with a minimum duration so hang-ups and spam do not count as conversions.',
-    },
-    {
-      question: 'Are there restrictions on dental advertising in Google Ads?',
-      answer:
-        'Yes. Healthcare advertising policies restrict some claims and targeting options. Campaigns are built within those rules to avoid disapprovals and account issues.',
-    },
-    {
-      question: 'Should I run ads when the office is closed?',
-      answer:
-        'Emergency campaigns can run after hours if calls are answered by an on-call line or answering service. Otherwise, ads are scheduled for the hours your front desk is available.',
-    },
-    {
-      question: 'How fast will we see new patients?',
-      answer:
-        'New-patient and emergency campaigns can produce calls in the first week. Implant and cosmetic leads take longer because patients compare options, but they are worth far more.',
-    },
-    {
-      question: 'Do you work with multi-location dental groups?',
-      answer:
-        'Yes. Each office gets its own campaigns, targeting, landing page and reporting so performance can be compared by location.',
-    },
+      "question": "Can you track dental appointments?",
+      "answer": "You can track appointment request forms and calls. Direct booking confirmation tracking depends on your website and appointment system."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your dental practice',
-    text: 'I will review your campaigns, search terms, call tracking and treatment landing pages and show you where new patients are being missed.',
+    "heading": "Ready to Grow Your Dental Practice?",
+    "text": "Let's build a Google Ads strategy around your dental services and patient acquisition goals."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-search-ads', 'google-ads-audit'],

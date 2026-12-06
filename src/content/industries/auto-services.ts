@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const autoServices: IndustryPage = {
   slug: 'google-ads-for-auto-services',
+  cardText: "Generate calls and bookings for vehicle repairs, tire services, and maintenance.",
   sectionId: 'auto-tyre',
   name: 'Auto Repair & Tire Shops',
   noun: 'auto repair and tire shops',
@@ -20,16 +21,17 @@ export const autoServices: IndustryPage = {
   suggestedKeywords: ['auto shop advertising google', 'mechanic google ads', 'mobile tire service ads', 'auto repair lead generation', 'brake repair google ads'],
   searchIntent: 'Commercial: owners of auto repair shops, tire shops and mobile tire services looking for Google Ads management.',
 
-  h1: 'Google Ads for Auto Repair & Tire Shops',
-  heroHeadline: 'Automotive PPC that fills your bays and booking calendar',
-  heroText:
-    'Drivers search Google when a warning light comes on, a tire goes flat or a service is due. I build auto repair and tire campaigns around specific services and the area around your shop, so you show up for urgent and planned searches and every call or booking is tracked back to the ad that produced it.',
-  overview:
-    'Google Ads for auto repair works when campaigns match the service the driver needs, from brakes to diagnostics. I set up auto repair PPC with service-specific ad groups and local targeting, and Google Ads for tire shops with campaigns for tire replacement, repair and installation. The goal of PPC for auto repair shops is simple: more booked appointments, not more clicks.',
+  h1: "Google Ads for Auto Repair & Tire Shops",
+  heroHeadline: "Get More Calls and Book More Vehicle Service Appointments",
+  heroText: "When a car breaks down, a warning light appears, or a tire needs replacing, drivers often search Google for a nearby service provider. If your auto repair shop or tire business appears at the right time, you have an opportunity to turn that search into a customer. Google Ads can help you reach people looking for vehicle repairs, tire services, diagnostics, and maintenance. I help automotive businesses manage campaigns with a focus on local visibility, phone calls, and booked appointments.",
+  overview: "Google Ads can help you: generate more repair inquiries, promote tire replacement and installation, reach drivers looking for emergency assistance, get more service appointments, promote vehicle maintenance, and target customers near your shop or mobile service area.",
   valueProps: [
-    'Service-specific campaigns: tires, brakes, diagnostics, oil changes, mobile tire service',
-    'Radius and ZIP targeting around your shop or mobile service area',
-    'Call and online booking tracking so you know cost per appointment',
+    "Generate more repair inquiries",
+    "Promote tire replacement and installation",
+    "Reach drivers looking for emergency assistance",
+    "Get more service appointments",
+    "Promote vehicle maintenance",
+    "Target customers near your shop or mobile service area"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1727893119356-1702fe921cf9',
@@ -44,64 +46,48 @@ export const autoServices: IndustryPage = {
 
   challenges: [
     {
-      title: 'Broad automotive terms are expensive and messy',
-      text: '"Car repair" and "tires" mix shoppers, DIY mechanics and parts buyers with real customers. Paying for all of them makes cost per appointment look terrible.',
+      "title": "Broad Automotive Keywords",
+      "text": "Searches such as \"car repair\" or \"tires\" can attract many different types of visitors. Some want to buy parts, while others are looking for repair instructions. Your campaigns need to focus on relevant service searches."
     },
     {
-      title: 'Parts and DIY searches',
-      text: '"Brake pads price", "how to change a tire" and "tires for sale online" are product or DIY searches, not service requests.',
+      "title": "DIY and Product Searches",
+      "text": "Searches for brake pads, replacement parts, tire prices, and repair instructions may not bring customers who want to book a service. Negative keywords can help reduce this traffic."
     },
     {
-      title: 'National chains and tire retailers',
-      text: 'Big brands bid on local automotive searches with large budgets. Independent shops need tighter keywords and stronger local ads to compete.',
+      "title": "Competing With Large Automotive Brands",
+      "text": "Independent shops may compete with national chains and large retailers. Relevant local targeting and service-specific campaigns can help your business reach nearby customers."
     },
     {
-      title: 'Bookings not connected to ads',
-      text: 'Online booking tools and phone calls are often not tracked as conversions, so the account cannot learn which searches fill the schedule.',
+      "title": "Missing Booking and Call Data",
+      "text": "If phone calls and online appointments are not tracked, you may not know which campaigns are generating customers."
     },
     {
-      title: 'Mobile service areas that are hard to target',
-      text: 'Mobile tire fitters and mobile mechanics need targeting based on where the van can profitably reach, not a single point on a map.',
-    },
+      "title": "Poor Local Targeting",
+      "text": "Your campaigns should focus on the locations drivers can realistically reach. For mobile tire services, targeting should also reflect the areas your team can cover."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by service',
-      text: 'Automotive searches are grouped into tires (new tires, tire repair, mobile tire service), brakes, diagnostics and check engine light, maintenance (oil change, inspection), AC repair, transmission and specialty services. Each gets its own keywords and budget.',
+      "title": "Organize Campaigns by Service",
+      "text": "Depending on your business, campaigns can focus on: auto repair, brake repair, tire replacement, tire repair, tire installation, oil changes, vehicle diagnostics, and mobile tire services."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Urgent automotive needs are solved on Search. Campaigns start with the services that bring the most profitable appointments, then expand.',
+      "title": "Target Relevant Local Searches",
+      "text": "Examples include: auto repair shop near me, tire replacement in [city], brake repair service, mobile tire service near me, and car diagnostic service."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'Each service line is its own campaign. Ad groups are tight so "brake repair near me" sees a brake ad with brake-specific landing page, not a general auto repair page.',
+      "title": "Focus on Local Customers",
+      "text": "I review location targeting to reach drivers near your shop or within your mobile service area."
     },
     {
-      title: 'Automotive ad copy',
-      text: 'Ads lead with same-day appointments, ASE-certified technicians where applicable, warranties, price transparency, free inspections and the brands or vehicles you specialize in.',
+      "title": "Improve Ads and Landing Pages",
+      "text": "Your ads should clearly explain your services and make it easy for customers to call or book an appointment."
     },
     {
-      title: 'Location targeting',
-      text: 'Shops target a tight radius or ZIP list around the location. Mobile services target the full coverage area with presence-only settings so you do not pay for people outside it.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A pre-built automotive negative list blocks parts, DIY, jobs, dealerships, car sales and unrelated vehicle types before launch and grows weekly.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Higher-value services such as brakes, diagnostics and tire sets get priority budget. Oil changes and inspections run with tighter cost-per-lead targets and often lead to upsells.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews move converting searches into keywords and remove the shopping and DIY searches that slip through.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Each service page has a tap-to-call button, online booking, shop hours, location, reviews and clear pricing guidance where you can offer it.',
-    },
+      "title": "Regular Campaign Optimization",
+      "text": "I review search terms, adjust budgets, test ad copy, and identify services that deserve more attention."
+    }
   ],
 
   campaignExamples: [
@@ -184,8 +170,7 @@ export const autoServices: IndustryPage = {
     'Vehicle serviced',
     'Revenue and repeat customer',
   ],
-  trackingText:
-    'I track calls from ads and from landing pages with call tracking and a minimum duration, and track online bookings through Google Tag Manager with most booking tools and shop management systems. GA4 records the full path from click to booking. Where your shop software exports completed repair orders, I add offline conversion tracking so repair order value is connected back to the ad and keyword that brought the customer in.',
+  trackingText: "I help track: calls from Google Ads, calls from your website, online appointment requests, service inquiry forms, and other important customer actions. This information helps you understand the cost of generating customer inquiries.",
 
   subcategories: [
     { title: 'Independent auto repair shops', text: 'General repair, diagnostics and maintenance for all makes.' },
@@ -198,50 +183,26 @@ export const autoServices: IndustryPage = {
 
   faqs: [
     {
-      question: 'Does Google Ads work for an independent auto repair shop?',
-      answer:
-        'Yes. Drivers with a problem search Google and call the nearest trustworthy shop. Service-specific campaigns with tight local targeting let independent shops compete with chains on the searches that matter.',
+      "question": "Can Google Ads help an independent auto repair shop?",
+      "answer": "Yes. Google Ads can help independent shops reach local drivers searching for specific repair and maintenance services."
     },
     {
-      question: 'Does Google Ads work for mobile tire service?',
-      answer:
-        'Yes. Mobile tire searches are urgent and local, which suits call-focused Search campaigns with coverage-area targeting.',
+      "question": "Can tire shops advertise different tire services separately?",
+      "answer": "Yes. Tire replacement, repair, installation, and mobile tire services can have separate campaign structures based on business priorities."
     },
     {
-      question: 'How much should an auto shop spend?',
-      answer:
-        'It depends on your market, how many services you promote and how many bays you can fill. The budget needs to buy enough clicks for steady appointments. I recommend a starting figure after reviewing your area.',
+      "question": "Can I advertise mobile tire services?",
+      "answer": "Yes. You can target the locations your mobile team serves and promote relevant services."
     },
     {
-      question: 'Can you track bookings from my online scheduling tool?',
-      answer:
-        'In most cases, yes. Booking confirmations are tracked through Google Tag Manager, and calls through call tracking, so each appointment is attributed to the search that produced it.',
-    },
-    {
-      question: 'Should I bid on tire brand names?',
-      answer:
-        'Sometimes. Brand plus "installed" or "near me" searches can convert well for tire shops. Pure brand searches often come from online shoppers, so they are tested carefully with separate budgets.',
-    },
-    {
-      question: 'How do you keep out parts and DIY searches?',
-      answer:
-        'With a negative keyword list covering parts retailers, DIY phrases and product terms, reviewed weekly against your real search terms.',
-    },
-    {
-      question: 'How fast will I see appointments?',
-      answer:
-        'Urgent services such as tire repair and brakes can produce calls within days. Maintenance campaigns build more gradually as people schedule around their own timing.',
-    },
-    {
-      question: 'Do you need access to my website?',
-      answer:
-        'For tracking, yes. I install Google Tag Manager and conversion tags, and recommend landing page improvements that you or your developer can apply.',
-    },
+      "question": "Can you track appointment requests?",
+      "answer": "Yes. Phone calls and online booking actions can be tracked, depending on your website and booking platform."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your auto or tire business',
-    text: 'I will review your campaigns, search terms, targeting and booking tracking and show you which services are paying for themselves.',
+    "heading": "Ready to Bring More Customers to Your Shop?",
+    "text": "Let's build a Google Ads strategy that helps local drivers find your automotive services."
   },
 
   relatedServices: ['google-ads-management', 'google-search-ads', 'google-ads-conversion-tracking', 'google-ads-audit'],

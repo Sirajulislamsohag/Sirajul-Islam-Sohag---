@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const contractors: IndustryPage = {
   slug: 'google-ads-for-contractors',
+  cardText: "Connect with people planning renovations, remodeling, additions, and construction projects.",
   name: 'Contractors',
   noun: 'contractors',
 
@@ -18,16 +19,17 @@ export const contractors: IndustryPage = {
   suggestedKeywords: ['general contractor ppc', 'remodeling contractor google ads', 'construction company google ads', 'contractor lead generation', 'kitchen remodel leads'],
   searchIntent: 'Commercial: general contractors, remodelers and construction companies looking for Google Ads management to win higher-value projects.',
 
-  h1: 'Google Ads for Contractors',
-  heroHeadline: 'Contractor PPC that targets kitchen remodels and additions, not handyman calls',
-  heroText:
-    'Contractors win on Google Ads when the campaign is built around project types and project values. I structure contractor accounts so remodels, additions, basements and commercial work each have their own budget, targeting and landing page, with tracking that shows which searches become signed projects.',
-  overview:
-    'Google Ads for contractors works when campaigns are built around the projects you want, in the areas you serve. Contractor Google Ads campaigns for remodels, additions and repairs need different keywords and budgets. As a Google Ads contractor specialist, I track calls, forms and project inquiries so you can see which projects your ad spend produced.',
+  h1: "Google Ads for Contractors",
+  heroHeadline: "Attract Better Projects With a Smarter Google Ads Strategy",
+  heroText: "For contractors, getting more inquiries is not always the main goal. You want the right projects. A small repair request and a complete kitchen renovation can have very different business values. Your advertising strategy should reflect that. Google Ads can help contractors reach people searching for construction, remodeling, renovation, and home improvement services. I help contractors manage Google Ads campaigns with a focus on qualified project inquiries, estimate requests, and measurable business growth.",
+  overview: "A properly planned campaign can help you: generate more renovation inquiries, promote kitchen and bathroom remodeling, attract construction project leads, reach customers looking for home additions, target specific locations, and measure estimate and consultation requests.",
   valueProps: [
-    'Campaigns by project type so budget follows project value',
-    'Negative keywords that block handyman, DIY, supplier and job-seeker searches',
-    'Estimate and consultation tracking tied to signed projects through your CRM',
+    "Generate more renovation inquiries",
+    "Promote kitchen and bathroom remodeling",
+    "Attract construction project leads",
+    "Reach customers looking for home additions",
+    "Target specific locations",
+    "Measure estimate and consultation requests"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1772442198624-4fc4d7281e89',
@@ -42,64 +44,48 @@ export const contractors: IndustryPage = {
 
   challenges: [
     {
-      title: 'Small jobs crowding out big projects',
-      text: '"Contractor near me" brings a lot of small repair and handyman requests. Without a project-based structure, high-value remodels and additions never get enough budget.',
+      "title": "Getting Too Many Small or Irrelevant Requests",
+      "text": "A general search like \"contractor near me\" can attract people looking for small repairs, handyman services, or larger construction projects. Your campaign structure should focus on the types of projects you actually want."
     },
     {
-      title: 'Long sales cycles',
-      text: 'Remodeling decisions take weeks or months. Accounts that only measure first-touch calls undervalue the searches that start the biggest projects.',
+      "title": "Different Project Values",
+      "text": "Kitchen remodeling, bathroom renovation, home additions, and commercial construction can have very different project values. Separate campaigns can help you manage budgets based on project priorities."
     },
     {
-      title: 'Supplier, DIY and job searches',
-      text: '"Kitchen cabinets for sale", "how to frame a wall" and "contractor jobs" look like contractor keywords and waste budget every day without a strong negative list.',
+      "title": "Long Decision-Making Processes",
+      "text": "Construction and remodeling projects often require research, planning, and multiple discussions before a customer makes a decision. Your reporting should consider the customer journey, not just the first website visit."
     },
     {
-      title: 'Lead aggregators and marketplaces',
-      text: 'Home service marketplaces bid on contractor searches and sell the same lead to several contractors. Your own campaigns need to send people to your own page, not a shared one.',
+      "title": "DIY and Supplier Traffic",
+      "text": "Searches for construction materials, project ideas, tools, and DIY instructions may not generate customer inquiries. Negative keywords help reduce irrelevant traffic."
     },
     {
-      title: 'Portfolio-free landing pages',
-      text: 'Contractor buyers want to see work. Pages without project photos, reviews and licensing lose to competitors who show them.',
-    },
+      "title": "Weak Landing Pages",
+      "text": "A general home page may not answer the questions of someone looking for a specific renovation service. Dedicated service pages can help improve relevance and encourage inquiries."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by project type',
-      text: 'Searches are grouped into kitchen remodeling, bathroom remodeling, basement finishing, additions, whole-home renovation, exterior and decks, and commercial build-outs. Each has its own project value and decision cycle.',
+      "title": "Campaigns by Project Type",
+      "text": "Depending on your business, campaigns may focus on: kitchen remodeling, bathroom remodeling, home renovation, home additions, basement finishing, commercial construction, and general contracting."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Project searches with "contractor", "remodel", "cost" and city modifiers signal real intent. Search captures them. Remarketing supports the long decision cycle.',
+      "title": "Keyword Research",
+      "text": "I focus on relevant searches that show customers are looking for contractors. Examples include: remodeling contractor in [city], kitchen renovation company, bathroom remodeling services, home addition contractor, and construction company near me."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'One campaign per project type with its own budget. General contractor terms run with a capped budget and tight negatives to avoid small jobs.',
+      "title": "Location Targeting",
+      "text": "I focus on the areas where your company can take on projects."
     },
     {
-      title: 'Contractor ad copy',
-      text: 'Ads lead with licensed and insured, design-build capability, project photos, financing, warranties and free in-home consultations. Years in business and reviews add trust.',
+      "title": "Relevant Ads and Landing Pages",
+      "text": "Your ads should clearly explain your services and encourage customers to request an estimate or consultation."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting mirrors the cities and neighborhoods where your project values hold up, with bid adjustments toward areas with higher home values and renovation activity.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A contractor negative list blocks DIY, suppliers, jobs, license and training searches, and handyman terms if you do not want them, with weekly additions from search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'High-value project campaigns get higher cost-per-lead targets because the projects justify it. Bidding moves to Target CPA once consultation tracking is reliable.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews surface new project phrases worth their own ad groups and remove the small-job and DIY searches that slip through.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Project pages with photo galleries, process overview, financing, reviews, licensing and a consultation form. For long cycles, a downloadable guide or pricing range can capture earlier-stage leads.',
-    },
+      "title": "Search Term Optimization",
+      "text": "I regularly review search terms and add negative keywords to reduce unwanted clicks."
+    }
   ],
 
   campaignExamples: [
@@ -179,8 +165,7 @@ export const contractors: IndustryPage = {
     'Proposal and signed contract',
     'Project revenue',
   ],
-  trackingText:
-    'Contractor projects take time to close, so first-touch tracking is only the start. I track calls and consultation forms through Google Tag Manager and GA4, then connect offline conversion tracking from your CRM, such as Buildertrend, JobTread, HubSpot or a simple spreadsheet, so signed contracts and project values are tied back to the keyword and campaign that started them. That is what lets bidding favor remodel leads over small-job calls.',
+  trackingText: "I help measure: phone calls, project inquiry forms, estimate requests, consultation bookings, and other important customer actions. If your CRM tracks project stages and signed contracts, this information can help you understand the business value of your advertising.",
 
   subcategories: [
     { title: 'Kitchen and bathroom remodelers', text: 'The highest-volume remodeling searches with strong cost-research intent.' },
@@ -193,50 +178,26 @@ export const contractors: IndustryPage = {
 
   faqs: [
     {
-      question: 'How much should a contractor spend on Google Ads?',
-      answer:
-        'It depends on your project types and market. Remodeling clicks are competitive, so the budget needs to buy enough consultations to produce signed projects and give the account data to optimize. I recommend a starting budget after reviewing your market in the free audit.',
+      "question": "Can Google Ads help contractors get larger projects?",
+      "answer": "Yes. You can build campaigns around higher-value services such as kitchen remodeling, home additions, and commercial construction. Results depend on your market, offer, budget, and website."
     },
     {
-      question: 'How do you avoid small handyman jobs?',
-      answer:
-        'By building campaigns around project types, capping budget on broad contractor terms, using negative keywords for handyman and repair searches if you do not want them, and importing project values so bidding favors bigger work.',
+      "question": "Should contractors advertise every service in one campaign?",
+      "answer": "Not necessarily. Separating important project types can help you manage budgets and understand performance."
     },
     {
-      question: 'How long does it take to see signed projects?',
-      answer:
-        'Consultation requests can start within the first two weeks. Signed contracts follow your normal sales cycle, which is why offline conversion tracking matters for measuring real results.',
+      "question": "Can Google Ads generate estimate requests?",
+      "answer": "Yes. Search campaigns can reach people looking for contractors, while relevant landing pages can encourage them to request estimates."
     },
     {
-      question: 'Do you work with Local Services Ads for contractors?',
-      answer:
-        'Yes, where your trade and market are eligible. They complement Search campaigns rather than replace them.',
-    },
-    {
-      question: 'Should my ads send people to my home page?',
-      answer:
-        'No. Each project type should have its own landing page with photos, process, financing and a consultation form. I review your pages and recommend changes or structure for new ones.',
-    },
-    {
-      question: 'Can you track which keyword produced a signed contract?',
-      answer:
-        'Yes, with call tracking, form tracking and offline conversion imports from your CRM or estimating software.',
-    },
-    {
-      question: 'Do you handle remarketing for long sales cycles?',
-      answer:
-        'Yes. Remarketing keeps your projects in front of people who requested information but have not booked yet, which matters for decisions that take weeks.',
-    },
-    {
-      question: 'Do you work with commercial contractors?',
-      answer:
-        'Yes. Commercial campaigns target property managers, developers and business owners with different keywords, ads and landing pages.',
-    },
+      "question": "Can you track signed construction projects?",
+      "answer": "You can track initial inquiries through calls and forms. Tracking signed projects requires suitable CRM data and an appropriate integration."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your contracting business',
-    text: 'I will review your campaigns, search terms, tracking and project landing pages and show you where high-value projects are being missed.',
+    "heading": "Ready to Attract Better Construction Projects?",
+    "text": "Let's create a Google Ads strategy that focuses on the projects your business wants to win."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-ads-audit', 'google-search-ads'],

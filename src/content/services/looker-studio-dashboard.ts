@@ -3,6 +3,8 @@ import type { ServicePage } from '../types';
 export const lookerStudioDashboard: ServicePage = {
   slug: 'looker-studio-dashboard',
   name: 'Looker Studio Reporting',
+  cardText:
+    "Tired of checking different platforms to understand your performance? I create easy-to-understand Looker Studio dashboards that bring your important marketing data together. You can monitor spending, leads, sales, conversion rates, cost per lead, and ROAS in one place.",
 
   seoTitle: 'Looker Studio Consultant | PPC Reporting Dashboards',
   metaDescription:

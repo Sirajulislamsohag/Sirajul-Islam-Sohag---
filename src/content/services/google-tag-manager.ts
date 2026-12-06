@@ -3,6 +3,8 @@ import type { ServicePage } from '../types';
 export const googleTagManager: ServicePage = {
   slug: 'google-tag-manager',
   name: 'Google Tag Manager Consulting',
+  cardText:
+    "Google Tag Manager makes it easier to manage your website tracking. I help create clean and organized GTM setups, configure tags and triggers, and troubleshoot tracking issues.",
 
   seoTitle: 'Google Tag Manager Consultant | GTM Tracking Setup',
   metaDescription:
