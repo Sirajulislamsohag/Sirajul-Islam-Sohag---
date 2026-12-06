@@ -4,7 +4,7 @@ export const googleShoppingManagement: ServicePage = {
   slug: 'google-shopping-management',
   name: 'Google Shopping Management',
   cardText:
-    "Selling products online? I help businesses improve their Google Shopping campaigns through product feed management, campaign structure, product segmentation, and performance optimization. The goal is to attract more potential buyers while keeping advertising costs under control.",
+    "Selling products online? I help improve your Shopping campaigns to attract more buyers while keeping advertising costs under control.",
 
   seoTitle: 'Google Shopping Ads Management | E-commerce PPC',
   metaDescription:

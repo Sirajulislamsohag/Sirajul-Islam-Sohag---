@@ -4,7 +4,7 @@ export const performanceMaxManagement: ServicePage = {
   slug: 'performance-max-management',
   name: 'Performance Max Management',
   cardText:
-    "Performance Max can help your business reach customers across Google's advertising channels. But it needs the right setup, useful conversion data, and regular monitoring. I help structure and optimize Performance Max campaigns based on your business goals and available data.",
+    "I help structure and optimize Performance Max campaigns based on your business goals and available data.",
 
   seoTitle: 'Performance Max Management | PMax Google Ads Expert',
   metaDescription:

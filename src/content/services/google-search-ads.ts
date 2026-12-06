@@ -4,7 +4,7 @@ export const googleSearchAds: ServicePage = {
   slug: 'google-search-ads',
   name: 'Google Search Ads',
   cardText:
-    "Reach customers when they're actively searching for your products or services. I build Search campaigns around relevant keywords, customer intent, and your business goals. The focus is simple: attract people who are more likely to become your customers.",
+    "Reach customers when they're actively searching for your products or services, with campaigns built around relevant keywords and customer intent.",
 
   seoTitle: 'Google Search Ads Management | High-Intent PPC',
   metaDescription:

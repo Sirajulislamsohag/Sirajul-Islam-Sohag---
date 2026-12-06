@@ -4,7 +4,7 @@ export const ga4Consultant: ServicePage = {
   slug: 'ga4-consultant',
   name: 'GA4 Consulting',
   cardText:
-    "Want to understand what people do after clicking your ads? GA4 can help you understand website activity, user journeys, traffic sources, and conversions. I help configure GA4 so you can make better marketing decisions.",
+    "Want to understand what people do after clicking your ads? I help configure GA4 so you can make better marketing decisions.",
 
   seoTitle: 'GA4 Consultant | Google Analytics 4 Setup & Audits',
   metaDescription:
