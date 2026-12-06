@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 9,
   publishedAt: '2026-11-17T15:47:05.000Z',
-  updatedAt: '2026-11-28T15:55:46.000Z',
+  updatedAt: '2026-12-06T15:48:58.000Z',
   thumbnailAlt: 'Monthly Google Ads manager calendar with weekly optimization tasks and a lead report',
   seo: {
     metaTitle: 'What Does a Google Ads Manager Do Every Month?',
@@ -85,7 +85,7 @@ const post: StaticBlogPost = {
     {
       title: 'Week 4: The Report and the Lead Quality Conversation',
       paragraphs: [
-        'The month ends with reporting. A useful report from a Google Ads manager answers three questions: what did we get, what did it cost, and what changed. It should be short enough to read in a few minutes.',
+        'The month ends with reporting. A useful report from a Google Ads manager answers three questions: what did we get, what did it cost, and what changed. It should be short enough to read in a few minutes. For a section-by-section breakdown and a template, see [what a Google Ads report should show you](/blog/google-ads-manager-report).',
         '### What a good monthly report includes',
         '- Spend, total leads and cost per lead, compared with last month\n- Calls and forms reported separately\n- Results by service and by campaign\n- The main changes made this month and why\n- What did not work, said plainly\n- Next month\'s priorities',
         'Equally important is a short conversation with you. Only your team knows which leads became booked jobs and which were tire kickers. That feedback is what lets a manager shift budget toward the searches that bring paying customers, rather than the ones that simply bring the most form fills.',

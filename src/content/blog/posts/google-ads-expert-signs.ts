@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-26T15:53:18.000Z',
-  updatedAt: '2026-12-03T15:54:31.000Z',
+  updatedAt: '2026-12-06T15:48:58.000Z',
   thumbnailAlt:
     'Google Ads expert or more budget decision chart comparing lost impression share due to budget and due to rank for a local service business',
   seo: {
@@ -74,7 +74,7 @@ const post: StaticBlogPost = {
         '### 3. Lost IS (rank) is higher than lost IS (budget)',
         'This means you lose more auctions to weak Ad Rank than to an empty budget. [Quality Score](https://support.google.com/google-ads/answer/6167118) gives clues here. Google rates it from 1 to 10, based on expected click-through rate, ad relevance and landing page experience.',
         '### 4. Cost per lead rises with no clear reason',
-        'Costs move for many reasons, such as new competitors, seasons or tracking changes. A healthy account has someone who checks the cause and acts on it. If your reports show only clicks and impressions, that is a sign to get a second opinion.',
+        'Costs move for many reasons, such as new competitors, seasons or tracking changes. A healthy account has someone who checks the cause and acts on it. If your reports show only clicks and impressions, that is a sign to get a second opinion. My guide to [reading a Google Ads report from your manager](/blog/google-ads-manager-report) lists what to ask for instead.',
       ],
     },
     {
