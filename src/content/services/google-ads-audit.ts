@@ -4,7 +4,7 @@ export const googleAdsAudit: ServicePage = {
   slug: 'google-ads-audit',
   name: 'Google Ads Audit',
   cardText:
-    "Not getting the results you expected? Sometimes the problem isn't your budget. It could be poor targeting, irrelevant keywords, weak ads, or incorrect conversion tracking. I'll review your account, identify the problems, and provide clear recommendations on what to fix.",
+    "Not getting the results you expected? I'll review your account, identify the problems, and provide clear recommendations on what to fix.",
 
   seoTitle: 'Google Ads Audit Service | Find Waste & Growth Gaps',
   metaDescription:

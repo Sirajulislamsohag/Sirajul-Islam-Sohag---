@@ -4,7 +4,7 @@ export const googleAdsManagement: ServicePage = {
   slug: 'google-ads-management',
   name: 'Google Ads Management',
   cardText:
-    "Need someone to manage your campaigns? I take care of the important parts of Google Ads management, from planning and campaign setup to ongoing optimization and reporting. My goal is to help you reach the right customers, reduce unnecessary spending, and generate better results.",
+    "I take care of the important parts of Google Ads management, from planning and campaign setup to ongoing optimization and reporting.",
 
   seoTitle: 'Google Ads Management Services | Certified PPC Manager',
   metaDescription:
