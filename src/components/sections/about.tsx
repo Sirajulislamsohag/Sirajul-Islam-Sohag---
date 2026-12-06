@@ -62,7 +62,7 @@ export function About() {
             I Help Businesses <span className="text-gradient">Grow With Google Ads.</span>
           </TextReveal>
           <TextReveal variant="fade-up" delay={0.2} as="p" className="section-subheading text-lg leading-relaxed">
-            I&apos;m Sirajul Islam Sohag, a Certified Google Ads Expert, PPC Consultant, and Web Analyst. I help businesses turn their advertising budgets into meaningful results through Google Ads, conversion tracking, and data-driven marketing strategies.
+            I help businesses turn their advertising budgets into meaningful results through Google Ads, conversion tracking, and data-driven marketing strategies.
           </TextReveal>
           <p className="text-[var(--text-secondary)] leading-relaxed mt-4">
             Still seeing the old title?{' '}
