@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const lawFirms: IndustryPage = {
   slug: 'google-ads-for-law-firms',
+  cardText: "Reach potential clients searching for legal support in relevant practice areas.",
   name: 'Law Firms',
   noun: 'law firms',
 
@@ -19,16 +20,17 @@ export const lawFirms: IndustryPage = {
   suggestedKeywords: ['attorney google ads', 'personal injury ppc', 'google ads for lawyers', 'law firm lead generation', 'legal advertising google'],
   searchIntent: 'Commercial: partners, managing attorneys and marketing staff at law firms looking for Google Ads management.',
 
-  h1: 'Google Ads for Law Firms',
-  heroHeadline: 'Legal PPC that controls cost per case inquiry in the most expensive keywords on Google',
-  heroText:
-    'Legal keywords are among the costliest clicks anywhere. A loosely managed law firm account can spend a month of budget in a week on searches that never become clients. I build practice-area campaigns around high-intent searches, qualify leads before they count as conversions, and track every call and intake form so you know exactly what a signed case costs.',
-  overview:
-    'Google Ads for law firms is one of the most expensive advertising markets online, so every click needs a purpose. Law firm PPC is organized by practice area, with intake tracking that separates real case inquiries from unqualified calls. PPC for lawyers works when bids follow case value, and that is the focus of my legal PPC management.',
+  h1: "Google Ads for Law Firms",
+  heroHeadline: "Reach Potential Clients With Targeted Google Ads",
+  heroText: "When people need legal help, they often search Google for a lawyer or law firm that handles their specific situation. They may be looking for help with family law, immigration, personal injury, business law, or another legal matter. Google Ads can help your law firm appear in front of people searching for relevant legal services. However, legal keywords can be expensive, and not every inquiry will become a suitable case. Your advertising strategy needs to focus on the right practice areas, relevant searches, and qualified inquiries. I help law firms manage Google Ads with a focus on relevant leads, intake inquiries, and measurable performance.",
+  overview: "A well-planned campaign can help your law firm: reach people searching for specific legal services, generate consultation requests, promote individual practice areas, target relevant locations and jurisdictions, measure phone calls and contact forms, and understand advertising costs and lead quality.",
   valueProps: [
-    'Separate campaigns per practice area with their own budgets and intake goals',
-    'Call tracking with qualification so only real case inquiries count',
-    'Negative keywords that block free advice, legal aid, job and law school searches',
+    "Reach people searching for specific legal services",
+    "Generate consultation requests",
+    "Promote individual practice areas",
+    "Target relevant locations and jurisdictions",
+    "Measure phone calls and contact forms",
+    "Understand advertising costs and lead quality"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1758518729912-bf3a84c400e0',
@@ -43,64 +45,48 @@ export const lawFirms: IndustryPage = {
 
   challenges: [
     {
-      title: 'Clicks that cost more than most leads',
-      text: 'Personal injury, DUI, family law and immigration searches carry very high costs per click in US metros. Every wasted click is a significant loss.',
+      "title": "High Legal Advertising Costs",
+      "text": "Some legal keywords are highly competitive. A poorly structured campaign can spend a large budget on searches that never turn into suitable client inquiries."
     },
     {
-      title: 'Free advice and legal aid searches',
-      text: '"Free lawyer consultation", "legal aid near me" and "can I sue for" searches look like legal intent but rarely become paying clients.',
+      "title": "Mixing Different Practice Areas",
+      "text": "Family law, personal injury, immigration, and business law attract different types of clients. Separate campaigns can help you manage budgets and tailor your messaging."
     },
     {
-      title: 'Unqualified intake',
-      text: 'Calls about cases outside your practice areas or jurisdiction still count as conversions in most accounts, so Google optimizes for the wrong calls.',
+      "title": "Unqualified Inquiries",
+      "text": "Your firm may receive inquiries about matters outside your practice areas or jurisdiction. Campaign targeting and lead qualification should reflect the type of cases your firm accepts."
     },
     {
-      title: 'Lead aggregators and directories',
-      text: 'Directories and lead-selling sites bid on the same searches and often win on budget. Firms need tighter keywords, stronger ads and better landing pages to compete.',
+      "title": "Free Advice and Job Searches",
+      "text": "Searches for legal jobs, law school information, free legal resources, or general advice may not bring potential clients. Negative keywords can help reduce irrelevant traffic."
     },
     {
-      title: 'Compliance and advertising rules',
-      text: 'Attorney advertising rules vary by state bar. Ad copy and landing pages need to stay within them while still being persuasive.',
-    },
+      "title": "Inaccurate Lead Tracking",
+      "text": "Counting every call as a successful conversion can give you an incomplete picture of performance. You need to understand which inquiries are relevant to your legal services."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by practice area and intent',
-      text: 'Searches are grouped by practice area and by intent: someone who needs a lawyer now, someone researching, and someone looking for free help. Only the first group gets significant budget.',
+      "title": "Campaigns by Practice Area",
+      "text": "Depending on your firm, campaigns may focus on: personal injury law, family law, immigration law, criminal defense, business law, employment law, and estate planning."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Legal demand is captured on Search. Local Services Ads for law firms are added where available, since they charge per lead and sit above Search results.',
+      "title": "Target Relevant Legal Keywords",
+      "text": "Examples include: personal injury lawyer in [city], family law attorney near me, immigration lawyer in [location], business attorney, and criminal defense lawyer."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'One campaign per practice area, sometimes per sub-area (for example car accidents separate from slip and fall), with tight ad groups so ads and landing pages match the search.',
+      "title": "Location and Jurisdiction Targeting",
+      "text": "Legal services often depend on where a firm is licensed and able to operate. I organize location targeting around the jurisdictions your firm serves."
     },
     {
-      title: 'Legal ad copy',
-      text: 'Ads speak to the situation: free case evaluation, no fee unless you win where that applies, years of experience, case results you are permitted to cite, and availability. Copy is kept within state bar advertising rules.',
+      "title": "Relevant Ad Copy and Landing Pages",
+      "text": "Your ads should clearly explain your legal services and encourage potential clients to request a consultation. Landing pages should provide accurate information about your practice areas and contact options."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting follows your jurisdiction and the courts you practice in, using presence-only settings and city or county lists rather than a wide radius.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A legal negative list removes free, legal aid, pro bono, law school, jobs, salary, definitions and other practice areas you do not handle, and grows weekly from search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Budgets are set per practice area based on case value and capacity. Bidding moves from manual control to Target CPA only after intake is tracked and qualified leads are being imported.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews catch expensive, irrelevant searches quickly and find new high-intent phrases worth their own ad groups.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Practice-area landing pages with a clear headline, tap-to-call, short intake form, attorney bios, credentials and permitted results. No generic home page traffic.',
-    },
+      "title": "Search Term Optimization",
+      "text": "I review search terms and add negative keywords to reduce irrelevant traffic."
+    }
   ],
 
   campaignExamples: [
@@ -182,8 +168,7 @@ export const lawFirms: IndustryPage = {
     'Retained client or signed case',
     'Case value and revenue',
   ],
-  trackingText:
-    'For law firms, the conversion that matters is a qualified case inquiry, not a call. I set up call tracking with duration thresholds and, where your intake team marks leads as qualified in a CRM such as Clio Grow, Lawmatics or HubSpot, offline conversion tracking imports retained clients back into Google Ads. Google then bids toward searches that produce signed cases rather than any call. GA4 and Google Tag Manager record intake forms, chat starts and calls as separate actions.',
+  trackingText: "I help measure: calls from Google Ads, calls from your website, consultation request forms, contact inquiries, and other relevant lead actions. Where suitable CRM and intake data are available, you may also be able to evaluate which campaigns generate qualified consultations or signed cases. Sensitive client information should always be handled according to applicable privacy and professional requirements.",
 
   subcategories: [
     { title: 'Personal injury', text: 'Car, truck and motorcycle accidents, premises liability and medical malpractice. High case value, highest CPCs.' },
@@ -196,50 +181,26 @@ export const lawFirms: IndustryPage = {
 
   faqs: [
     {
-      question: 'Why are legal keywords so expensive?',
-      answer:
-        'Because a single case can be worth tens of thousands of dollars, firms and lead aggregators bid aggressively. The way to compete is tighter targeting, better ads and landing pages, and tracking that keeps budget on searches that produce signed cases.',
+      "question": "Are Google Ads effective for law firms?",
+      "answer": "Google Ads can help law firms reach people actively searching for legal services. Performance depends on practice area, location, competition, budget, and the quality of your website and intake process."
     },
     {
-      question: 'How much should a law firm budget for Google Ads?',
-      answer:
-        'It depends heavily on practice area and market. Personal injury in a major metro needs a much larger budget than estate planning in a smaller city. I review your practice areas and competition and recommend a budget in the free audit.',
+      "question": "Should law firms create separate campaigns for each practice area?",
+      "answer": "In many cases, yes. Separate campaigns can help control budgets and make ads more relevant to specific legal searches."
     },
     {
-      question: 'Do you track which calls became signed cases?',
-      answer:
-        'Yes, when your intake team records case status in a CRM. Offline conversion tracking imports qualified and retained leads so Google Ads optimizes for cases, not calls.',
+      "question": "Can Google Ads generate consultation requests?",
+      "answer": "Yes. Search campaigns can target people looking for legal services and direct them to relevant consultation or contact pages."
     },
     {
-      question: 'Are Local Services Ads worth it for law firms?',
-      answer:
-        'In most markets, yes. They charge per lead, show above Search ads and carry the Google Screened badge. They work best alongside Search campaigns.',
-    },
-    {
-      question: 'How do you avoid people looking for free legal help?',
-      answer:
-        'With negative keywords for free, pro bono, legal aid and similar phrases, ad copy that sets expectations, and landing pages that describe your fee structure clearly.',
-    },
-    {
-      question: 'Can you work within attorney advertising rules?',
-      answer:
-        'Yes. Ad copy and landing pages are written to stay within state bar advertising rules, and I ask you to review anything that references results or guarantees.',
-    },
-    {
-      question: 'How quickly will we see case inquiries?',
-      answer:
-        'Search campaigns can produce calls in the first days. Cost per qualified inquiry improves over the first one to three months as search terms are refined and intake data feeds back into bidding.',
-    },
-    {
-      question: 'Do you work with solo attorneys and small firms?',
-      answer:
-        'Yes. Smaller firms often benefit most from focused campaigns on one or two practice areas rather than trying to cover everything.',
-    },
+      "question": "Can you track qualified legal leads?",
+      "answer": "You can track calls and contact forms. Measuring qualified inquiries or signed cases requires suitable intake or CRM data and an appropriate tracking setup."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your law firm',
-    text: 'I will review your practice-area campaigns, search terms, intake tracking and landing pages and show you where expensive clicks are going to waste.',
+    "heading": "Let's Improve Your Law Firm's Google Ads Performance",
+    "text": "Let's review your campaigns and identify opportunities to generate more relevant legal inquiries."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-ads-audit', 'google-search-ads'],

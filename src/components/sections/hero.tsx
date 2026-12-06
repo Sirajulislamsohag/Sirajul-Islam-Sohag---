@@ -58,7 +58,7 @@ export function Hero() {
             </div>
 
             <p className="hero-animate text-[var(--text-secondary)] text-lg leading-relaxed max-w-lg">
-              Google Ads expert and PPC consultant for home service, local service and e-commerce businesses across the USA and beyond. I work hands-on as your Google Ads consultant and PPC expert, turning ad spend into qualified leads and revenue.
+              I help businesses get more qualified leads and sales from Google Ads through smart campaign strategies, accurate tracking, and regular optimization.
             </p>
 
             <div className="hero-animate flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4 pt-1">

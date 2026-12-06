@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const homeServices: IndustryPage = {
   slug: 'google-ads-for-home-services',
+  cardText: "Reach homeowners looking for reliable services such as roofing, plumbing, HVAC, electrical work, and cleaning.",
   sectionId: 'home-services',
   name: 'Home Services',
   noun: 'home service companies',
@@ -20,16 +21,17 @@ export const homeServices: IndustryPage = {
   suggestedKeywords: ['home services lead generation', 'home service ppc management', 'google ads for contractors and home services', 'home improvement google ads'],
   searchIntent: 'Commercial: owners of home service companies (roofing, HVAC, plumbing, remodeling, cleaning and similar trades) looking for Google Ads management.',
 
-  h1: 'Google Ads for Home Services',
-  heroHeadline: 'Home service PPC built around booked jobs and crew capacity',
-  heroText:
-    'I manage Google Ads for US home service companies: roofing, HVAC, plumbing, electrical, remodeling, chimney and exteriors, cleaning and more. The goal is simple: more booked jobs at a cost that works for your margins, with tracking that shows which campaigns actually produce revenue.',
-  overview:
-    'Google Ads for home services rewards companies that separate high-value jobs from small ones. My home services PPC work covers roofing, HVAC, plumbing, remodeling and other trades. Home service Google Ads campaigns are built around your services, service area and crew capacity, which is what makes PPC for home service companies profitable instead of just busy.',
+  h1: "Google Ads for Home Services",
+  heroHeadline: "Get More Calls and Book More Jobs With Google Ads",
+  heroText: "Running a home service business is not easy. You need a steady flow of customers, a reliable team, and enough booked jobs to keep your business moving. Google Ads can help you reach homeowners who are actively searching for services like roofing, HVAC, plumbing, electrical work, remodeling, and cleaning. But getting clicks is not enough. You need campaigns that attract the right customers, generate genuine inquiries, and turn those inquiries into booked jobs. I help home service businesses manage Google Ads with a clear focus on qualified leads, phone calls, and business growth.",
+  overview: "When someone has a leaking roof, broken air conditioner, or plumbing emergency, they often search Google for help. This creates an opportunity for your business to appear when potential customers need your services.",
   valueProps: [
-    'Service-specific campaigns so budget follows job value, not click volume',
-    'Call, form and booking tracking tied to real jobs through your CRM',
-    'Weekly optimization, not set-and-forget management',
+    "Reach people searching for your services",
+    "Generate more phone calls and quote requests",
+    "Target specific cities, ZIP codes, and service areas",
+    "Promote high-value services",
+    "Control your advertising budget",
+    "Measure which campaigns generate leads"
   ],
   heroImage: {
     src: '/industries/google-ads-for-home-service-business.webp',
@@ -44,64 +46,44 @@ export const homeServices: IndustryPage = {
 
   challenges: [
     {
-      title: 'Leads you cannot handle, or none when you need them',
-      text: 'Campaigns that ignore crew capacity either flood you with leads you cannot serve or go quiet when the schedule is empty. Budgets need to follow your calendar.',
+      "title": "Getting the Wrong Type of Leads",
+      "text": "Not every inquiry is a good business opportunity. You may receive calls from people outside your service area, job seekers, or customers looking for something you don't offer. I use targeted keywords, location settings, and negative keywords to reduce irrelevant traffic."
     },
     {
-      title: 'Optimizing for the wrong conversion',
-      text: 'When every page view, click-to-call tap or short call counts as a conversion, Google optimizes for noise. Home service accounts need conversions that mean a real job request.',
+      "title": "Spending Too Much on Low-Value Services",
+      "text": "Some services generate more revenue than others. Your advertising budget should reflect the value of each service. Campaigns can be organized around different services so you can manage spending more effectively."
     },
     {
-      title: 'Set-and-forget management',
-      text: 'Home service search behavior changes with weather, seasons and local competition. Accounts that are not reviewed weekly lose efficiency month after month.',
+      "title": "Poor Conversion Tracking",
+      "text": "If you cannot tell which campaigns generate real inquiries, it becomes difficult to make good decisions. I help track important actions such as phone calls, contact forms, and appointment requests."
     },
     {
-      title: 'Expensive clicks in competitive metros',
-      text: 'Home service keywords in large US markets are costly. A loose structure with broad match and no negatives can burn a month of budget in days.',
-    },
-    {
-      title: 'Generic landing pages',
-      text: 'A single home page for every service lowers Quality Score and conversion rate. Each service searched needs a matching page.',
-    },
+      "title": "Sending Every Visitor to the Same Page",
+      "text": "Someone searching for roof repair should not have to search through a general home page to find that service. Dedicated landing pages help visitors find relevant information and take action more easily."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by service and intent',
-      text: 'For every trade, searches are sorted into emergency, repair, installation or replacement, maintenance and commercial. "Near me", "cost" and "emergency" modifiers tell me how urgent and valuable each search is.',
+      "title": "Service-Based Campaign Structure",
+      "text": "I organize campaigns based on the services you want to promote. For example: roofing and roof repair, HVAC repair and installation, plumbing and drain services, electrical services, home remodeling, and house cleaning. This makes it easier to manage budgets and understand which services generate better leads."
     },
     {
-      title: 'Search campaigns first',
-      text: 'High-intent Search is the foundation. Local Services Ads are added where available, and Performance Max or Display only once Search is profitable and conversion data is clean.',
+      "title": "Local Targeting",
+      "text": "I focus on the cities, ZIP codes, and locations your team can actually serve."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'One campaign per service line with its own budget, tight ad groups with closely related keywords, and separate campaigns per branch or region for multi-location companies.',
+      "title": "Keyword Research",
+      "text": "I research search terms that show strong buying intent, such as \"roof repair near me\" or \"emergency plumber in [city].\""
     },
     {
-      title: 'Trade-specific ad copy',
-      text: 'Ads speak the language of the trade: licensed and insured, same-day service, free estimates, financing, warranties and the cities you serve. No generic "best in town" copy.',
+      "title": "Negative Keyword Management",
+      "text": "I regularly review search terms and exclude irrelevant searches to reduce wasted spending."
     },
     {
-      title: 'Location targeting',
-      text: 'Presence-only targeting on the ZIP codes, cities or counties your crews actually cover, with bid adjustments for the areas that produce your best jobs.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'Every trade has its own waste: jobs, DIY, parts, suppliers, training. A negative list is built before launch and expanded weekly from real search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Budgets are tied to capacity and season. Bidding starts conservative to gather clean data and moves to Target CPA or Maximize Conversions once there are enough tracked job requests.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews add converting searches as keywords, block wasted ones, and shift budget toward the services producing booked jobs.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Each service gets a page with a clear headline, tap-to-call number, short form, reviews, licensing and service area. I recommend changes or provide structure and copy for new pages.',
-    },
+      "title": "Ad Copy and Landing Page Optimization",
+      "text": "Your ads should clearly explain what you offer and why customers should contact you. I also review landing pages to identify opportunities to improve the visitor experience."
+    }
   ],
 
   campaignExamples: [
@@ -185,8 +167,7 @@ export const homeServices: IndustryPage = {
     'Job completed',
     'Revenue and repeat customer',
   ],
-  trackingText:
-    'I set up call tracking with duration thresholds, form and booking tracking through Google Tag Manager, and GA4 events for every lead action. For companies using ServiceTitan, Housecall Pro, Jobber, JobNimbus or HubSpot, I connect offline conversion tracking so booked appointments and completed job revenue flow back into Google Ads. That is what lets Smart Bidding optimize for jobs instead of clicks.',
+  trackingText: "Clicks and impressions only tell part of the story. For a home service business, the important numbers are qualified calls, quote requests, booked jobs, and revenue. I can help set up and review tracking for: phone calls from ads, calls from your website, contact form submissions, appointment requests, and other important customer actions. Where the right CRM data and integrations are available, lead quality and job outcomes can also be used to improve campaign decisions.",
 
   subcategories: [
     { title: 'Roofing and exteriors', text: 'Roof repair and replacement, siding, gutters, chimney services.' },
@@ -199,55 +180,26 @@ export const homeServices: IndustryPage = {
 
   faqs: [
     {
-      question: 'Which home service businesses do you work with?',
-      answer:
-        'Roofing, HVAC, plumbing, electrical, remodeling, chimney and exteriors, cleaning and other local trades that book jobs by phone or form. I have dedicated pages for several of these industries with specific strategies.',
+      "question": "How much should a home service business spend on Google Ads?",
+      "answer": "Your budget depends on your location, services, competition, and business goals. I recommend reviewing keyword costs and expected lead volume before deciding on a monthly budget."
     },
     {
-      question: 'How much should a home service company spend on Google Ads?',
-      answer:
-        'It depends on your trade, market and how many jobs you can take on. The budget needs to buy enough clicks to produce consistent job requests and enough data to optimize. In the free audit, I look at your trades, service area and local click costs and suggest a realistic starting budget.',
+      "question": "Can Google Ads generate phone calls for home service businesses?",
+      "answer": "Yes. Search campaigns can target people actively looking for your services. Call-focused ads, relevant landing pages, and accurate call tracking can help generate and measure inquiries."
     },
     {
-      question: 'Is Performance Max good for home service leads?',
-      answer:
-        'It can work, but only with reliable conversion tracking and strong negative signals. I start with Search, and test Performance Max once there is clean lead data for it to learn from.',
+      "question": "How long does it take to see results?",
+      "answer": "Some campaigns can start generating inquiries soon after launch. However, improving lead quality and understanding campaign performance takes ongoing testing and optimization."
     },
     {
-      question: 'How quickly will I get leads?',
-      answer:
-        'Search campaigns usually produce calls within the first week. The first one to two months are about reducing waste and bringing cost per booked job down.',
-    },
-    {
-      question: 'Do you use Local Services Ads?',
-      answer:
-        'Yes, where your trade and market qualify. They run alongside Search campaigns and are reported together.',
-    },
-    {
-      question: 'What do I get in the free audit?',
-      answer:
-        'A review of account structure, keywords, search terms, conversion tracking and landing pages, with a short list of the changes that would save the most money first.',
-    },
-    {
-      question: 'Can you connect Google Ads to my CRM?',
-      answer:
-        'Yes. Offline conversion tracking connects booked jobs and revenue from platforms like ServiceTitan, Housecall Pro, Jobber and HubSpot back to the ads that produced them.',
-    },
-    {
-      question: 'Do you require long contracts?',
-      answer:
-        'No. Management is month to month, and you keep full ownership of your Google Ads account and data.',
-    },
-    {
-      question: 'How do you report results?',
-      answer:
-        'With a Looker Studio dashboard showing spend, calls, forms, booked jobs and cost per job by campaign, plus a short monthly summary of what changed and why.',
-    },
+      "question": "Do you manage Google Ads for multiple home service industries?",
+      "answer": "Yes. My industry experience includes roofing, HVAC, plumbing, electrical, cleaning, remodeling, and other local service businesses."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free home services Google Ads audit',
-    text: 'Tell me your trade and service area. I will review your account and show you where leads are being lost and budget is being wasted.',
+    "heading": "Ready to Grow Your Home Service Business?",
+    "text": "Let's build a Google Ads strategy around your services, service areas, and business goals."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-ads-audit', 'looker-studio-dashboard'],

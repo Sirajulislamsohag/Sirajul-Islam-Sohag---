@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const plumbers: IndustryPage = {
   slug: 'google-ads-for-plumbers',
+  cardText: "Reach customers who need plumbing repairs, installations, and emergency services.",
   name: 'Plumbers',
   noun: 'plumbing companies',
 
@@ -19,16 +20,17 @@ export const plumbers: IndustryPage = {
   suggestedKeywords: ['plumbing lead generation', 'google ads plumbing company', 'emergency plumber ads', 'plumber ppc management', 'water heater leads google ads'],
   searchIntent: 'Commercial: plumbing business owners looking for a Google Ads specialist to generate calls.',
 
-  h1: 'Google Ads for Plumbers',
-  heroHeadline: 'Plumbing PPC that turns emergency searches into booked calls',
-  heroText:
-    'A burst pipe or a backed-up drain is not a research project. The homeowner calls the first plumber that looks trustworthy on Google. I build plumbing campaigns around that urgency, target only the areas your trucks can reach, and track calls so you know which searches are paying for themselves.',
-  overview:
-    'Google Ads for plumbers is built on urgency. Plumber Google Ads campaigns need to show up fast for burst pipes, clogs and water heater failures, and stay quiet when nobody can answer the phone. PPC for plumbers works when every call is tracked and every wasted search term is blocked.',
+  h1: "Google Ads for Plumbers",
+  heroHeadline: "Turn Plumbing Searches Into More Customer Calls",
+  heroText: "A burst pipe, blocked drain, or leaking water heater can quickly become a serious problem. When homeowners need a plumber, they often search Google for someone who can help. Google Ads gives your plumbing business an opportunity to appear in front of these potential customers. However, getting more clicks does not automatically mean getting more plumbing jobs. Your campaigns need the right keywords, local targeting, relevant ads, and accurate call tracking. I help plumbing businesses manage Google Ads with a focus on qualified calls and genuine service inquiries.",
+  overview: "Google Ads can help plumbing businesses: generate emergency plumbing calls, promote drain cleaning services, reach customers with water heater problems, get more repair and installation inquiries, target nearby cities and service areas, and track phone calls and quote requests.",
   valueProps: [
-    'Emergency, drain, water heater and repipe campaigns kept separate',
-    'Call tracking with duration filters so spam and misdials do not count',
-    'Negative keyword lists that cut DIY, parts and job-seeker clicks',
+    "Generate emergency plumbing calls",
+    "Promote drain cleaning services",
+    "Reach customers with water heater problems",
+    "Get more repair and installation inquiries",
+    "Target nearby cities and service areas",
+    "Track phone calls and quote requests"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1749532125405-70950966b0e5',
@@ -43,64 +45,48 @@ export const plumbers: IndustryPage = {
 
   challenges: [
     {
-      title: 'Plumbing clicks are expensive and fast',
-      text: 'Emergency plumbing keywords carry some of the highest costs per click in local services. Every click that goes to a DIY searcher or someone outside your area is money gone in seconds.',
+      "title": "Expensive Plumbing Keywords",
+      "text": "Emergency plumbing searches can be highly competitive. Without proper keyword management, your budget may be spent on searches that are unlikely to become paying customers."
     },
     {
-      title: 'Low-value calls crowding out big jobs',
-      text: 'A clogged toilet and a full repipe both start with a search. If every call counts the same, the account learns to chase the cheapest calls instead of the jobs that keep your business profitable.',
+      "title": "DIY and Parts Searches",
+      "text": "People searching for plumbing parts or repair instructions may not be looking for a plumber. Examples include: how to fix a leaking faucet, plumbing tools, water heater parts, and DIY drain cleaning. I review search terms and add negative keywords to reduce irrelevant traffic."
     },
     {
-      title: 'DIY and product searches',
-      text: '"How to fix a leaking faucet" and "water heater for sale" look like plumbing keywords. They are not plumbing customers.',
+      "title": "Low-Value Calls",
+      "text": "Not every plumbing job has the same value. A small repair and a major plumbing installation may require different budgets and strategies. Campaign segmentation helps you understand where your advertising budget is going."
     },
     {
-      title: 'Calls that nobody answers',
-      text: 'Plumbing demand runs late and on weekends. Ads that run when the phone goes to voicemail hand paid clicks to the next plumber in the results.',
+      "title": "Missed Emergency Calls",
+      "text": "Plumbing emergencies can happen outside regular business hours. Your ad schedule should match the times your team can actually answer calls and provide service."
     },
     {
-      title: 'Service area creep',
-      text: 'Default location settings show ads to people interested in your city, including people nowhere near it. That wastes budget and annoys your dispatchers.',
-    },
+      "title": "Poor Location Targeting",
+      "text": "Your campaigns should focus on the locations your plumbers can reach. Incorrect location settings can bring calls from people outside your service area."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by urgency and job type',
-      text: 'Plumbing searches are grouped into emergency, drain and sewer, water heaters, leak detection and repair, fixture installation, repiping and commercial. Urgency and job value decide budget and bidding for each.',
+      "title": "Separate Campaigns by Plumbing Service",
+      "text": "Depending on your business, campaigns can focus on: emergency plumbing, drain cleaning, pipe repair, leak detection, water heater repair, water heater installation, and sewer line services."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Plumbing is a call-first industry, and Search is where the calls come from. Campaigns are built around high-intent "near me", "emergency" and service-specific searches before anything else.',
+      "title": "Target High-Intent Keywords",
+      "text": "Examples include: emergency plumber near me, plumber in [city], drain cleaning service, water heater repair, and pipe leak repair."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'Each service line gets its own campaign and budget. Ad groups stay tight so an "emergency plumber" search sees an emergency ad, not a generic plumbing ad.',
+      "title": "Improve Local Targeting",
+      "text": "I review location settings to focus your advertising on the areas where your team operates."
     },
     {
-      title: 'Plumbing-specific ad copy',
-      text: 'Ads lead with speed, availability and trust: same-day service, licensed and insured, upfront pricing, and the service areas you cover. Call assets put your number in the ad itself.',
+      "title": "Optimize Ads and Landing Pages",
+      "text": "Your ads should clearly explain the plumbing services you provide and make it easy for customers to call."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting mirrors your dispatch area at ZIP code level with presence-only targeting, so you pay for people who are actually where your trucks are.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A plumbing negative list blocks DIY, parts, jobs, training, licensing and unrelated terms such as "plumber crack" from day one. It grows weekly from real search terms.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Emergency campaigns get priority budget with bid adjustments for hours when your team answers. Bidding moves to Target CPA once call tracking has produced enough qualified conversions.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews move converting searches into keywords, cut the rest, and reveal new services worth their own ad group, such as "sewer camera inspection" or "tankless water heater installation".',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Emergency pages are built for one action: tap to call. Installation and repipe pages include pricing guidance, financing and a short form for estimate requests.',
-    },
+      "title": "Regular Search Term Reviews",
+      "text": "I review search terms and remove irrelevant traffic to help improve campaign efficiency."
+    }
   ],
 
   campaignExamples: [
@@ -181,8 +167,7 @@ export const plumbers: IndustryPage = {
     'Job completed',
     'Revenue and repeat customer',
   ],
-  trackingText:
-    'Plumbing leads are mostly calls, so call tracking is the foundation. I track calls from ads and from landing pages with a minimum duration, track forms through Google Tag Manager, and send everything to GA4 and Google Ads as separate conversion actions. With Housecall Pro, ServiceTitan, Jobber or a simple spreadsheet export, I add offline conversion tracking so completed jobs and revenue are tied back to the search that produced them.',
+  trackingText: "Accurate tracking helps you understand what your advertising budget is producing. I can help track: calls from ads, calls from your website, plumbing service forms, emergency service requests, and appointment inquiries. Call quality and lead outcomes can also help identify which campaigns generate better opportunities.",
 
   subcategories: [
     { title: 'Emergency and repair plumbing', text: 'Leaks, burst pipes, no hot water. Highest urgency and fastest conversions.' },
@@ -195,50 +180,26 @@ export const plumbers: IndustryPage = {
 
   faqs: [
     {
-      question: 'How much do plumbing companies spend on Google Ads?',
-      answer:
-        'It ranges widely with market size and how many services you promote. Emergency plumbing clicks in big metros are expensive, so a budget needs to cover enough clicks to generate steady calls. I recommend a starting budget after reviewing your area in the free audit rather than quoting a generic number.',
+      "question": "Are Google Ads good for emergency plumbers?",
+      "answer": "Yes. Google Search Ads can help you reach people actively searching for emergency plumbing services. Your campaigns should reflect your actual availability."
     },
     {
-      question: 'How fast will plumbing ads bring calls?',
-      answer:
-        'Emergency Search campaigns can produce calls on the first day. The following weeks are about filtering search terms and tuning bids so cost per booked call keeps falling.',
+      "question": "Can I advertise different plumbing services separately?",
+      "answer": "Yes. Separate campaigns or ad groups can help organize emergency plumbing, drain cleaning, water heater services, and other offerings."
     },
     {
-      question: 'Can you track which calls came from Google Ads?',
-      answer:
-        'Yes. Call tracking records which ad and keyword produced each call, with a duration filter so misdials and spam are excluded from your conversion data.',
+      "question": "How can plumbers reduce wasted Google Ads spending?",
+      "answer": "Regular search term reviews, negative keywords, relevant landing pages, and accurate location targeting can help reduce unnecessary spending."
     },
     {
-      question: 'Should I run ads after hours?',
-      answer:
-        'Only if someone answers. If you have an on-call plumber or answering service, after-hours ads run on their own schedule and budget. If calls go to voicemail, those hours are paused.',
-    },
-    {
-      question: 'Are Local Services Ads better than Search ads for plumbers?',
-      answer:
-        'They work best together. Local Services Ads appear at the very top and charge per lead; Search ads give control over keywords, services and landing pages. Running both captures more of the results page.',
-    },
-    {
-      question: 'How do you stop low-value calls?',
-      answer:
-        'With service-specific campaigns, ad copy that sets expectations, negative keywords for DIY and price-only searches, and bidding that favors the services you want more of.',
-    },
-    {
-      question: 'Do you need access to my website?',
-      answer:
-        'For tracking, yes. I install Google Tag Manager and conversion tags, and recommend landing page changes. You can make the changes yourself or I can coordinate with your web developer.',
-    },
-    {
-      question: 'Do you work with plumbers who also do HVAC?',
-      answer:
-        'Yes. Each trade gets its own campaigns and budgets inside one account so reporting stays clear.',
-    },
+      "question": "Can you track plumbing phone calls?",
+      "answer": "Yes. Call tracking can help measure calls generated by your ads and website."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free plumbing Google Ads audit',
-    text: 'I will review your keywords, search terms, call tracking and ad schedule and show you which searches are producing real plumbing jobs.',
+    "heading": "Ready to Get More Plumbing Leads?",
+    "text": "Let's create a Google Ads strategy that helps your plumbing business reach the right customers."
   },
 
   relatedServices: ['google-ads-management', 'google-ads-conversion-tracking', 'google-search-ads', 'google-ads-audit'],

@@ -141,9 +141,9 @@ export default function BlogPage() {
   return (
     <>
       <PageHeader
-        badge="Insights & Performance"
-        title="Google Ads Blog: PPC Tips & Strategy"
-        subtitle="A Google Ads blog with practical Google Ads tips, PPC blog guides and Google Ads strategy blog posts on Search, PMax, tracking and lead generation."
+        badge="Simple Ideas. Practical Advice. Better Marketing Decisions."
+        title="Google Ads & PPC Insights"
+        subtitle="Digital marketing changes quickly. New Google Ads features appear, customer behavior changes, and strategies that worked yesterday may not work tomorrow. I share practical guides, tips, and insights on Search, Performance Max, Shopping, conversion tracking, GA4 and more. My goal is simple: explain Google Ads in a way that's easy to understand and useful in real business situations."
         breadcrumbCurrent="Blog"
       />
 

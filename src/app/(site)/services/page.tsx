@@ -215,26 +215,26 @@ const SERVICES_FAQS = [
 const PROCESS_STEPS = [
   {
     step: '01',
-    title: 'Audit & Strategy',
-    description: 'We analyze your current ad accounts, analytics, and target audience to craft a tailored growth roadmap.',
+    title: 'Understand',
+    description: 'Every project starts with understanding your business, your customers and what you want to achieve.',
     icon: Search,
   },
   {
     step: '02',
-    title: 'Campaign Setup',
-    description: 'Structure campaigns, configure accurate GA4/GTM tracking, and build high-converting ad copy and creatives.',
+    title: 'Plan',
+    description: 'Then I build a strategy around your goals, your budget and the services you want to grow.',
     icon: Target,
   },
   {
     step: '03',
-    title: 'Optimization & Scaling',
-    description: 'Daily bid monitoring, A/B testing ad variations, negative keywords, and reallocating budget to top performers.',
+    title: 'Execute',
+    description: 'I implement the campaigns and the tracking, so every lead and sale can be measured.',
     icon: TrendingUp,
   },
   {
     step: '04',
-    title: 'Reporting & ROI',
-    description: 'Transparent weekly dashboards showing real business metrics: CPA, ROAS, leads, and revenue generated.',
+    title: 'Improve',
+    description: 'I regularly review the results and keep improving what works.',
     icon: ShieldCheck,
   },
 ];
@@ -290,14 +290,22 @@ export default function ServicesPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(schema)} />
       <div className="pt-20">
-        <Services headingAs="h1" />
+        <Services
+          headingAs="h1"
+          eyebrow="Get More From Your Google Ads Budget"
+          title="Google Ads Services"
+          intro={[
+            'Running Google Ads is easy. Running profitable campaigns takes a little more work. You need the right keywords, the right audience, good ads, accurate tracking, and regular optimization. That\'s where I can help.',
+            'I\'m Sirajul Islam Sohag, a Google Ads Expert and PPC Consultant. I help businesses create, manage, and improve Google Ads campaigns with a focus on qualified leads, sales, and measurable business growth. Whether you\'re starting from scratch or trying to improve an existing account, I\'ll help you find the right direction.',
+          ]}
+        />
       </div>
 
       {/* Which service do I need */}
       <Section tone="card" id="which-service">
         <SectionHeading
           title="Which Google Ads service do I need?"
-          subtitle="Pick the situation that sounds most like yours. Each one points to the service that fixes it first."
+          subtitle="Not sure which service you need? No problem. Pick the situation that sounds most like yours, or tell me about your business and what you're trying to achieve. I'll help you understand where to start and what could make the biggest difference."
         />
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
           {SERVICE_GUIDE.map((item) => (
@@ -387,8 +395,10 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="max-w-3xl mb-10">
             <p className="text-primary font-medium text-sm uppercase tracking-wider mb-3">Industries</p>
-            <h2 className="section-heading mb-4">Google Ads strategies by industry</h2>
-            <p className="section-subheading">Industry-specific campaign structures, negative keywords, tracking and FAQs.</p>
+            <h2 className="section-heading mb-4">Who Can I Help?</h2>
+            <p className="section-subheading">
+              I work with businesses that want to generate leads, attract customers, and grow their sales through Google Ads. This includes home service businesses, local companies, contractors, roofing companies, and e-commerce brands.
+            </p>
           </div>
           <div className="flex flex-wrap gap-3">
             {INDUSTRY_PAGES.map((page) => (
@@ -412,13 +422,13 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <TextReveal as="p" variant="fade-up" className="text-primary font-medium text-sm uppercase tracking-wider mb-3">
-              Proven Framework
+              Understand. Plan. Execute. Improve.
             </TextReveal>
             <TextReveal as="h2" variant="char-reveal" className="section-heading mb-4">
-              How We Work Together
+              My Working Process
             </TextReveal>
             <TextReveal as="p" variant="fade-up" delay={0.2} className="section-subheading">
-              A systematic, step-by-step approach to taking your campaigns from setup to profitable scaling.
+              I believe in keeping the process simple, transparent, and focused on your business goals.
             </TextReveal>
           </div>
 

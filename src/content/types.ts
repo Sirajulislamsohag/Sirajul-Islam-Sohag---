@@ -54,6 +54,8 @@ export interface IndustryPage {
   slug: string;
   /** Card id on the homepage industry section, if one exists. */
   sectionId?: string;
+  /** One-line description for the industry cards on /industries. */
+  cardText?: string;
   /** Short industry name used in headings and links, e.g. "Roofers". */
   name: string;
   /** Lowercase noun for sentences, e.g. "roofing companies". */
@@ -102,6 +104,8 @@ export interface ServicePage {
   /** URL slug after /services/, e.g. google-ads-management */
   slug: string;
   name: string;
+  /** Short description for the service cards on the homepage and /services. */
+  cardText?: string;
 
   seoTitle: string;
   metaDescription: string;

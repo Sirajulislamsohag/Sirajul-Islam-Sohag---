@@ -3,6 +3,8 @@ import type { ServicePage } from '../types';
 export const conversionTracking: ServicePage = {
   slug: 'google-ads-conversion-tracking',
   name: 'Google Ads Conversion Tracking',
+  cardText:
+    "Are your Google Ads conversions being tracked correctly? Without accurate tracking, you may be making decisions based on incomplete information. I help set up and check tracking for phone calls, form submissions, purchases, bookings, and other important actions.",
 
   seoTitle: 'Google Ads Conversion Tracking Setup | GA4 & GTM',
   metaDescription:

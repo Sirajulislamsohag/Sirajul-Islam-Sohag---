@@ -2,6 +2,7 @@ import type { IndustryPage } from '../types';
 
 export const cleaning: IndustryPage = {
   slug: 'google-ads-for-cleaning-businesses',
+  cardText: "Attract customers looking for residential and commercial cleaning services.",
   sectionId: 'cleaning',
   name: 'Cleaning Businesses',
   noun: 'cleaning companies',
@@ -20,16 +21,17 @@ export const cleaning: IndustryPage = {
   suggestedKeywords: ['house cleaning google ads', 'commercial cleaning ppc', 'cleaning company lead generation', 'maid service advertising', 'janitorial google ads'],
   searchIntent: 'Commercial: owners of residential and commercial cleaning companies looking for Google Ads management.',
 
-  h1: 'Google Ads for Cleaning Businesses',
-  heroHeadline: 'Cleaning PPC that fills your schedule with the right customers',
-  heroText:
-    'Cleaning is a comparison market. People request two or three quotes and book the company that responds fastest and looks most trustworthy. I build cleaning campaigns that separate residential and commercial searches, target only the ZIP codes you serve, and make it easy for the right customers to book or request a quote.',
-  overview:
-    'Google Ads for cleaning businesses works best when residential and commercial searches are handled separately. Cleaning business Google Ads campaigns should target only the areas your crews cover and filter out job seekers. PPC for cleaning companies succeeds when quote requests and recurring bookings are tracked, not just clicks.',
+  h1: "Google Ads for Cleaning Businesses",
+  heroHeadline: "Get More Cleaning Service Bookings With Google Ads",
+  heroText: "People often search Google when they need help cleaning their homes, offices, or commercial spaces. Whether they need regular house cleaning, deep cleaning, move-out cleaning, or office cleaning, your business has an opportunity to reach them through Google Ads. But not every click will become a booking. Your campaigns need to target the right services, locations, and customers. I help cleaning businesses manage Google Ads with a focus on relevant inquiries, booking requests, and better advertising performance.",
+  overview: "Google Ads can help your business: reach people looking for cleaning services, generate residential cleaning inquiries, promote office and commercial cleaning, get more move-in and move-out cleaning requests, target specific cities and neighborhoods, and measure calls and booking requests.",
   valueProps: [
-    'Residential, commercial and specialty cleaning campaigns with separate budgets',
-    'Negative keywords that block cleaning jobs, supplies and DIY traffic',
-    'Quote and booking tracking so you know the real cost per new customer',
+    "Reach people looking for cleaning services",
+    "Generate residential cleaning inquiries",
+    "Promote office and commercial cleaning",
+    "Get more move-in and move-out cleaning requests",
+    "Target specific cities and neighborhoods",
+    "Measure calls and booking requests"
   ],
   heroImage: {
     src: 'https://images.unsplash.com/photo-1758273238415-01ec03d9ef27',
@@ -44,64 +46,48 @@ export const cleaning: IndustryPage = {
 
   challenges: [
     {
-      title: 'Residential clicks on a commercial budget',
-      text: 'If you want office and janitorial contracts, one-off house cleaning searches can eat the whole budget. The two markets need separate campaigns, ads and landing pages.',
+      "title": "Targeting the Wrong Cleaning Searches",
+      "text": "People may search for cleaning products, cleaning jobs, or DIY cleaning tips. These searches are not necessarily relevant to a cleaning company. I review search terms and use negative keywords to reduce unwanted traffic."
     },
     {
-      title: 'Job seekers and cleaning supplies',
-      text: '"Cleaning jobs near me" and "cleaning products" are some of the most common wasted clicks in this industry. Without a strong negative list they quietly drain budget every day.',
+      "title": "Mixing Residential and Commercial Services",
+      "text": "House cleaning and commercial cleaning often have different customers and sales processes. Separate campaigns can help you focus on each service."
     },
     {
-      title: 'Price shoppers and low margins',
-      text: 'Cleaning margins are thin. A campaign that attracts price-only searchers produces quotes that never convert and lowers the value of every lead.',
+      "title": "Unclear Service Areas",
+      "text": "If your team only operates in selected locations, your ads should reflect those areas."
     },
     {
-      title: 'Quote forms that lose people',
-      text: 'A generic home page with a long form or no instant quote option loses visitors who wanted a price in 30 seconds.',
+      "title": "Getting Inquiries but Not Enough Bookings",
+      "text": "A customer may submit a form but never schedule a service. Tracking booking requests and reviewing lead quality can help you understand where improvements are needed."
     },
     {
-      title: 'No idea which leads became recurring clients',
-      text: 'A one-time deep clean and a weekly recurring client have very different lifetime values. Most cleaning accounts cannot tell them apart in Google Ads.',
-    },
+      "title": "Weak Landing Pages",
+      "text": "Visitors should quickly understand your cleaning services, service areas, pricing information where available, and how to request a quote."
+    }
   ],
 
   strategy: [
     {
-      title: 'Keyword research by customer type',
-      text: 'Cleaning searches are grouped into residential (house cleaning, maid service, deep cleaning, move-out cleaning), commercial (office cleaning, janitorial, medical office cleaning), and specialty (carpet, window, post-construction, Airbnb turnover). Each group gets its own keywords and budget.',
+      "title": "Separate Campaigns by Cleaning Service",
+      "text": "Depending on your business, campaigns may focus on: house cleaning, deep cleaning, move-in cleaning, move-out cleaning, office cleaning, commercial cleaning, carpet cleaning, and post-construction cleaning."
     },
     {
-      title: 'Search campaigns first',
-      text: 'Search captures people who need a cleaner now or are actively comparing. It is the core of every cleaning account before any Display, Performance Max or video is considered.',
+      "title": "Target Relevant Local Keywords",
+      "text": "Examples include: house cleaning service near me, office cleaning company, deep cleaning in [city], move-out cleaning services, and commercial cleaning company."
     },
     {
-      title: 'Campaign and ad group structure',
-      text: 'Residential and commercial campaigns are kept separate so you control how much goes to each. Within them, ad groups are built around one service each, such as "move out cleaning" or "office cleaning".',
+      "title": "Focus on the Right Locations",
+      "text": "I organize location targeting around the cities and neighborhoods your cleaning team serves."
     },
     {
-      title: 'Cleaning-specific ad copy',
-      text: 'Ads use the proof points that win cleaning customers: bonded and insured, background-checked staff, satisfaction guarantee, instant online quotes, flexible scheduling and eco-friendly products if you use them.',
+      "title": "Create Relevant Ads",
+      "text": "Your ads should explain what you clean, where you operate, and how customers can request a booking or quote."
     },
     {
-      title: 'Location targeting',
-      text: 'Targeting is built from the ZIP codes your teams can reach without long drive times, with higher bids in neighborhoods that produce recurring clients.',
-    },
-    {
-      title: 'Negative keywords',
-      text: 'A cleaning negative list blocks jobs, careers, supplies, equipment, DIY, franchise and training searches before launch and is expanded from search terms every week.',
-    },
-    {
-      title: 'Budget and bidding',
-      text: 'Commercial campaigns usually justify higher bids because contracts are worth more. Residential campaigns are optimized for cost per booking. Smart Bidding is introduced once quote and booking tracking is reliable.',
-    },
-    {
-      title: 'Search term optimization',
-      text: 'Weekly reviews find converting searches such as "recurring house cleaning" or "medical office cleaning" and remove the price-only and irrelevant ones.',
-    },
-    {
-      title: 'Landing page optimization',
-      text: 'Residential pages offer an instant quote or online booking. Commercial pages speak to office managers with a short quote form, service list and compliance details.',
-    },
+      "title": "Optimize Search Terms and Budgets",
+      "text": "I regularly review search terms, campaign performance, and spending to identify opportunities for improvement."
+    }
   ],
 
   campaignExamples: [
@@ -178,8 +164,7 @@ export const cleaning: IndustryPage = {
     'Recurring client or commercial contract',
     'Lifetime revenue',
   ],
-  trackingText:
-    'I track quote requests, online bookings and calls as separate conversion actions so you can see which services and areas produce real customers. For companies using booking software such as ZenMaid, Jobber, Launch27 or Booking Koala, I track booking confirmations through Google Tag Manager and, where possible, import recurring client status back into Google Ads as an offline conversion so bidding favors customers with long-term value.',
+  trackingText: "I help measure important actions such as: calls from ads, calls from your website, quote request forms, booking requests, and other relevant inquiries. Where booking software or CRM data is available, it may also be possible to connect lead information with completed appointments.",
 
   subcategories: [
     { title: 'Residential house cleaning and maid services', text: 'Recurring weekly and biweekly cleaning, the backbone of most residential companies.' },
@@ -192,50 +177,26 @@ export const cleaning: IndustryPage = {
 
   faqs: [
     {
-      question: 'Can Google Ads bring commercial cleaning contracts?',
-      answer:
-        'Yes. Office managers and facility managers search Google for commercial cleaners. A campaign focused on commercial keywords, with a landing page written for business buyers, produces contract inquiries rather than one-off house cleaning leads.',
+      "question": "Can Google Ads help a small cleaning business?",
+      "answer": "Yes. Google Ads can help small cleaning companies reach customers searching for local services. Campaigns should be planned around the available budget and service area."
     },
     {
-      question: 'What is a good cost per lead for a cleaning company?',
-      answer:
-        'It depends on the city and the service type. Commercial leads cost more but are worth far more over a contract. Residential leads are cheaper but need recurring clients to be profitable. I benchmark your market during the audit and set targets based on your job values.',
+      "question": "Should residential and commercial cleaning have separate campaigns?",
+      "answer": "Usually, yes. They target different customers and often need different ads and landing pages."
     },
     {
-      question: 'How much should I budget to start?',
-      answer:
-        'Enough to buy consistent clicks every day in your area. Cleaning clicks are usually less expensive than roofing or plumbing, so smaller budgets can work, but the budget still has to produce enough leads to optimize. I recommend a starting figure after reviewing your market.',
+      "question": "Can I target specific neighborhoods?",
+      "answer": "You can use Google Ads location targeting to focus on selected areas, depending on the available targeting options."
     },
     {
-      question: 'Do I need online booking for Google Ads to work?',
-      answer:
-        'Not required, but instant quotes or online booking usually raise conversion rates for residential cleaning. If you only take calls and forms, campaigns are built around those instead.',
-    },
-    {
-      question: 'How do you avoid people looking for cleaning jobs?',
-      answer:
-        'With a negative keyword list that blocks jobs, hiring, careers, salary and employment searches, reviewed weekly against your actual search terms.',
-    },
-    {
-      question: 'Should I advertise all my services?',
-      answer:
-        'Start with the services that are most profitable and that you have capacity for. Adding specialty services later as separate campaigns keeps the budget focused.',
-    },
-    {
-      question: 'How quickly will I see bookings?',
-      answer:
-        'Residential campaigns often produce bookings in the first week. Commercial inquiries take longer to turn into contracts. The first month is about cleaning up search terms and improving the quote flow.',
-    },
-    {
-      question: 'Can you track recurring clients from Google Ads?',
-      answer:
-        'With most booking platforms, yes. Booking confirmations are tracked as conversions, and recurring status can be imported as an offline conversion so Google Ads learns which searches bring long-term customers.',
-    },
+      "question": "Can you track cleaning bookings?",
+      "answer": "You can track calls and booking form submissions. Direct booking tracking depends on the booking system and website setup."
+    }
   ],
 
   finalCta: {
-    heading: 'Get a free Google Ads audit for your cleaning business',
-    text: 'I will review your campaigns, search terms, quote flow and tracking and show you where wasted clicks are hiding.',
+    "heading": "Let's Help More Customers Find Your Cleaning Business",
+    "text": "Let's build a campaign that reaches people looking for the cleaning services you provide."
   },
 
   relatedServices: ['google-ads-management', 'google-search-ads', 'google-ads-conversion-tracking', 'google-ads-audit'],
