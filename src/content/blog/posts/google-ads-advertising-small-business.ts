@@ -9,7 +9,7 @@ const post: StaticBlogPost = {
   tags: ['Google Ads Advertising', 'Small Business PPC', 'Local Lead Generation'],
   author: 'Sirajul Islam Sohag',
   publishedAt: '2026-11-19T15:48:12.000Z',
-  updatedAt: '2026-11-29T15:56:03.000Z',
+  updatedAt: '2026-12-07T15:54:11.000Z',
   thumbnailAlt: 'Google Ads advertising for small businesses - starter plan guide by Sirajul Islam Sohag',
   seo: {
     metaTitle: 'Google Ads Advertising for Small Businesses',
@@ -74,7 +74,7 @@ const post: StaticBlogPost = {
         '### Weeks 1 and 2: Launch and watch closely',
         'Check spend, budget pacing and disapproved ads every day. Confirm that test calls and test form submissions show up as conversions. Start a controlled bidding approach, such as Maximize Clicks with a maximum cost per click limit or Manual CPC, because a new account has no conversion history for smart bidding to learn from.',
         '### Weeks 3 to 6: Clean up the searches',
-        'Open the search terms report every week and add negative keywords for anything irrelevant. This is where small budgets are won or lost. Pause keywords that spend without leads and move budget toward the ones bringing calls and forms. Listen to a sample of calls so you know whether leads are real customers.',
+        'Open the search terms report every week and add negative keywords for anything irrelevant. This is where small budgets are won or lost. For match types and a starter list, see my guide to [negative keywords for Google Ads](/blog/negative-keywords-google-ads). Pause keywords that spend without leads and move budget toward the ones bringing calls and forms. Listen to a sample of calls so you know whether leads are real customers.',
         '### Weeks 7 to 12: Improve and decide',
         'Test new ad copy against the current ads, review results by location, device and hour, and compare cost per lead with what a customer is worth. When conversions are tracked reliably and arriving steadily, consider moving to Maximize Conversions or Target CPA. At the end of 90 days, decide: scale the campaign, add the next service, or fix the weak point (keywords, landing page or call handling) before spending more.',
       ],

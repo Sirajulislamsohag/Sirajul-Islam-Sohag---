@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-12-01T15:53:26.000Z',
-  updatedAt: '2026-12-05T15:47:48.000Z',
+  updatedAt: '2026-12-07T15:54:11.000Z',
   thumbnailAlt:
     'Google PPC campaign structure for a local service business: an account split into brand, emergency, planned service and city campaigns, each with themed ad groups and landing pages',
   seo: {
@@ -119,7 +119,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'This template shows a simple Google PPC campaign structure for an illustrative plumbing company. Copy it and swap in your own services, areas and hours.',
         '| Campaign | Ad groups | Locations | Schedule | Landing page |\n|---|---|---|---|---|\n| Brand | Business name, name plus reviews | Full service area | 24/7 if answered | Home page |\n| Emergency Plumbing | Burst pipe, leak repair, clogged drain, no hot water | Full service area, Presence | Hours someone answers | Emergency page with call button |\n| Water Heaters | Repair, replacement, tankless install | Full service area, Presence | Business hours | Water heater page |\n| Planned Plumbing | Repiping, fixture install, sewer line | Full service area, Presence | Business hours | One page per service |',
-        'Every campaign shares one negative keyword list. Add terms like jobs, salary, DIY, parts and free. The same structure works for HVAC, roofing or electrical work with different service names.',
+        'Every campaign shares one negative keyword list. Add terms like jobs, salary, DIY, parts and free. My guide to [negative keywords in Google Ads](/blog/negative-keywords-google-ads) explains which match type and level to use for each. The same structure works for HVAC, roofing or electrical work with different service names.',
         '### Real result from a restructured account',
         'In my [home services Google Ads case study](/portfolio/home-services-google-ads), the original campaigns were not organized around services or locations. I split them by core service and city, with separate brand campaigns per city. From October to December 2025, monthly phone calls grew from 67 to 282 and form leads from 54 to 117.',
         'Cost per conversion fell from $104 to $92.53 in the same period. Monthly spend also rose from $9.88K to $27.6K, so part of the growth came from more budget. The structure is what let that extra budget go to the services and cities that booked jobs.',
