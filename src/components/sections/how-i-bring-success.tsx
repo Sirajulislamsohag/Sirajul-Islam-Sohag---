@@ -1,6 +1,6 @@
 'use client';
 
-import { Search, Layers, TrendingUp, Rocket, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Search, Layers, TrendingUp, Rocket, ArrowRight } from 'lucide-react';
 import { TextReveal } from '@/components/animations/text-reveal';
 import { ScrollReveal } from '@/components/animations/scroll-reveal';
 import { TiltCard } from '@/components/animations/tilt-card';
@@ -119,19 +119,10 @@ export function HowIBringSuccess() {
                     </h3>
 
                     {/* Description */}
-                    <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-6">
+                    <p className="text-sm text-[var(--text-secondary)] leading-relaxed">
                       {stepItem.description}
                     </p>
 
-                    {/* Bullet Highlights */}
-                    <ul className="space-y-2.5 pt-4 border-t border-[var(--border)]">
-                      {stepItem.highlights.map((item) => (
-                        <li key={item} className="flex items-center gap-2.5 text-xs md:text-sm text-[var(--text)]">
-                          <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
                   </Card>
                 </TiltCard>
               </ScrollReveal>
