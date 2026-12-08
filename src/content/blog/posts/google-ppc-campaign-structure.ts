@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-12-01T15:53:26.000Z',
-  updatedAt: '2026-12-07T15:54:11.000Z',
+  updatedAt: '2026-12-08T15:49:30.000Z',
   thumbnailAlt:
     'Google PPC campaign structure for a local service business: an account split into brand, emergency, planned service and city campaigns, each with themed ad groups and landing pages',
   seo: {
@@ -117,7 +117,7 @@ const post: StaticBlogPost = {
     {
       title: 'Template: Google PPC Campaign Structure for a Plumber',
       paragraphs: [
-        'This template shows a simple Google PPC campaign structure for an illustrative plumbing company. Copy it and swap in your own services, areas and hours.',
+        'This template shows a simple Google PPC campaign structure for an illustrative plumbing company. Copy it and swap in your own services, areas and hours. For the full plumbing plan, see my guide to [Google lead generation for plumbers](/blog/google-lead-generation-plumbers).',
         '| Campaign | Ad groups | Locations | Schedule | Landing page |\n|---|---|---|---|---|\n| Brand | Business name, name plus reviews | Full service area | 24/7 if answered | Home page |\n| Emergency Plumbing | Burst pipe, leak repair, clogged drain, no hot water | Full service area, Presence | Hours someone answers | Emergency page with call button |\n| Water Heaters | Repair, replacement, tankless install | Full service area, Presence | Business hours | Water heater page |\n| Planned Plumbing | Repiping, fixture install, sewer line | Full service area, Presence | Business hours | One page per service |',
         'Every campaign shares one negative keyword list. Add terms like jobs, salary, DIY, parts and free. My guide to [negative keywords in Google Ads](/blog/negative-keywords-google-ads) explains which match type and level to use for each. The same structure works for HVAC, roofing or electrical work with different service names.',
         '### Real result from a restructured account',
