@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 12,
   publishedAt: '2026-12-07T15:53:52.000Z',
+  updatedAt: '2026-12-08T15:49:30.000Z',
   thumbnailAlt:
     'Negative keyword starter list for a home service Google Ads account, grouped into jobs, DIY, supplies and free themes with match types and levels',
   seo: {
@@ -47,7 +48,7 @@ const post: StaticBlogPost = {
       title: 'What Are Negative Keywords in Google Ads?',
       paragraphs: [
         'A negative keyword is a word or phrase that tells Google not to show your ad when a search contains it. Regular keywords decide where your ads can appear, and negatives decide where they must not.',
-        'Picture a plumbing company bidding on "plumber near me". Without negatives, that keyword can also match "plumber jobs near me" or "plumber salary". Every click from a job seeker costs the same as a click from a homeowner with a burst pipe.',
+        'Picture a plumbing company bidding on "plumber near me". Without negatives, that keyword can also match "plumber jobs near me" or "plumber salary". Every click from a job seeker costs the same as a click from a homeowner with a burst pipe. My guide to [Google lead generation for plumbers](/blog/google-lead-generation-plumbers) pairs these negatives with a call qualifying script.',
         'Adding "jobs" and "salary" as negatives closes that gap. Your ads keep showing to homeowners, and the job seekers see someone else\'s ad. That is the whole idea: spend less on the wrong people so more budget reaches the right ones.',
       ],
     },
