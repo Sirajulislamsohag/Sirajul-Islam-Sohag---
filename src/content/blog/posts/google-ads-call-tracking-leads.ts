@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-04T15:48:51.000Z',
+  updatedAt: '2026-12-09T15:49:56.000Z',
   thumbnailAlt:
     'Google Ads call tracking flow: an ad shows a Google forwarding number, the call is measured for length and quality, and only qualified calls count as lead conversions',
   seo: {
@@ -114,7 +115,7 @@ const post: StaticBlogPost = {
         'Many small service businesses do not need a third-party call tracking tool at the start. Google forwarding numbers are free and cover calls from ads and website calls.',
         '| Factor | Google Ads call tracking | Third-party call tracking tool |\n|---|---|---|\n| Cost | No extra cost | Monthly subscription |\n| Sources tracked | Google Ads only | Google Ads, SEO, Facebook, print and more |\n| Call outcomes | AI-qualified calls or call length | Tags, scoring and CRM sync |\n| Countries | Forwarding numbers in about 30 countries | Depends on the provider |\n| Best for | One main ad channel | Several channels and a sales team |',
         'A paid tool makes sense when you run ads on several channels or need every call tied to a sale. If you add one, import its qualified calls into Google Ads. Do not let it count the same calls as Google does.',
-        'Calls are one part of the picture. For where they fit in a full review, see how a consultant handles [conversion tracking in a Google Ads audit](/blog/google-ads-consultant-audit).',
+        'Calls are one part of the picture. For where they fit in a full review, see how a consultant handles [conversion tracking in a Google Ads audit](/blog/google-ads-consultant-audit). To test calls and forms together, use these [Google Ads conversion tracking checks for GA4 and GTM](/blog/ga4-gtm-google-ads-tracking).',
       ],
     },
     {
