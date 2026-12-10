@@ -9,7 +9,7 @@ const post: StaticBlogPost = {
   tags: ['Google Ads Advertising', 'Small Business PPC', 'Local Lead Generation'],
   author: 'Sirajul Islam Sohag',
   publishedAt: '2026-11-19T15:48:12.000Z',
-  updatedAt: '2026-12-07T15:54:11.000Z',
+  updatedAt: '2026-12-10T15:55:00.000Z',
   thumbnailAlt: 'Google Ads advertising for small businesses - starter plan guide by Sirajul Islam Sohag',
   seo: {
     metaTitle: 'Google Ads Advertising for Small Businesses',
@@ -91,7 +91,7 @@ const post: StaticBlogPost = {
       title: 'Common Small Business Google Ads Mistakes',
       paragraphs: [
         '- **Running every service at once:** a small budget split five ways rarely gets enough clicks per service to learn anything\n- **Using broad match with no negatives:** your ads appear for searches that have little to do with your business\n- **Sending ads to the homepage:** a visitor searching for one service has to hunt for it\n- **Judging by clicks:** cheap clicks that never call are not a win\n- **Changing everything every few days:** constant changes reset learning and make results impossible to read\n- **Never reviewing search terms:** the single habit that separates efficient small accounts from wasteful ones',
-        'For more local-specific guidance, such as service-area targeting, call tracking and Google Business Profile, see my page on [Google Ads for local businesses](/google-ads-for-local-businesses).',
+        'For more local-specific guidance, such as service-area targeting, call tracking and Google Business Profile, see my page on [Google Ads for local businesses](/google-ads-for-local-businesses). If you run a trade, my list of [Google Ads mistakes home service businesses make](/blog/google-ads-mistakes-home-services) shows where to spot each one.',
       ],
     },
     {
