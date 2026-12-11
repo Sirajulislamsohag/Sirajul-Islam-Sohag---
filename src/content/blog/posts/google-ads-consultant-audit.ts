@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-03T15:49:05.000Z',
-  updatedAt: '2026-12-10T15:55:00.000Z',
+  updatedAt: '2026-12-11T15:50:44.000Z',
   thumbnailAlt:
     'Google Ads audit process: a consultant checks conversion tracking, search terms, settings, structure, bidding, ads and landing pages in order, then ranks fixes in a priority table',
   seo: {
@@ -112,7 +112,7 @@ const post: StaticBlogPost = {
         'Audit findings should be ranked by impact and effort, so the cheapest big wins come first. A list of 40 issues with no order is hard to act on.',
         'Use this template. Score impact from 1 to 5 and ease from 1 to 5, then multiply them. The scores below are illustrative.',
         '| Finding (illustrative) | Impact (1-5) | Ease (1-5) | Priority (out of 25) |\n|---|---|---|---|\n| Calls counted twice | 5 | 5 | 25 |\n| Jobs and DIY search terms spending budget | 4 | 5 | 20 |\n| Location set to Presence or interest | 4 | 5 | 20 |\n| Target CPA below real cost per lead | 4 | 4 | 16 |\n| Repair and replacement in one ad group | 3 | 2 | 6 |\n| Slow mobile landing page | 3 | 2 | 6 |',
-        'Fix the top rows this week and plan the bottom rows. Copy the table and fill it in with your own findings. For the 10 problems I find most often, see these [common Google Ads mistakes in home services](/blog/google-ads-mistakes-home-services).',
+        'Fix the top rows this week and plan the bottom rows. Copy the table and fill it in with your own findings.',
       ],
     },
     {
@@ -127,7 +127,7 @@ const post: StaticBlogPost = {
     {
       title: 'Should You Run a PPC Audit Yourself?',
       paragraphs: [
-        'You can run a basic PPC audit yourself if you know where to look. A consultant adds speed, pattern spotting and an outside view of decisions your team made.',
+        'You can run a basic PPC audit yourself if you know where to look. A consultant adds speed, pattern spotting and an outside view of decisions your team made. To start, try the 15-minute self-check in my guide to [Google Ads mistakes home service businesses make](/blog/google-ads-mistakes-home-services).',
         '| Factor | DIY audit | Consultant audit |\n|---|---|---|\n| Cost | Your time | A fee, sometimes credited to management |\n| Tracking check | Often skipped | Tested tag by tag |\n| Bias | Hard to judge your own setup | Outside view |\n| Output | Notes and quick fixes | Ranked report and roadmap |',
         'A sensible rhythm is a quick monthly check of search terms and tracking. Get a full audit when you take over an account, before a big budget increase, or after a sudden drop. For warning signs, see [signs you need a Google Ads expert](/blog/google-ads-expert-signs).',
       ],

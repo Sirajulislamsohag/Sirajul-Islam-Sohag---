@@ -9,7 +9,7 @@ const post: StaticBlogPost = {
   tags: ['Google Ads Advertising', 'Small Business PPC', 'Local Lead Generation'],
   author: 'Sirajul Islam Sohag',
   publishedAt: '2026-11-19T15:48:12.000Z',
-  updatedAt: '2026-12-10T15:55:00.000Z',
+  updatedAt: '2026-12-11T15:53:07.000Z',
   thumbnailAlt: 'Google Ads advertising for small businesses - starter plan guide by Sirajul Islam Sohag',
   seo: {
     metaTitle: 'Google Ads Advertising for Small Businesses',
