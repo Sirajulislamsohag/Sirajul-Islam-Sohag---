@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-03T15:49:05.000Z',
-  updatedAt: '2026-12-09T15:49:56.000Z',
+  updatedAt: '2026-12-11T15:50:44.000Z',
   thumbnailAlt:
     'Google Ads audit process: a consultant checks conversion tracking, search terms, settings, structure, bidding, ads and landing pages in order, then ranks fixes in a priority table',
   seo: {
@@ -127,7 +127,7 @@ const post: StaticBlogPost = {
     {
       title: 'Should You Run a PPC Audit Yourself?',
       paragraphs: [
-        'You can run a basic PPC audit yourself if you know where to look. A consultant adds speed, pattern spotting and an outside view of decisions your team made.',
+        'You can run a basic PPC audit yourself if you know where to look. A consultant adds speed, pattern spotting and an outside view of decisions your team made. To start, try the 15-minute self-check in my guide to [Google Ads mistakes home service businesses make](/blog/google-ads-mistakes-home-services).',
         '| Factor | DIY audit | Consultant audit |\n|---|---|---|\n| Cost | Your time | A fee, sometimes credited to management |\n| Tracking check | Often skipped | Tested tag by tag |\n| Bias | Hard to judge your own setup | Outside view |\n| Output | Notes and quick fixes | Ranked report and roadmap |',
         'A sensible rhythm is a quick monthly check of search terms and tracking. Get a full audit when you take over an account, before a big budget increase, or after a sudden drop. For warning signs, see [signs you need a Google Ads expert](/blog/google-ads-expert-signs).',
       ],
