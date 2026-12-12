@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-04T15:48:51.000Z',
-  updatedAt: '2026-12-09T15:49:56.000Z',
+  updatedAt: '2026-12-12T15:58:00.000Z',
   thumbnailAlt:
     'Google Ads call tracking flow: an ad shows a Google forwarding number, the call is measured for length and quality, and only qualified calls count as lead conversions',
   seo: {
@@ -98,7 +98,7 @@ const post: StaticBlogPost = {
         '| Campaign | Spend | Calls counted | Qualified calls | Cost per call | Cost per qualified call |\n|---|---|---|---|---|---|\n| Campaign A | $1,500 | 70 | 28 | $21.43 | $53.57 |\n| Campaign B | $1,500 | 50 | 40 | $30.00 | $37.50 |',
         'Campaign A looks cheaper per call. Once job seekers, existing customers and spam are removed, Campaign B wins by about $16 per qualified call. Without quality data, you would move budget the wrong way.',
         '### What this looked like in a real account',
-        'In my [mobile tire service case study](/portfolio/tire-service-google-ads), calls from ads and calls from the website were primary conversions. Click-to-call taps were secondary. The account produced 630 phone calls and 373 qualified call leads in 30 days, so about 59% of calls were real leads.',
+        'In my [mobile tire service case study](/portfolio/tire-service-google-ads), calls from ads and calls from the website were primary conversions. Click-to-call taps were secondary. The account produced 630 phone calls and 373 qualified call leads in 30 days, so about 59% of calls were real leads. To grade form leads the same way, see how to [improve Google Ads lead quality with a lead scorecard](/blog/improve-google-ads-lead-quality).',
       ],
     },
     {

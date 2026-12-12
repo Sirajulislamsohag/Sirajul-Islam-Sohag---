@@ -30,6 +30,7 @@ import negativeKeywordsGoogleAds from './negative-keywords-google-ads';
 import googleLeadGenerationPlumbers from './google-lead-generation-plumbers';
 import ga4GtmGoogleAdsTracking from './ga4-gtm-google-ads-tracking';
 import googleAdsMistakesHomeServices from './google-ads-mistakes-home-services';
+import improveGoogleAdsLeadQuality from './improve-google-ads-lead-quality';
 // Each new post: create ./<slug>.ts exporting a StaticBlogPost as default, then add it below.
 
 export const POSTS: StaticBlogPost[] = [
@@ -64,4 +65,5 @@ export const POSTS: StaticBlogPost[] = [
   googleLeadGenerationPlumbers,
   ga4GtmGoogleAdsTracking,
   googleAdsMistakesHomeServices,
+  improveGoogleAdsLeadQuality,
 ];

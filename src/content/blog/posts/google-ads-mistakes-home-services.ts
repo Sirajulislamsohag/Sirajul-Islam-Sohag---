@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 12,
   publishedAt: '2026-12-11T15:49:17.000Z',
+  updatedAt: '2026-12-12T15:58:00.000Z',
   thumbnailAlt:
     'Google Ads mistakes home service businesses make: a warning list of fake leads, wrong searches and a service area map set too wide, next to a phone with missed calls',
   seo: {
@@ -57,7 +58,7 @@ const post: StaticBlogPost = {
         'Of all Google Ads mistakes, bad tracking, wrong searches and a wide service area waste the most money. They affect every click, every day, so small leaks add up fast.',
         '### 1. Counting soft actions as leads',
         'A soft action is a step that is not a lead, such as a page view or a tap on a phone number. When soft actions count as primary conversions, Smart Bidding learns to buy more of them. The account looks healthy while real calls stay flat.',
-        'Open the conversions summary under Goals in Google Ads. Only real phone calls and submitted forms should be primary. Keep taps and page views as secondary, so they still report but do not steer bidding.',
+        'Open the conversions summary under Goals in Google Ads. Only real phone calls and submitted forms should be primary. Keep taps and page views as secondary, so they still report but do not steer bidding. Then grade the leads you get with this [7-step plan to improve Google Ads lead quality](/blog/improve-google-ads-lead-quality).',
         '### 2. Paying for the wrong searches',
         'Home service keywords attract many searches that never become jobs. Think "plumber salary", "how to fix a leaking faucet" or "roof shingles for sale". Broad match makes this worse, because it can match searches you never typed.',
         'Open the search terms report and sort by cost. Add the irrelevant words as negative keywords, then repeat every week. My guide to [negative keywords in Google Ads](/blog/negative-keywords-google-ads) includes a starter list for home service accounts.',
