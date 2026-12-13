@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 12,
   publishedAt: '2026-12-11T15:49:17.000Z',
-  updatedAt: '2026-12-12T15:58:00.000Z',
+  updatedAt: '2026-12-13T15:58:00.000Z',
   thumbnailAlt:
     'Google Ads mistakes home service businesses make: a warning list of fake leads, wrong searches and a service area map set too wide, next to a phone with missed calls',
   seo: {
@@ -76,7 +76,7 @@ const post: StaticBlogPost = {
         'Split campaigns by service and by urgency. Emergency drain cleaning and a planned water heater install need different ads, bids and hours. Keep it simple, though: one campaign per core service is usually enough for a small budget.',
         '### 5. Sending every ad to the homepage',
         'A homepage tries to speak to everyone, so it rarely convinces anyone. Someone searching for AC repair wants to see AC repair, a phone number and proof you serve their town.',
-        'Send each service campaign to a page about that service. Put a click-to-call button at the top on mobile. Keep the form short, with only the fields you need to call back.',
+        'Send each service campaign to a page about that service. Put a click-to-call button at the top on mobile. Keep the form short, with only the fields you need to call back. My [PPC landing page checklist](/blog/google-ppc-landing-page-checklist) gives you 15 checks to score each page.',
         '### 6. Running ads when nobody answers',
         'A missed call from a paid click is the most expensive lead you will ever lose. Someone with a burst pipe rarely waits for a callback, because the next ad is one tap away.',
         'If you use Google forwarding numbers, the call details report shows answered and missed calls. Compare missed calls with your ad schedule. Then either limit ads to staffed hours or send after-hours calls to someone who can book the job.',

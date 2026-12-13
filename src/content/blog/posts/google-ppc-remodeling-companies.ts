@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-12-05T15:47:48.000Z',
+  updatedAt: '2026-12-13T15:58:00.000Z',
   thumbnailAlt:
     'Google PPC for remodeling companies: separate Search campaigns for kitchen, bathroom and basement projects, each tracked from ad click to signed contract',
   seo: {
@@ -106,7 +107,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'A remodeling landing page should match the project in the ad and help a careful buyer feel safe asking for a quote. Sending kitchen clicks to your homepage wastes the work you put into keywords.',
         '- One page per project type, such as kitchens, baths or basements\n- Photos of your own finished projects, not stock images\n- A typical price range or starting price, so planners can self-qualify\n- Your process in 3 to 5 steps, from consultation to final walkthrough\n- License, insurance, warranty and review highlights\n- A short form asking project type, timeline, budget range and zip code\n- Financing details, only if you actually offer financing',
-        'The budget range question is the simplest filter for low quality leads. It feels like friction, but serious buyers expect it. People with a $2,000 budget for a full kitchen usually drop out, and that saves your sales team hours.',
+        'The budget range question is the simplest filter for low quality leads. It feels like friction, but serious buyers expect it. People with a $2,000 budget for a full kitchen usually drop out, and that saves your sales team hours. To review the rest of the page, use my [PPC landing page checklist for Google Ads leads](/blog/google-ppc-landing-page-checklist).',
       ],
     },
     {
