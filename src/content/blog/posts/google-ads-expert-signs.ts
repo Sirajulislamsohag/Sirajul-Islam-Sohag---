@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-26T15:53:18.000Z',
-  updatedAt: '2026-12-06T15:48:58.000Z',
+  updatedAt: '2026-12-14T15:49:51.000Z',
   thumbnailAlt:
     'Google Ads expert or more budget decision chart comparing lost impression share due to budget and due to rank for a local service business',
   seo: {
@@ -121,7 +121,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'A Google Ads expert is worth it when the money they save or the leads they add are larger than their fee. For most local service accounts, that comes down to cutting waste and improving lead quality.',
         'Do a simple test. Divide the monthly fee by your profit per booked job. If one or two extra jobs a month cover the fee, the math is usually easy to prove. This breakdown of [Google Ads consultant cost](/blog/google-ads-consultant-cost) shows the common fee models side by side.',
-        'If you decide to hire, test skill before you sign a long contract. These [questions for hiring a Google Ads expert](/blog/how-to-hire-a-google-ads-expert) help you tell real skill from a sales pitch.',
+        'If you decide to hire, test skill before you sign a long contract. These [questions for hiring a Google Ads expert](/blog/how-to-hire-a-google-ads-expert) help you tell real skill from a sales pitch. If you still run the account yourself, this guide on [when to hand Google Ads to an expert instead of DIY](/blog/google-ads-expert-diy) shows how to switch without losing control.',
       ],
     },
     {
