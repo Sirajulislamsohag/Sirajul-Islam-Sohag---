@@ -33,6 +33,7 @@ import googleAdsMistakesHomeServices from './google-ads-mistakes-home-services';
 import improveGoogleAdsLeadQuality from './improve-google-ads-lead-quality';
 import googlePpcLandingPageChecklist from './google-ppc-landing-page-checklist';
 import googleAdsExpertDiy from './google-ads-expert-diy';
+import googleAdsConsultantValue from './google-ads-consultant-value';
 // Each new post: create ./<slug>.ts exporting a StaticBlogPost as default, then add it below.
 
 export const POSTS: StaticBlogPost[] = [
@@ -70,4 +71,5 @@ export const POSTS: StaticBlogPost[] = [
   improveGoogleAdsLeadQuality,
   googlePpcLandingPageChecklist,
   googleAdsExpertDiy,
+  googleAdsConsultantValue,
 ];
