@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-14T15:48:48.000Z',
+  updatedAt: '2026-12-15T15:50:15.000Z',
   thumbnailAlt:
     'A business owner at a desk weighing two paths: a laptop showing a Google Ads dashboard marked DIY, and a handshake icon marked Google Ads expert',
   seo: {
@@ -90,7 +91,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'Yes, you can split the work, and many owners do. You keep the parts that need business knowledge, and an expert handles the technical routine.',
         '| Keep doing yourself | Hand to an expert |\n|---|---|\n| Approve the monthly budget | Search term reviews and negative keywords |\n| Share which leads booked and which did not | Conversion tracking setup and checks |\n| Tell them about new offers, services and seasons | Bidding, budgets by campaign and ad testing |\n| Answer and log calls quickly | Monthly report with cost per lead |',
-        'A one-time audit is another middle step. An expert reviews the account and hands you a fixed list of problems. You can then fix them yourself or decide to hand the work over.',
+        'A one-time audit is another middle step. An expert reviews the account and hands you a fixed list of problems. You can then fix them yourself or decide to hand the work over. If you do hire help, this [ROI test for a Google Ads consultant](/blog/google-ads-consultant-value) shows whether the fee pays off.',
       ],
     },
     {
