@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-14T13:00:00.000Z',
-  updatedAt: '2026-11-22T15:47:40.000Z',
+  updatedAt: '2026-12-25T15:50:17.000Z',
   thumbnailAlt: 'Google Ads consultant vs agency comparison for business owners',
   seo: {
     metaTitle: 'Google Ads Consultant vs Agency: Which to Hire?',
@@ -143,7 +143,8 @@ const post: StaticBlogPost = {
         '- Refusal to provide your business with appropriate account access.',
         '- A long contract with unclear deliverables, cancellation terms or ownership of assets.',
         '- The same campaign template offered to every business without learning about services and locations.',
-        'No provider can control every factor that affects campaign results. Demand clear work, honest reporting and a realistic plan instead of promises that sound too good to be true.'
+        'No provider can control every factor that affects campaign results. Demand clear work, honest reporting and a realistic plan instead of promises that sound too good to be true.',
+        'Already working with an agency? This guide to [checking your Google Ads agency each month](/blog/google-ads-agency-oversight) shows how to verify its work, billing and access yourself.'
       ],
     },
     {

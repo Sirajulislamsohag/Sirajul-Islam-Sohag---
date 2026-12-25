@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 9,
   publishedAt: '2026-11-17T15:47:05.000Z',
-  updatedAt: '2026-12-06T15:48:58.000Z',
+  updatedAt: '2026-12-25T15:50:17.000Z',
   thumbnailAlt: 'Monthly Google Ads manager calendar with weekly optimization tasks and a lead report',
   seo: {
     metaTitle: 'What Does a Google Ads Manager Do Every Month?',
@@ -118,7 +118,7 @@ const post: StaticBlogPost = {
         '- **Change history:** Google Ads keeps a record of edits to campaigns, keywords, budgets and ads. Google\'s guide to [change history](https://support.google.com/google-ads/answer/19888) explains how to view who changed what and when.\n- **Negative keyword lists:** these should grow over time as new irrelevant searches are found.\n- **Search terms:** if you see obvious junk searches in the report month after month, they are not being reviewed.\n- **Report vs reality:** compare the lead count in the report with the calls and forms your team actually received.',
         '### Red flags',
         '- No changes in the account for several weeks\n- Reports that only show clicks, impressions and click-through rate\n- Conversion numbers that are much higher than the leads your team received\n- You cannot get admin access to your own account\n- Every month the answer to rising costs is "increase the budget"',
-        'For a deeper look at the role itself, see [what a Google Ads specialist does](/blog/what-does-a-google-ads-specialist-do), which covers the core skills behind this monthly work.',
+        'For a full 30-minute routine with a billing check and a scorecard, see my guide to [Google Ads agency oversight](/blog/google-ads-agency-oversight). For a deeper look at the role itself, see [what a Google Ads specialist does](/blog/what-does-a-google-ads-specialist-do), which covers the core skills behind this monthly work.',
       ],
     },
     {
