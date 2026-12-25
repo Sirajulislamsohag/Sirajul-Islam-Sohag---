@@ -3,7 +3,9 @@
 Daily publishing reads this file. Publish the FIRST row below whose slug does not yet exist in
 `src/content/blog/posts/`. Edit, reorder or add rows any time.
 
-## 30-day plan (Nov - Dec 2026)
+## Content plan (rows 1-31: Nov - Dec 2026, rows 32-61: Dec 2026 - Jan 2027)
+
+Rows 32-61 were approved by Siraj on Dec 25, 2026, from the Dec 23 Search Console audit. Each post targets a long-tail search that no service or industry page targets and links to its "Must link to" page. Never target the exact head terms those pages own (for example "google ads specialist" or "google ads for roofing"); write a supporting angle and link to the page instead.
 
 Row 14 (house cleaning) was added on Nov 26 from Search Console data: Google already shows the site for 15+ house cleaning Google Ads queries. Its angle is a practical how-to guide, so it must not repeat the /google-ads-for-cleaning-businesses service page; link to that page instead.
 
@@ -43,6 +45,36 @@ Category values must be exactly one of these three pillar names.
 | 29 | PPC Landing Page Checklist for Google Ads Leads | google-ppc-landing-page-checklist | ppc landing page | Info | Google PPC Campaign Management | /services/google-ads-management |
 | 30 | Google Ads Expert vs DIY: When to Hand It Over | google-ads-expert-diy | google ads expert | Commercial | Google Ads Expertise | / |
 | 31 | Google Ads Consultant: Is Hiring One Worth It? | google-ads-consultant-value | google ads consultant | Commercial | Google Ads Expertise | /, /portfolio |
+| 32 | Google Ads Agency Oversight: How to Check Your Agency | google-ads-agency-oversight | google ads agency oversight | Commercial | Google Ads Expertise | /google-ads-specialist, /services/google-ads-audit |
+| 33 | Roofing Google Ads Cost: Budget and Cost per Lead | roofing-google-ads-cost | roofing google ads cost | Commercial | Google Lead Generation | /google-ads-for-roofing |
+| 34 | Commercial Roofing Google Ads: Keywords and Setup | commercial-roofing-google-ads | commercial roofing google ads | Info | Google Lead Generation | /google-ads-for-roofing |
+| 35 | House Cleaning Keywords: What to Target and Block | house-cleaning-keywords | house cleaning keywords | Info | Google Lead Generation | /google-ads-for-cleaning-businesses |
+| 36 | Contractor Google Ads Budget: How Much to Spend | contractor-google-ads-budget | contractor google ads budget | Commercial | Google Lead Generation | /google-ads-for-contractors |
+| 37 | Lawyer Google Ads Cost per Lead by Practice Area | lawyer-google-ads-cost | google ads cost per lead lawyers | Commercial | Google Lead Generation | /google-ads-for-law-firms |
+| 38 | HVAC Google Ads Keywords for Heating and Cooling | hvac-google-ads-keywords | hvac google ads keywords | Info | Google Lead Generation | /google-ads-for-hvac |
+| 39 | Electrician Google Ads Keywords and Negatives | electrician-google-ads-keywords | electrician google ads keywords | Info | Google Lead Generation | /google-ads-for-electricians |
+| 40 | Freelance Google Ads Specialist vs Agency | freelance-google-ads-specialist | freelance google ads specialist | Commercial | Google Ads Expertise | /google-ads-specialist |
+| 41 | Looker Studio Google Ads Dashboard: What to Track | looker-studio-google-ads-dashboard | looker studio google ads dashboard | Info | Google PPC Campaign Management | /services/looker-studio-dashboard |
+| 42 | Performance Max Lead Generation: Setup and Mistakes | performance-max-lead-generation | performance max lead generation | Info | Google PPC Campaign Management | /services/performance-max-management |
+| 43 | Dental Google Ads: Get More New Patient Calls | dental-google-ads | dental google ads | Info | Google Lead Generation | /google-ads-for-dentists |
+| 44 | Personal Injury PPC: Keywords, Costs and Intake | personal-injury-ppc | personal injury ppc | Info | Google Lead Generation | /google-ads-for-law-firms |
+| 45 | Plumbing Google Ads Keywords for Emergency Calls | plumbing-google-ads-keywords | plumbing google ads keywords | Info | Google Lead Generation | /google-ads-for-plumbers |
+| 46 | Local Services Ads vs Google Ads for Home Services | local-services-ads-vs-google-ads | local services ads vs google ads | Info | Google Lead Generation | /google-ads-for-home-services |
+| 47 | Construction Company Google Ads for Commercial Projects | construction-company-google-ads | google ads for construction companies | Info | Google Lead Generation | /google-ads-for-contractors |
+| 48 | Questions to Ask a Google Ads Specialist Before Hiring | google-ads-specialist-questions | questions to ask a google ads specialist | Commercial | Google Ads Expertise | /google-ads-specialist |
+| 49 | GA4 Key Events for Lead Generation Websites | ga4-key-events-lead-generation | ga4 key events lead generation | Info | Google PPC Campaign Management | /services/ga4-consultant |
+| 50 | GTM Form Tracking for Google Ads Conversions | gtm-form-tracking-google-ads | gtm form tracking | Info | Google PPC Campaign Management | /services/google-tag-manager |
+| 51 | Enhanced Conversions for Leads: Setup Guide | enhanced-conversions-for-leads | enhanced conversions for leads | Info | Google PPC Campaign Management | /services/google-ads-conversion-tracking |
+| 52 | Auto Repair Google Ads: Keywords for Calls and Bookings | auto-repair-google-ads | auto repair google ads | Info | Google Lead Generation | /google-ads-for-auto-services |
+| 53 | Google Shopping Feed Optimization: Titles and Errors | google-shopping-feed-optimization | google shopping feed optimization | Info | Google PPC Campaign Management | /services/google-shopping-management |
+| 54 | Good ROAS for Google Ads: Ecommerce Targets | good-roas-google-ads | good roas google ads | Info | Google PPC Campaign Management | /google-ads-for-ecommerce |
+| 55 | Google Ads Search Terms Report: How to Read It | google-ads-search-terms-report | google ads search terms report | Info | Google PPC Campaign Management | /services/google-ads-management |
+| 56 | Google Ads Quality Score for Local Service Businesses | google-ads-quality-score-local | google ads quality score | Info | Google PPC Campaign Management | /services/google-search-ads |
+| 57 | Storm Damage Roofing Ads: When and How to Run Them | storm-damage-roofing-ads | storm damage roofing ads | Info | Google Lead Generation | /google-ads-for-roofing |
+| 58 | Commercial Cleaning Google Ads: Win Office Contracts | commercial-cleaning-google-ads | commercial cleaning google ads | Info | Google Lead Generation | /google-ads-for-cleaning-businesses |
+| 59 | Offline Conversion Import: Track Booked Jobs | offline-conversion-import-google-ads | google ads offline conversion import | Info | Google PPC Campaign Management | /services/google-ads-conversion-tracking |
+| 60 | New Google Ads Manager: The First 30 Days | new-google-ads-manager-first-30-days | new google ads manager | Commercial | Google Ads Expertise | /services/google-ads-management, /google-ads-specialist |
+| 61 | Google Ads vs SEO for Local Service Businesses | google-ads-vs-seo-local-business | google ads vs seo | Commercial | Google Ads Expertise | /services, /google-ads-specialist |
 
 ## Writing rules
 
