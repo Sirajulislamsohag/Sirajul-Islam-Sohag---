@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-23T15:55:18.000Z',
-  updatedAt: '2026-12-04T18:45:00.000Z',
+  updatedAt: '2026-12-26T16:00:59.000Z',
   thumbnailAlt:
     'Google lead generation for roofers: Search ads, Local Services Ads and Google Business Profile leading to signed roofing jobs',
   seo: {
@@ -95,7 +95,7 @@ const post: StaticBlogPost = {
         'Start with clean tracking. Google Ads can count [calls from your website as conversions](https://support.google.com/google-ads/answer/6095883?hl=en) when they last longer than a minimum length you set. Track form submissions separately. Then record the lead source in your CRM or job sheet for every inspection and every signed job. My [Google Ads conversion tracking service](/services/google-ads-conversion-tracking) covers this setup.',
         'Here is an **illustrative worksheet** for one month. Copy it and replace the numbers with your own.',
         '| Step | Illustrative number | How to calculate |\n|---|---|---|\n| Google ad spend | $3,000 | From Google Ads |\n| Leads (calls and forms) | 60 | Tracked conversions |\n| Cost per lead | $50 | $3,000 ÷ 60 |\n| Inspections booked | 30 | From your CRM or job sheet |\n| Cost per inspection | $100 | $3,000 ÷ 30 |\n| Roofs signed | 9 | Contracts from Google leads |\n| Cost per signed roof | $333 | $3,000 ÷ 9 |',
-        'Now compare channels on the bottom line. A channel with a $40 lead and few signed roofs can cost more than one with a $70 lead and a strong close rate. Review this sheet every month before moving budget.',
+        'Now compare channels on the bottom line. A channel with a $40 lead and few signed roofs can cost more than one with a $70 lead and a strong close rate. Review this sheet every month before moving budget. To set the spend line itself, see my guide to [roofing Google Ads cost and budget planning](/blog/roofing-google-ads-cost).',
       ],
     },
     {
