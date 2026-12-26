@@ -35,6 +35,7 @@ import googlePpcLandingPageChecklist from './google-ppc-landing-page-checklist';
 import googleAdsExpertDiy from './google-ads-expert-diy';
 import googleAdsConsultantValue from './google-ads-consultant-value';
 import googleAdsAgencyOversight from './google-ads-agency-oversight';
+import roofingGoogleAdsCost from './roofing-google-ads-cost';
 // Each new post: create ./<slug>.ts exporting a StaticBlogPost as default, then add it below.
 
 export const POSTS: StaticBlogPost[] = [
@@ -74,4 +75,5 @@ export const POSTS: StaticBlogPost[] = [
   googleAdsExpertDiy,
   googleAdsConsultantValue,
   googleAdsAgencyOversight,
+  roofingGoogleAdsCost,
 ];

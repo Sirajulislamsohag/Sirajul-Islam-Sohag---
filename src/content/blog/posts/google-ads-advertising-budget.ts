@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-29T15:56:03.000Z',
-  updatedAt: '2026-12-04T18:45:00.000Z',
+  updatedAt: '2026-12-26T16:00:59.000Z',
   thumbnailAlt:
     'Google Ads advertising budget worksheet working backward from booked jobs to leads, cost per lead, monthly budget and an average daily budget divided by 30.4',
   seo: {
@@ -101,7 +101,7 @@ const post: StaticBlogPost = {
         '- The campaign shows a "Limited by budget" status for most of the month\n- The Search lost IS (budget) column shows you miss searches because money runs out\n- Cost per lead is at or below your maximum\n- Leads are turning into booked jobs, not just calls\n- Your team answers calls and forms quickly, even in busy weeks',
         'When you raise it, move in modest steps, such as 10% to 20%, and give each change a couple of weeks. Big jumps make it hard to see which change helped.',
         '### Real example: cutting spend lowered cost per lead',
-        'In one [roofing Google Ads case study](/portfolio/roofing-google-ads), monthly ad spend fell from a $3.57K average to $2.85K. Over the same period, cost per conversion dropped from $54.76 to $38.99, and monthly form leads rose from a 42 average to 54. The fix was cutting waste, not adding budget.',
+        'In one [roofing Google Ads case study](/portfolio/roofing-google-ads), monthly ad spend fell from a $3.57K average to $2.85K. Over the same period, cost per conversion dropped from $54.76 to $38.99, and monthly form leads rose from a 42 average to 54. The fix was cutting waste, not adding budget. For roofing click and lead prices, read my breakdown of [roofing Google Ads cost per click and per lead](/blog/roofing-google-ads-cost).',
         '### Real example: scaling after the structure was fixed',
         'In the home services account, monthly ad spend grew from $9.88K to $27.6K. Phone calls rose from 67 to 282 a month, and cost per conversion fell from $104 to $92.53. Part of that growth came from the larger budget, but it worked because the campaigns were rebuilt first.',
       ],
