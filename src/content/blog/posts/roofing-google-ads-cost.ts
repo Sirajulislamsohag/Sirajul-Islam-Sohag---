@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-12-26T15:59:25.000Z',
+  updatedAt: '2026-12-27T15:53:29.000Z',
   thumbnailAlt:
     'A roofing contractor planning a Google Ads budget on a laptop, with cost per click, cost per lead and cost per signed roof figures in a simple table',
   seo: {
@@ -94,7 +95,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'Replacement and storm searches usually cost the most per click, because every roofer wants those jobs. Repair searches can be cheaper per lead, but each job is worth less.',
         '| Roofing service | Competition for clicks | Value of a signed job | Budget tip |\n|---|---|---|---|\n| Roof repair | High, many urgent searches | Lower | Keep a steady budget and answer calls fast |\n| Roof replacement | Very high | Highest for most homeowners | Give it its own campaign and the most budget |\n| Storm and insurance work | Spikes after weather events | High | Raise budget only for affected ZIP codes |\n| Commercial and flat roofing | Lower volume, fewer bidders | High, longer sales cycle | Separate keywords, ads and landing pages |\n| Gutters and exteriors | Moderate | Lower to moderate | Add only after core roofing campaigns work |',
-        'Splitting these services into separate campaigns is the key move. It lets you give replacement work the most budget and cap spend on lower-value jobs. When everything sits in one campaign, Google decides where the money goes.',
+        'Splitting these services into separate campaigns is the key move. It lets you give replacement work the most budget and cap spend on lower-value jobs. When everything sits in one campaign, Google decides where the money goes. For the commercial side, my guide to [commercial roofing Google Ads keywords and setup](/blog/commercial-roofing-google-ads) covers flat roof searches and long sales cycles.',
       ],
     },
     {

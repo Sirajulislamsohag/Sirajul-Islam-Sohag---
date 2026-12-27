@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-23T15:55:18.000Z',
-  updatedAt: '2026-12-26T16:00:59.000Z',
+  updatedAt: '2026-12-27T15:53:29.000Z',
   thumbnailAlt:
     'Google lead generation for roofers: Search ads, Local Services Ads and Google Business Profile leading to signed roofing jobs',
   seo: {
@@ -59,6 +59,7 @@ const post: StaticBlogPost = {
         '| Job type | Typical search | Homeowner mood | What the landing page needs |\n|---|---|---|---|\n| Roof repair | "roof leak repair near me" | Urgent, wants a call today | Phone number, hours, service area |\n| Roof replacement | "roof replacement cost" | Researching, compares quotes | Materials, financing, warranty, reviews |\n| Storm and insurance | "hail damage roof inspection" | Worried, unsure about claims | Inspection offer, claim process, license |\n| Commercial roofing | "flat roof repair commercial" | Practical, needs paperwork | Roof systems, insurance, past project types |',
         'Good Google lead generation for roofers starts with this choice. Write down your top two job types, then build the account around them. A roofer who wants replacements but runs one broad "roofing" campaign usually pays for a lot of small repair calls.',
         'Also decide what you do not want. Gutter cleaning, shingle supplies, roofing jobs and DIY tips all attract clicks that never become contracts.',
+        'If commercial work is one of your top two, it needs its own setup. My guide to [commercial roofing Google Ads](/blog/commercial-roofing-google-ads) lists the roof system keywords and negatives to start with.',
       ],
     },
     {
