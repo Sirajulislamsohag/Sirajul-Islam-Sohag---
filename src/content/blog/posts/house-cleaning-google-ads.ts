@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-27T16:30:00.000Z',
+  updatedAt: '2026-12-28T15:58:00.000Z',
   thumbnailAlt:
     'House cleaning Google Ads setup guide showing keyword groups, a negative keyword list for job seekers and a monthly budget worksheet for a residential cleaning company',
   seo: {
@@ -55,7 +56,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'The best house cleaning Google Ads keywords name a cleaning service plus a sign of buying intent, such as "near me", a city or "service". Group them by service so each ad group gets its own ads and landing page.',
         '| Keyword group | Example keywords | Match type to start | Why it matters |\n|---|---|---|---|\n| Core house cleaning | house cleaning service, house cleaners near me, maid service near me | Phrase and exact | Highest volume, mixed one-time and recurring intent |\n| Recurring cleaning | weekly house cleaning, biweekly cleaning service, recurring maid service | Phrase | Most valuable clients over time |\n| Deep cleaning | deep cleaning service, deep house cleaning near me | Phrase | Common first booking before recurring service |\n| Move-out and move-in | move out cleaning, move in cleaning service, apartment move out cleaning | Phrase | Urgent, tied to lease dates |\n| City or neighborhood | house cleaning [your city], maid service [your city] | Exact | Clear local intent and easier ad relevance |',
-        'Start with phrase and exact match. Broad match can work later, once conversion tracking is reliable and you review search terms every week.',
+        'Start with phrase and exact match. Broad match can work later, once conversion tracking is reliable and you review search terms every week. For a tiered list and a scoring worksheet, see my guide to [house cleaning keywords to target and block](/blog/house-cleaning-keywords).',
         'Use Keyword Planner in your account to see bid ranges for your area. Prices differ a lot by city, so do not copy a cost per click from another market.',
       ],
     },
