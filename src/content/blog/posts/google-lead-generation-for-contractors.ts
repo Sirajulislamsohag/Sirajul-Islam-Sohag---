@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-16T15:52:15.000Z',
-  updatedAt: '2026-12-05T15:47:48.000Z',
+  updatedAt: '2026-12-29T15:56:15.000Z',
   thumbnailAlt: 'Google lead generation for contractors: Business Profile, Local Services Ads, Search ads and lead forms feeding a project pipeline',
   seo: {
     metaTitle: 'Google Lead Generation for Contractors',
@@ -89,7 +89,7 @@ const post: StaticBlogPost = {
         'Many contractor accounts that "do not work" produce leads nobody answers in time. A homeowner requesting a bathroom remodel quote often contacts several companies the same evening, and the first one to call back with a clear next step usually gets the appointment.',
         'A simple follow-up process protects the money you spend on ads:',
         '1. Make sure someone answers the phone during the hours your ads run, or pause or reduce ads when nobody can.\n2. Send form leads to a phone or shared inbox that someone checks all day, not only to an office email.\n3. Reply to every form the same business day, by phone first, then by text or email.\n4. Use a short call script that confirms the project type, location, timeline and budget range.\n5. Record the outcome of every lead in your CRM or spreadsheet, so marketing decisions are based on what happened, not on memory.',
-        'This record is also how lead quality complaints get solved. When one campaign produces booked estimates and another produces price shoppers, you can move the budget instead of arguing about whether "the leads are bad".'
+        'This record is also how lead quality complaints get solved. When one campaign produces booked estimates and another produces price shoppers, you can move the budget instead of arguing about whether "the leads are bad". To size that budget from profit per job and crew capacity, use my guide to setting a [contractor Google Ads budget](/blog/contractor-google-ads-budget).'
       ],
     },
     {
