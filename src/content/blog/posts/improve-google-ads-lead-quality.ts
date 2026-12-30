@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-12-12T15:53:00.000Z',
+  updatedAt: '2026-12-30T15:49:17.000Z',
   thumbnailAlt:
     'Google Ads lead quality scorecard: a list of calls and form leads graded A to D, with spam and wrong-area leads crossed out and booked jobs highlighted',
   seo: {
@@ -38,7 +39,7 @@ const post: StaticBlogPost = {
     {
       paragraphs: [
         'To improve Google Ads lead quality, define what a qualified lead is and grade every call and form against it. Then block junk at the source and send your qualified leads back to Google, so Smart Bidding learns to find more of them.',
-        'This matters because leads are not cheap. The 2025 [LocaliQ home services benchmarks](https://localiq.com/blog/home-services-search-advertising-benchmarks/) put the median cost per lead at $129.02 for plumbing and $228.15 for roofing. At those prices, a junk lead is real money lost.',
+        'This matters because leads are not cheap. The 2025 [LocaliQ home services benchmarks](https://localiq.com/blog/home-services-search-advertising-benchmarks/) put the median cost per lead at $129.02 for plumbing and $228.15 for roofing. At those prices, a junk lead is real money lost. Legal leads cost even more, as my guide to [law firm cost per lead by practice area](/blog/lawyer-google-ads-cost) explains.',
         'This guide is for US home service owners who get leads from Google Ads but too few become jobs. You get a 7-step fix, a lead scorecard and a worked example. I have managed Google Ads for US home service businesses for 3+ years.',
       ],
     },
