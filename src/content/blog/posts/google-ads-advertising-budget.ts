@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-29T15:56:03.000Z',
-  updatedAt: '2026-12-29T15:56:15.000Z',
+  updatedAt: '2026-12-30T15:49:17.000Z',
   thumbnailAlt:
     'Google Ads advertising budget worksheet working backward from booked jobs to leads, cost per lead, monthly budget and an average daily budget divided by 30.4',
   seo: {
@@ -67,7 +67,7 @@ const post: StaticBlogPost = {
     {
       title: 'How Do You Estimate Cost per Lead First?',
       paragraphs: [
-        'Estimate cost per lead by dividing your expected cost per click by your expected conversion rate. If clicks cost $6 and 10% of visitors call or fill a form, each lead costs about $60.',
+        'Estimate cost per lead by dividing your expected cost per click by your expected conversion rate. If clicks cost $6 and 10% of visitors call or fill a form, each lead costs about $60. Law firms pay far more, as my breakdown of [Google Ads cost per lead for lawyers by practice area](/blog/lawyer-google-ads-cost) shows.',
         'Get the click cost from Keyword Planner inside Google Ads, filtered to your service area. National averages can mislead, because click prices vary by city, trade and competitor.',
         'The conversion rate is harder to know before launch. Start with a cautious guess, then replace it with your own data after the first month. Real conversion tracking for calls and forms makes this possible.',
         'If the estimate comes out above your maximum cost per lead, do not just spend more. Narrow the service area, focus on your highest-intent services or improve the landing page first.',
