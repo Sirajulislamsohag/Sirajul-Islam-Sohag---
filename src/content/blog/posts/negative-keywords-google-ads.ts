@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 12,
   publishedAt: '2026-12-07T15:53:52.000Z',
-  updatedAt: '2026-12-28T15:58:00.000Z',
+  updatedAt: '2026-12-31T15:49:10.000Z',
   thumbnailAlt:
     'Negative keyword starter list for a home service Google Ads account, grouped into jobs, DIY, supplies and free themes with match types and levels',
   seo: {
@@ -95,7 +95,7 @@ const post: StaticBlogPost = {
       paragraphs: [
         'Most home service accounts need the same five junk themes blocked before launch. Copy this negative keyword list as a starting point, then trim anything that conflicts with your services.',
         '| Theme | Example negatives | Match type | Level | Watch out for |\n|---|---|---|---|---|\n| Jobs and careers | jobs, job, hiring, salary, careers, apprentice | Broad | Shared list | Rarely a problem |\n| Training and licensing | course, school, certification, license exam | Broad | Shared list | "Licensed" is a buying word, keep it |\n| DIY and how-to | how to, diy, youtube, tutorial | Phrase or broad | Shared list | "How much" is a buying search |\n| Parts and supplies | home depot, lowes, wholesale, parts | Broad | Shared list | Block "parts" only if you never sell parts |\n| Free and cheap | free, cheap | Exact or phrase | Campaign | "Free estimate" searchers often book |\n| Services you skip | commercial, industrial, rental | Broad | Campaign or account | Only if you truly never do them |',
-        'Note the "free" row. A broad negative on "free" blocks "free roof inspection" and "free estimate", which are often strong leads. Use exact or phrase negatives such as "free diy" instead of a blanket block. Cleaning companies can start from this [negative keyword list for house cleaning businesses](/blog/house-cleaning-keywords).',
+        'Note the "free" row. A broad negative on "free" blocks "free roof inspection" and "free estimate", which are often strong leads. Use exact or phrase negatives such as "free diy" instead of a blanket block. Cleaning companies can start from this [negative keyword list for house cleaning businesses](/blog/house-cleaning-keywords). Heating and cooling companies can use the [HVAC Google Ads keywords and negatives list](/blog/hvac-google-ads-keywords).',
       ],
     },
     {
