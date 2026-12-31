@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-11-30T15:53:40.000Z',
-  updatedAt: '2026-12-04T15:49:07.000Z',
+  updatedAt: '2026-12-31T15:49:10.000Z',
   thumbnailAlt:
     'Google lead generation for HVAC: a year-round calendar shifting Google Ads budget between cooling, heating and maintenance leads, with calls tracked to booked jobs',
   seo: {
@@ -58,7 +58,7 @@ const post: StaticBlogPost = {
         'The most valuable HVAC leads are usually system replacements, because one sale can pay for many clicks. Emergency repairs come next, since they book fast and often lead to replacement quotes.',
         'Each lead type comes from a different search, and the homeowner wants something different. That is why one broad "HVAC" campaign wastes money.',
         '| Lead type | Typical search | Speed to book | Landing page needs | Best Google channel |\n|---|---|---|---|---|\n| Emergency repair | "ac not cooling near me" | Same day | Big call button, hours, service area | Local Services Ads and Search |\n| System replacement | "heat pump replacement cost" | Days to weeks | Options, financing, reviews, quote form | Search, then Performance Max |\n| Maintenance plan | "furnace tune up" | Within weeks | Plan price, what is included, booking | Search |\n| Indoor air quality | "whole house air purifier" | Weeks | Product options and quote form | Search |\n| Commercial HVAC | "commercial hvac service" | Varies | Service agreements and coverage area | Search |',
-        'Pick the two lead types you most want, then build around them first. If you want installs but only run repair keywords, you will fill the schedule with small tickets.',
+        'Pick the two lead types you most want, then build around them first. If you want installs but only run repair keywords, you will fill the schedule with small tickets. My list of [HVAC Google Ads keywords by service and season](/blog/hvac-google-ads-keywords) shows which searches fit each lead type.',
         'Maintenance plans deserve extra attention. They keep crews busy in mild months and give you a list of homeowners to call when an old system needs replacing.',
       ],
     },
