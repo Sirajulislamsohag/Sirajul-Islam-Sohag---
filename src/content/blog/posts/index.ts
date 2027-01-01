@@ -41,6 +41,7 @@ import houseCleaningKeywords from './house-cleaning-keywords';
 import contractorGoogleAdsBudget from './contractor-google-ads-budget';
 import lawyerGoogleAdsCost from './lawyer-google-ads-cost';
 import hvacGoogleAdsKeywords from './hvac-google-ads-keywords';
+import electricianGoogleAdsKeywords from './electrician-google-ads-keywords';
 // Each new post: create ./<slug>.ts exporting a StaticBlogPost as default, then add it below.
 
 export const POSTS: StaticBlogPost[] = [
@@ -86,4 +87,5 @@ export const POSTS: StaticBlogPost[] = [
   contractorGoogleAdsBudget,
   lawyerGoogleAdsCost,
   hvacGoogleAdsKeywords,
+  electricianGoogleAdsKeywords,
 ];

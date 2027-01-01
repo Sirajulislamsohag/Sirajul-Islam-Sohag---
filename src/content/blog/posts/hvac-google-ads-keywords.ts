@@ -10,6 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 11,
   publishedAt: '2026-12-31T15:49:10.000Z',
+  updatedAt: '2027-01-01T15:48:54.000Z',
   thumbnailAlt:
     'An HVAC technician servicing an outdoor air conditioner beside a laptop showing a Google Ads keyword list grouped into cooling, heating and maintenance ad groups',
   seo: {
@@ -85,7 +86,7 @@ const post: StaticBlogPost = {
         'HVAC ads should block job, training, DIY, parts and wrong-equipment searches from day one. These searches share words with your buyers, so they are the fastest way to waste budget.',
         '### Copyable HVAC negative keyword list',
         '- **Jobs and training:** job, jobs, hiring, careers, salary, apprentice, school, training, certification, epa 608, license\n- **DIY:** how to, diy, reset, troubleshooting, youtube, manual, wiring diagram, video\n- **Parts and supplies:** parts, capacitor, contactor, filter, filters, thermostat wiring, refrigerant for sale, home depot, lowes, amazon\n- **Wrong equipment:** car ac, auto ac, rv, window unit, portable ac, boat, mobile home (remove any you service)\n- **Wrong buyer:** wholesale, distributor, supply house, software, franchise',
-        'Google\'s page on [negative keywords](https://support.google.com/google-ads/answer/2453972?hl=en) says negatives do not match close variants. You must add singular and plural forms yourself, such as "filter" and "filters". For where to add each list, read my guide to [negative keywords in Google Ads](/blog/negative-keywords-google-ads).',
+        'Google\'s page on [negative keywords](https://support.google.com/google-ads/answer/2453972?hl=en) says negatives do not match close variants. You must add singular and plural forms yourself, such as "filter" and "filters". For where to add each list, read my guide to [negative keywords in Google Ads](/blog/negative-keywords-google-ads). If you also run electrical work, my [electrician keywords and negatives list](/blog/electrician-google-ads-keywords) covers utility outage searches to block.',
       ],
     },
     {
