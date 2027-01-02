@@ -10,7 +10,7 @@ const post: StaticBlogPost = {
   author: 'Sirajul Islam Sohag',
   readTime: 10,
   publishedAt: '2026-11-14T13:00:00.000Z',
-  updatedAt: '2026-12-25T15:50:17.000Z',
+  updatedAt: '2027-01-02T15:49:11.000Z',
   thumbnailAlt: 'Google Ads consultant vs agency comparison for business owners',
   seo: {
     metaTitle: 'Google Ads Consultant vs Agency: Which to Hire?',
@@ -56,7 +56,8 @@ const post: StaticBlogPost = {
         '- You already have a web designer, developer or internal marketing person for other tasks.',
         '- You prefer a flexible working relationship with a clearly defined scope.',
         'A consultant can also work alongside your web developer, CRM provider or internal marketing team. Be clear about who owns each task so that tracking, landing page updates and campaign changes do not fall between people.',
-        'Before hiring, ask how many accounts the consultant currently manages and how they protect time for your account. A low-overhead setup does not help if the specialist is unavailable when your campaigns need attention.'
+        'Before hiring, ask how many accounts the consultant currently manages and how they protect time for your account. A low-overhead setup does not help if the specialist is unavailable when your campaigns need attention.',
+        'If you lean toward one independent expert, my guide to hiring a [freelance Google Ads specialist](/blog/freelance-google-ads-specialist) covers how to verify their claims and which contract terms protect your account.'
       ],
     },
     {
